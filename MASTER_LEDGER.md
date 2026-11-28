@@ -966,3 +966,7 @@ Counts unchanged. [Audit](incidents/2026-11-28-hourly-0600.md).
 - Status: server-rendered embed markup repaired and verified; mobile browser rendering and actual video playback remain unverified. Public screenshot endpoint reported ready but image not independently inspected.
 
 [Individual audit](incidents/2026-11-28-drew-mestemaker-embed.md).
+
+## Coverage update — 2026-11-28 06:57 Pacific
+
+Reconciled intervening LT-0080–0081 against their individual audit and Git history; already consolidated, no duplicate. Targeted LT-0062 and older 2023–2024 correction retrieval returned no matching conversations or files. Original citation unavailable. Next cursor: LT-0063 original image attachment and separate older correction searches. Counts unchanged from current baseline: 81 total, 8 confirmed, 45 pending, 28 other defects. No fresh external repair. [Audit](incidents/2026-11-28-hourly-0657.md).
