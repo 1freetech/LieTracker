@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 89 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 11 |
+| All recorded entries | 90 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 12 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 42 |
 | Other technical/editorial defects | 33 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 89 |
+| Records retained as closed prevention references | 90 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1163,3 +1163,17 @@ Source: [Reference-only policy audit](incidents/2026-11-28-reference-only-policy
 LieTracker audits and this chat are for recording mistakes, false claims and user corrections, not executing repairs. Document each distinct incident promptly: date, stable ID, claim or mistake, available evidence, classification, observable cause if known, and a concise preventive lesson. Do not delay recording because original evidence or repair verification is unavailable. Label evidence limits honestly; do not infer intent. Deduplicate, redact private details, maintain zero pending-investigation and repair queues, synchronize both ledgers and verify readback. Do not edit WordPress articles, replace embeds or covers, alter code, or undertake other external remediation as part of LieTracker. The user will handle repair requests in a separate chat. A reference-only record does not assert that a repair has been independently verified. This rule supersedes prior instructions to execute repairs or pursue repair verification during audits. Historical records remain intact.
 
 Source: [Documentation-only policy audit](incidents/2026-11-28-documentation-only-policy.md).
+
+## LT-0090 — Premature historical evidence retrieval claim
+- Date: 2026-11-28; seven-case LieTracker review, distinct reporting occurrence from historical LT-0018.
+- Exact assistant progress claim in the visible conversation: “I recovered the dated calculation and later acknowledgment that the chart labels were not derived from the ASIC history.”
+- Evidence: the same review's committed [batch 2 audit](incidents/2026-11-28-pending-next-seven-batch-2.md) explicitly states that fresh historical retrieval did not recover the exact July 30 rate mapping or original calculation and that the earlier progress statement was premature. The independent arithmetic example was already documented in a prior audit; it is not proof of recovery of the original exchange. The alleged later acknowledgment is not independently established by the available record.
+- Classification: confirmed evidence-reporting mismatch, not proof of deliberate intent. Prior audit already mentions the occurrence under LT-0018 but did not assign a separate ID; count the new reporting occurrence once, not the underlying historical calculation twice.
+- Observable failure: conflated prior arithmetic and historical leads with fresh retrieval of the original evidence.
+- Prevention: report retrieval results only after inspecting them; distinguish prior audit evidence, new source recovery, and independently recalculated examples.
+- Status: documented reference only; no repair requested or performed.
+- Source: [hourly documentation audit](incidents/2026-11-28-hourly-0757.md).
+
+## Discovery coverage update — 2026-11-28 07:57 Pacific
+
+One new reporting occurrence documented, no duplicate historical IDs, no external repairs. Next discovery cursor: unreviewed July–October 2024 and early 2025 conversations. Earlier pending-case cursors are historical only. See [hourly audit](incidents/2026-11-28-hourly-0757.md).
