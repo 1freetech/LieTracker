@@ -8,8 +8,8 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 |---|---:|
 | All recorded entries | 89 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 11 |
-| Pending investigations | 44 |
-| Other technical/editorial defects | 31 |
+| Pending investigations | 42 |
+| Other technical/editorial defects | 33 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Unresolved or not independently verified | 86 |
@@ -1104,3 +1104,19 @@ Coverage cursor: original July 2025 unit conversion and CAGR labeling, January 2
 - Root cause: treated WordPress save/readback as proof of successful user-facing embed repair despite standing playback requirement.
 - Corrective action: retract completion implication; preserve approved social block; use a different verified player-specific highlight, then test actual playback on live article, including mobile. Do not mark resolved unless playback and visible rendering are evidenced.
 - Status: open; no independent playback test or replacement verified in this audit.
+
+## Seven-case follow-up — 2026-11-28
+
+Freshly investigated LT-0002, LT-0003, LT-0004, LT-0006, LT-0007, LT-0010 and LT-0012. Two documented verification defects reclassified; five remain pending. All earlier evidence retained. 89 total: 11 confirmed, 42 pending, 33 other, 3 disproven/not substantiated; prior external repair count 1 retained. Latest dispositions supersede older rows. See [seven-case audit](incidents/2026-11-28-pending-next-seven-review.md).
+
+| ID | Latest disposition | Fresh evidence and residual gap |
+|---|---|---|
+| LT-0002 | Other documented verification defect | Fresh targeted conversation retrieval returned user correction at 2026-11-26 11:11:23 UTC and subsequent assistant admission at 11:12:28 UTC that the earlier check verified saved content rather than actual chart image. Reclassify the documented verification defect; no claim that the historical axis was conclusively wrong. Current WordPress post 35550 is published with image 35571, title/alt/caption specifying zero-based linear USD scale. Independent direct PNG fetch failed; actual chart pixels and historical browser rendering not verified. Prevention: inspect the final image itself and live rendering before claiming chart correction. |
+| LT-0003 | Pending decisive evidence | Fresh WordPress view AND edit requests for each recorded post ID 35473, 35475 and 35476 returned 'No post with that ID'. This blocks confirmation of historical cover repairs; does not establish whether the posts were deleted, IDs mistaken, inaccessible or repaired at the earlier time. Targeted historical retrieval yielded no original repair exchange. Require original post URLs, revision history and cover screenshots; do not recreate unidentified posts. |
+| LT-0004 | Pending decisive evidence | Fresh WordPress readback confirms post 31950 remains in Trash. Recovered stored article distinguishes unverified social claim from corroborated event scheduling; contemporaneous TechCrunch and Business Insider reporting confirm the withdrawal, the organizer's agenda is consistent, and NVIDIA's Nov 8 board statement corroborates the inquiry. Sources: https://techcrunch.com/2026/11/09/jensen-huang-pulls-out-of-elevenlabs-summit-amid-nvidia-controversy/ ; https://www.businessinsider.com/nvidia-jensen-huang-disappears-elevenlabs-summit-conference-lineup-2026-11 ; https://elevenlabs.io/summit/new-york ; https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors . No evidence authenticates the social claim; stored article expressly qualifies it. Blanket fabrication of the retrieved version is not established; original disputed version and exact initial assistant assertion remain missing. Keep pending for original version, leave trashed and do not repeat personal allegations. |
+| LT-0006 | Pending decisive evidence | Two targeted historical searches did not recover the original boxed-formatting exchange, lesson ID or before/after screenshots. Existing record of user dispute and assistant zero-code-box statement retained. No blind edit to unidentified lesson. Require original post and visual desktop/mobile checks; zero code blocks is not proof of unboxed display. |
+| LT-0007 | Pending decisive evidence | Two targeted historical searches did not recover the Oct 9 2026 infographic exchange or original artifact. Existing conditional acknowledgment is not proof of a particular delivered infographic. Preserve explicit clean-layout instruction and avoid unsolicited graphics. No original output or repair verified. |
+| LT-0010 | Other documented verification defect | Individual audit preserves earlier success badge and 'Updated and verified in WordPress' statement despite explicitly disclosed playback limitation. Fresh post 35582 view returns published status and exactly the requested YouTube iframe TMGyj5BFHv0; independent public page open failed. Backend save claim supported, no false playback claim established. Reclassify the documented QA/reporting defect (success framing before required functional check), not alleged playback failure; actual playback remains unresolved. Prevention: separately report saved, rendered, and played checks; withhold full success badge until actual playback. |
+| LT-0012 | Pending decisive evidence | Individual audit documents prior user dispute and explicitly qualified visual verification; fresh published post 35623 view returns exactly the seven project image IDs 35650–35656 with registered source URLs and explicit widths. Independent public-page retrieval failed. Actual public image load and historical display state remain unverified; no proven false save claim or newly established cause. No duplicate media insertion. Retain public visual test requirement. |
+
+Coverage cursor: next seven LT-0016, LT-0017, LT-0018, LT-0019, LT-0021, LT-0023, LT-0026. Public functional verification remains open for LT-0002, LT-0010 and LT-0012.
