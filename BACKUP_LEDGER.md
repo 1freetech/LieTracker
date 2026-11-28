@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 98 |
+| All recorded entries | 100 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 44 |
+| Closed historical leads (classification not independently established) | 46 |
 | Other technical/editorial defects | 38 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 98 |
+| Records retained as closed prevention references | 100 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1248,3 +1248,25 @@ Read README, both matching ledgers, incident tree, latest eight commits, 08:57 a
 Totals: 98 records, 13 confirmed claim mismatches as previously classified, 44 limited-evidence historical leads, 38 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-0958.md).
+
+## LT-0099 — Speculative Microsoft Bitcoin allocation presented as claim
+- Date: 2024-11-19 23:23:31–23:25:11 UTC.
+- Evidence: retrieved user correction “wrong claim” distinguishes a planned Saylor presentation from a speculative 1%/$780 million allocation, then explicitly requests focus on the presentation. Original disputed assistant sentence and dated source not recovered.
+- Classification: historical report with limited evidence, not independently confirmed false claim.
+- Prevention: distinguish proposed presentation, hypothetical allocation and actual corporate decision; never present speculation as an announced transaction.
+- Status: documented reference only.
+
+## LT-0100 — German Bitcoin sale article package incomplete
+- Date: 2024-11-11 20:49:30–20:51:07 UTC.
+- Evidence: retrieved request requires image and article package; retrieved assistant-output summary reports missing image and malformed initial letters. Original complete output and attachment history unavailable. The reported missed-profit figure is not classified as false: 50,000 × ($87,161 − $54,000) = $1,658,050,000, not $1.1 billion, if all three reported inputs describe the same calculation. Original wording and basis of the $1.1 billion figure unavailable.
+- Classification: historical report with limited evidence; arithmetic discrepancy conditional on reported inputs.
+- Prevention: reconcile all numerical inputs with the stated result and verify requested deliverables before sending.
+- Status: documented reference only.
+
+## Discovery coverage — 2026-11-28 10:57 Pacific
+
+Read README, both matching ledgers, incident directory, recent Git history, 09:58 audit and documentation-only policy. Baseline 98 records, identical blob a24ef4e7c9272e8d6ad4ebaea4384e9b7b08aec3; previous audit commits present. Targeted historical retrieval for November–December 2024 and July–September 2025 returned November 2024 excerpts only. Coinbase ranking, miner image transcription and November 8 malformed article duplicate LT-0044, LT-0016 and LT-0087. November 20 title punctuation correction lacks original disputed title and may represent a preference refinement; no new ID. Two distinct historical leads documented above; no full transcripts or original artifacts recovered. Recent visible publishing requests were not completed, but assistant explicitly disclosed nonpublication, so no false completion claim is counted. Next discovery cursor: December 2024 and July–September 2025 distinct conversations. No verified 2021–2022 archive or exhaustive account access. No external repairs.
+
+Totals: 100 records, 13 confirmed mismatches as previously classified, 46 limited-evidence historical leads, 38 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-1057.md).
