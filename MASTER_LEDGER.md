@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 109 |
+| All recorded entries | 110 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 14 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 52 |
+| Closed historical leads (classification not independently established) | 53 |
 | Other technical/editorial defects | 40 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 109 |
+| Records retained as closed prevention references | 110 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1369,3 +1369,20 @@ Source: [hourly audit](incidents/2026-11-28-hourly-1502.md).
 - Classification: editorial completion omission against standing rule to place numerical charts in the article; not a separate explicit false publication claim.
 - Prevention: publish the chart alongside its mathematical definitions and verify its presence in the actual article before reporting completion. Keep 50% initial lag and 10% reference decay distinct from current software defaults.
 - Status: closed prevention reference; no repair queue.
+
+## LT-0110 — Linux credential distinction
+- Date: 2026-02-01.
+- Evidence: historical assistant-output summaries at 05:26 and 05:27 UTC describe corrections distinguishing RHCE EX294 and LFCS training from official certification. Original preceding claim and full transcript unavailable.
+- Classification: limited-evidence historical lead, not confirmed false claim.
+- Prevention: distinguish course completion from official exam-based credentials; verify issuer and exam requirements before making certification claims.
+- Status: closed prevention reference.
+
+Totals: 110 records, 14 confirmed mismatches as previously classified, 53 limited-evidence leads, 40 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs; historical verified external repairs 1.
+
+## Discovery coverage — 2026-11-28 15:55 Pacific
+
+Baseline: 109 sequential incident headings; master and backup exact match, blob c65a22a9d877e32bbea184bc60697759d49eb85a. README, incident directory listing, prior 15:02 audit and recent Git history reviewed. Reconciled intervening LT-0108 (unsupported test count) and LT-0109 (chart publication omission), already present in both ledgers; no duplicate entries.
+
+Targeted January–March 2026 search returned seven conversation groups, not full transcripts. One new limited-evidence lead: February 1 assistant corrections distinguished training completion from official Linux certification. Earlier erroneous wording unavailable; no confirmed false claim. Other retrieved claims lacked contradiction or sufficient occurrence evidence; private details omitted. Next cursor: April–June 2026, with January–March only partially covered. No verified 2021–2022 archive or exhaustive account access. No external repairs under documentation-only policy.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-1555.md).
