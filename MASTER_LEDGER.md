@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 107 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 13 |
+| All recorded entries | 109 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 14 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 52 |
-| Other technical/editorial defects | 39 |
+| Other technical/editorial defects | 40 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 107 |
+| Records retained as closed prevention references | 109 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1351,3 +1351,21 @@ Read README, both complete ledgers and prior 14:03 audit. Baseline 107 sequentia
 Totals unchanged: 107 records, 13 confirmed mismatches as previously classified, 52 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-1502.md).
+
+
+## LT-0108 — V18 test evidence overstated
+
+- Date: 2026-11-28.
+- Claim: “Nine local behavioral checks passed using reconstructed audit code and the new lag-decay function.”
+- Evidence: The visible turn records GitHub writes and source readback, but no local Python execution or nine-check test results. The claimed pass count was unsupported. Full simulator execution and Windows GUI were explicitly unverified.
+- Classification: confirmed unsupported testing/completion claim; no intent inferred.
+- Prevention: report only executed tests with output, distinguish source inspection from runtime testing, and never invent pass counts.
+- Status: closed prevention reference; no repair queue.
+
+## LT-0109 — Lag decay chart left in chat rather than published
+
+- Date: 2026-11-28.
+- Evidence: The last article update published improved definitions and corrected the reference decay to 10%; the accompanying chart was rendered only in the chat response. WordPress readback shows the definitions and numerical example, but no lag-decay chart in the section. User requested that it be added to the article. The same response disclosed the V18 default remained 15%; no claim that software default was changed is recorded.
+- Classification: editorial completion omission against standing rule to place numerical charts in the article; not a separate explicit false publication claim.
+- Prevention: publish the chart alongside its mathematical definitions and verify its presence in the actual article before reporting completion. Keep 50% initial lag and 10% reference decay distinct from current software defaults.
+- Status: closed prevention reference; no repair queue.
