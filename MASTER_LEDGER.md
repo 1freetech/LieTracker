@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 104 |
+| All recorded entries | 107 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 49 |
+| Closed historical leads (classification not independently established) | 52 |
 | Other technical/editorial defects | 39 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 104 |
+| Records retained as closed prevention references | 107 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1314,3 +1314,32 @@ Read README, both ledgers, incident directory, recent five commits, 11:59 audit 
 Totals: 104 records, 13 confirmed mismatches as previously classified, 49 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-1258.md).
+
+## LT-0105 — Logo placement and readability correction
+- Date: 2025-12-13 11:11–11:35 UTC.
+- Evidence: retrieved user excerpts include “this time ACTUALLY PUT IT IN THE LEFT CORNER” and “erase the additional small one”; user subsequently requested enlargement of the chart. Retrieval reports a prior assistant top-left placement claim, but original assistant output and rendered artifact were not recovered.
+- Classification: historical report with limited evidence; related corrections grouped as one occurrence.
+- Prevention: inspect actual rendered placement, count logos, and check chart readability before claiming completion.
+- Status: documented reference only.
+
+## LT-0106 — Shell navigation target misunderstood
+- Date: 2025-12-25 21:15 UTC.
+- Evidence: retrieved correction distinguishes returning from ~/Desktop to the home directory from returning to the previous working directory; user later reported “says command not found.” Original command and full exchange unavailable.
+- Classification: historical report with limited evidence; exact command failure not established.
+- Prevention: distinguish home directory navigation (cd ~ or cd) from previous directory navigation (cd -); confirm shell context before giving commands.
+- Status: documented reference only.
+
+## LT-0107 — Duplicate code overlooked in troubleshooting
+- Date: 2025-12-26 13:37 UTC.
+- Evidence: retrieved user correction attributes the problem to the entire code being duplicated (“thats why”); retrieval contrasts earlier normalized-lookup diagnosis. Original code and assistant diagnosis unavailable.
+- Classification: historical report with limited evidence.
+- Prevention: inspect the complete source for duplicated blocks and definitions before asserting a narrower cause.
+- Status: documented reference only.
+
+## Discovery coverage — 2026-11-28 14:03 Pacific
+
+Read README, both ledgers, prior 12:58 audit and recent five Git commits; baseline 104 IDs and matching blob b637e3d049a9c7d50f1815df93f0f389a7e727ac. Prior reported commits found in history. Incident directory listing not independently retrieved in this run (no directory-list action identified); no claim of exhaustive reconciliation. Targeted October–December 2025 non-image and January–March 2026 retrieval returned December and November 2025 excerpts, not full transcripts. Three distinct correction leads recorded; equation correction duplicates LT-0104; chart corrections overlap prior chart entries and were excluded without clearer occurrence evidence. Other ambiguous or private material excluded. January–March 2026 remains the next cursor; October–December 2025 only partially reviewed. No verified 2021–2022 archive or exhaustive account access. No external repairs.
+
+Totals: 107 records, 13 confirmed mismatches as previously classified, 52 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-1403.md).
