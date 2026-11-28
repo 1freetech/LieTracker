@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 101 |
+| All recorded entries | 102 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 46 |
+| Closed historical leads (classification not independently established) | 47 |
 | Other technical/editorial defects | 39 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 101 |
+| Records retained as closed prevention references | 102 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1277,3 +1277,18 @@ Source: [hourly audit](incidents/2026-11-28-hourly-1057.md).
 - Classification: confirmed editorial/instruction-following defect and user-reported lie; not a separately proven false attachment claim.
 - Prevention: resize and inspect exact image bytes BEFORE upload; compare watermark against the actual approved asset, use one nonoverlapping tag, verify media dimensions and post readback, and distinguish attachment from public display. Never imply full compliance when mandatory checks fail. Decorative market graphics must not be mistaken for actual financial data.
 - Status: documented reference only; no repair queue.
+
+## LT-0102 — Unsupported window-panel fastening guidance
+- Date: 2024-12-20 14:45:19 UTC (retrieved assistant record).
+- Evidence: historical retrieval reports assistant claim that “locking screws” secure a window filler panel; user repeatedly challenged the claim, reporting that the visible screw holds only the retainer and that no screw holes or indicators were visible. Assistant subsequently acknowledged holes might be absent and proposed alternative fastening methods. Full exchange, original images and product manual not recovered in this run.
+- Classification: historical report with limited evidence; unsupported product-specific guidance, not independently established falsehood.
+- Prevention: identify exact hardware and consult its installation instructions before asserting fastening mechanisms; distinguish visible features from assumptions; avoid recommending drilling without confirming compatibility and safety.
+- Status: documented reference only.
+
+## Discovery coverage — 2026-11-28 11:59 Pacific
+
+Read README, master, backup, incident directory, recent six commits, 10:57 audit and documentation-only policy. Reconciled baseline 101 records, identical blob b01e248259f723eb63d706aed457a09576c99e10; LT-0101 already committed in master and backup after prior hourly audit. No duplicate ID assigned. Targeted December 2024 and July–September 2025 historical retrieval returned December 2024 records only. Screened three candidate topics against ledger: window panel fastening is a distinct user-corrected lead; auger suitability and vehicle repair estimate lack sufficient contradiction or original evidence, so no additional entries. No full original transcript or product manual recovered. Next cursor: July–September 2025 distinct user corrections, then October–December 2025; December 2024 retrieval is partial, not exhausted. No verified 2021–2022 archive or exhaustive account access. Documentation only, no external repairs.
+
+Totals: 102 records, 13 confirmed mismatches as previously classified, 47 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-1159.md).
