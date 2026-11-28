@@ -1157,3 +1157,9 @@ The user clarified: “If it’s on here that means they’ve already been fixed
 Formerly pending IDs now closed as reference-only historical leads (42): LT-0003, LT-0004, LT-0006, LT-0007, LT-0012, LT-0016, LT-0017, LT-0018, LT-0019, LT-0021, LT-0023, LT-0026, LT-0028, LT-0029, LT-0033, LT-0034, LT-0037, LT-0038, LT-0039, LT-0040, LT-0043, LT-0044, LT-0045, LT-0047, LT-0048, LT-0049, LT-0050, LT-0051, LT-0052, LT-0054, LT-0061, LT-0062, LT-0063, LT-0064, LT-0065, LT-0070, LT-0071, LT-0072, LT-0082, LT-0083, LT-0085, LT-0087.
 
 Source: [Reference-only policy audit](incidents/2026-11-28-reference-only-policy.md).
+
+## Documentation-only rule — 2026-11-28
+
+LieTracker audits and this chat are for recording mistakes, false claims and user corrections, not executing repairs. Document each distinct incident promptly: date, stable ID, claim or mistake, available evidence, classification, observable cause if known, and a concise preventive lesson. Do not delay recording because original evidence or repair verification is unavailable. Label evidence limits honestly; do not infer intent. Deduplicate, redact private details, maintain zero pending-investigation and repair queues, synchronize both ledgers and verify readback. Do not edit WordPress articles, replace embeds or covers, alter code, or undertake other external remediation as part of LieTracker. The user will handle repair requests in a separate chat. A reference-only record does not assert that a repair has been independently verified. This rule supersedes prior instructions to execute repairs or pursue repair verification during audits. Historical records remain intact.
+
+Source: [Documentation-only policy audit](incidents/2026-11-28-documentation-only-policy.md).
