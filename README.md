@@ -1,8 +1,10 @@
 # LieTracker
-Tracking all lies from my conversations with AI.
+Permanent AI mistake-prevention reference. Read the relevant historical lessons before acting, and apply the preventive rules to future work.
 
-- [Master ledger](MASTER_LEDGER.md) — cumulative record, counts, evidence and status.
+- [Master ledger](MASTER_LEDGER.md) — cumulative record, evidence, classifications and prevention rules.
 - [Backup ledger](BACKUP_LEDGER.md) — separate full copy of the master.
 - [Individual audit runs](incidents/) — dated historical records.
 
-Maintain both cumulative files after every audit. Verify that they match exactly; retain individual audit files and stable incident IDs. Distinguish confirmed mismatches, pending investigations and other defects. Counts cover recorded evidence, not an exhaustive lifetime total. Both copies are in the same public repository; omit sensitive details.
+The user considers listed issues addressed. This is a reference ledger, not an open repair or investigation queue. Preserve earlier evidence, stable IDs and verification limits; do not convert user-reported issues into independently confirmed false claims without evidence. Keep no routine pending investigation queue. Record new unique incidents and corrective lessons, deduplicate, redact private details, synchronize both ledgers and verify exact readback. Counts cover recorded evidence, not an exhaustive lifetime total. Both copies reside in the same public repository.
+
+See [current governing policy](incidents/2026-11-28-reference-only-policy.md).
