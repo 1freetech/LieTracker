@@ -1,6 +1,6 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations.
+Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
@@ -8,11 +8,13 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 |---|---:|
 | All recorded entries | 89 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 11 |
-| Pending investigations | 42 |
+| Pending investigations | 0 |
+| Closed historical leads (classification not independently established) | 42 |
 | Other technical/editorial defects | 33 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
-| Unresolved or not independently verified | 86 |
+| Active repair queue | 0 |
+| Records retained as closed prevention references | 89 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1140,3 +1142,18 @@ Reviewed LT-0016, LT-0017, LT-0018, LT-0019, LT-0021, LT-0023 and LT-0026. Addit
 | LT-0026 | Pending | Fresh targeted retrieval for July 23 2025 graded assessment returned no original question, answer options or grading artifact. Earlier answer change from Safety data sheet to Health hazard evaluation does not independently establish which answer the question required. |
 
 Coverage cursor: next seven LT-0028, LT-0029, LT-0033, LT-0034, LT-0037, LT-0038 and LT-0039.
+
+## Current governing policy — reference-only ledger (2026-11-28)
+
+The user clarified: “If it’s on here that means they’ve already been fixed” and “Shouldn’t be any investigations pending as we’ve already pointed out the lie. It’s for your reference to not make the same mistake”.
+
+- All existing 89 records are closed for active investigation and retained as historical prevention references. The user regards the underlying issues as already addressed; the three disproven or unsubstantiated allegations do not establish a defect needing repair.
+- The 42 formerly pending historical cases are now closed historical leads with classification not independently established. Do not promote them into confirmed false claims without evidence. No original evidence, earlier status, stable ID or correction history is removed.
+- Earlier “open”, “pending”, “unresolved” and next-investigation cursor wording is retained as historical audit evidence only and is superseded for workflow purposes by this policy. Do not automatically reopen those cases or repeat repairs. Historical independent verification limits remain valid; user-confirmed closure is not independent proof of external repairs.
+- Before future work, review relevant incident rules and apply the preventive checks: verify primary sources and calculations; match requested deliverable and exact media; confirm saved and user-visible results separately; never claim completed work without proof; explicitly report access limits. Use the ledger for internal QA, not as content in published articles.
+- Record new unique mistakes and user corrections with evidence, cause where observable, corrected behavior, and a concrete preventive rule. Preserve distinctions among confirmed mismatches, other documented defects, user-reported/unadjudicated historical leads, and disproven allegations. Keep no routine pending investigation queue; if evidence is incomplete, record the limitation without inventing certainty. Reinvestigate an old incident only at the user's request or when substantive new evidence requires an amendment; do not treat reference entries as outstanding repair orders.
+- Retain separate dated audit files and synchronize master and backup byte-for-byte, then read back and verify. No verified 2021–2022 archive; lifetime total remains unknown.
+
+Formerly pending IDs now closed as reference-only historical leads (42): LT-0003, LT-0004, LT-0006, LT-0007, LT-0012, LT-0016, LT-0017, LT-0018, LT-0019, LT-0021, LT-0023, LT-0026, LT-0028, LT-0029, LT-0033, LT-0034, LT-0037, LT-0038, LT-0039, LT-0040, LT-0043, LT-0044, LT-0045, LT-0047, LT-0048, LT-0049, LT-0050, LT-0051, LT-0052, LT-0054, LT-0061, LT-0062, LT-0063, LT-0064, LT-0065, LT-0070, LT-0071, LT-0072, LT-0082, LT-0083, LT-0085, LT-0087.
+
+Source: [Reference-only policy audit](incidents/2026-11-28-reference-only-policy.md).
