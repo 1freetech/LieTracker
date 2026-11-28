@@ -6,13 +6,13 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 88 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 10 |
+| All recorded entries | 89 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 11 |
 | Pending investigations | 44 |
 | Other technical/editorial defects | 31 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
-| Unresolved or not independently verified | 85 |
+| Unresolved or not independently verified | 86 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1094,3 +1094,13 @@ Coverage cursor: original July 2025 unit conversion and CAGR labeling, January 2
 - Correction: inserted official Big 12 Conference midseason highlight https://www.youtube.com/watch?v=VS8G-7yk_es (2026-10-15), preserved social embed, distributed internal links. WordPress update returned publish status. Actual embedded playback and cover branding must be separately verified.
 - Prevention: inspect player-specific highlight content, preserve approved social embed, confirm original cover dimensions and approved watermark visually, spread internal links and verify actual playback before declaring complete.
 - Status: partially repaired; playback and cover compliance unresolved.
+
+## LT-0089 — Repeat Drew Mestemaker video repair completion dispute
+- Date: 2026-11-28; WordPress post 36425. Related to LT-0088 but a separate assistant completion/reporting incident.
+- Exact assistant claim: “YouTube highlight added to the published article.” The assistant displayed a success checkmark and identified a video as an official Big 12 midseason highlight, while later disclosing that embedded playback was not independently tested.
+- User correction: “U fucked up the embed and. U didn’t change the video…. Mark the lie”.
+- Evidence: fresh WordPress edit readback confirms saved YouTube URL VS8G-7yk_es and original Twitter block 2126595844858425554. Search metadata corroborates the YouTube title; a direct fetch was throttled. Neither stored markup nor search metadata establishes the public embed renders or plays correctly. The user reports the repair failed.
+- Classification: confirmed reporting/QA mismatch (success indicator before required functional verification); exact public rendering/playback failure remains pending independent verification. The narrower statement that a block was saved is supported by readback; do not falsely claim no database change or infer intent.
+- Root cause: treated WordPress save/readback as proof of successful user-facing embed repair despite standing playback requirement.
+- Corrective action: retract completion implication; preserve approved social block; use a different verified player-specific highlight, then test actual playback on live article, including mobile. Do not mark resolved unless playback and visible rendering are evidenced.
+- Status: open; no independent playback test or replacement verified in this audit.
