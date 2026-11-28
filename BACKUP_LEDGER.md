@@ -1120,3 +1120,7 @@ Freshly investigated LT-0002, LT-0003, LT-0004, LT-0006, LT-0007, LT-0010 and LT
 | LT-0012 | Pending decisive evidence | Individual audit documents prior user dispute and explicitly qualified visual verification; fresh published post 35623 view returns exactly the seven project image IDs 35650–35656 with registered source URLs and explicit widths. Independent public-page retrieval failed. Actual public image load and historical display state remain unverified; no proven false save claim or newly established cause. No duplicate media insertion. Retain public visual test requirement. |
 
 Coverage cursor: next seven LT-0016, LT-0017, LT-0018, LT-0019, LT-0021, LT-0023, LT-0026. Public functional verification remains open for LT-0002, LT-0010 and LT-0012.
+
+### LT-0089 repair follow-up — 2026-11-28
+- Replaced VS8G-7yk_es with UXzGkt78iCU, indexed by YouTube as Drew Mestemaker Highlights - Oklahoma State at West Virginia (9-26-2026). WordPress edit readback confirms new ID present, old ID absent, original social ID preserved, fallback watch link present, status publish. Signed-out rendered-page request returned HTTP 200 and confirmed replacement editorial cover in OG metadata.
+- Playback remains unverified: YouTube watch/oEmbed retrieval blocked and rendered-page summary cannot test video. Approved watermark attachment located as media 34354 but binary retrieval failed; existing cover remains unbranded. Keep both incidents open and do not change counts.
