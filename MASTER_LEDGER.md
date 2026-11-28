@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 100 |
+| All recorded entries | 101 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 46 |
-| Other technical/editorial defects | 38 |
+| Other technical/editorial defects | 39 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 100 |
+| Records retained as closed prevention references | 101 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1270,3 +1270,10 @@ Read README, both matching ledgers, incident directory, recent Git history, 09:5
 Totals: 100 records, 13 confirmed mismatches as previously classified, 46 limited-evidence historical leads, 38 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-1057.md).
+
+## LT-0101 — Noncompliant Bank of England featured cover uploaded
+- Date: 2026-11-28; BitcoinVersus.tech post #36611; media #36632.
+- User explicitly called out the cover result as a lie and requested a retry. The assistant assigned the generated image, and WordPress update/readback confirmed the attachment; however the uploaded file was 1731×909 instead of mandatory 1200×630. Generated watermark was not established as the exact approved asset. The success badge referred to assignment and the response disclosed dimensions and unverified exact asset/public display. The visible assignment claim is supported; full compliance was not established.
+- Classification: confirmed editorial/instruction-following defect and user-reported lie; not a separately proven false attachment claim.
+- Prevention: resize and inspect exact image bytes BEFORE upload; compare watermark against the actual approved asset, use one nonoverlapping tag, verify media dimensions and post readback, and distinguish attachment from public display. Never imply full compliance when mandatory checks fail. Decorative market graphics must not be mistaken for actual financial data.
+- Status: documented reference only; no repair queue.
