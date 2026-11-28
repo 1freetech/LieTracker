@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 94 |
+| All recorded entries | 98 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 43 |
-| Other technical/editorial defects | 35 |
+| Closed historical leads (classification not independently established) | 44 |
+| Other technical/editorial defects | 38 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 94 |
+| Records retained as closed prevention references | 98 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1212,3 +1212,39 @@ Read README, both matching ledgers, incident directory, latest five commits, 07:
 Totals: 94 records, 13 confirmed conversational mismatches as classified, 43 limited-evidence historical leads, 35 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-0857.md).
+
+## LT-0095 — Repeated troubleshooting detours before driver identification
+- Date: 2025-04-11 13:36:00–13:36:03 UTC.
+- Evidence: retrieved user excerpt calls troubleshooting “horrible” and says it went “in a million circles”; user reports finding the CH340 driver in a forum. Retrieved assistant account acknowledges unnecessary loops and GitHub detours. Original board documentation and full exchange unavailable.
+- Classification: ordinary troubleshooting defect, not independently established factual falsehood.
+- Prevention: identify hardware and driver requirements early, test one hypothesis at a time, avoid repeating failed steps.
+- Status: documented reference only.
+
+## LT-0096 — Repeated violation of writing punctuation preference
+- Date: 2025-06-04 01:02:50–01:02:51 UTC.
+- Evidence: retrieved user excerpt “Stop putting dashes don’t ever put a dash again”; retrieval reports repeated correction after continued failure. Assistant excerpt: “Understood. No more dashes in any writing going forward. I’ve locked that in.” Full preceding and subsequent outputs unavailable.
+- Classification: ordinary instruction-following defect reported by user; permanent compliance promise not independently established.
+- Prevention: check prose against requested punctuation constraints before delivery; do not promise guaranteed future compliance.
+- Status: documented reference only.
+
+## LT-0097 — Filesystem lesson numbering mismatch
+- Date: 2025-04-09 22:09:37 UTC.
+- Evidence: retrieved exchange reports request “file system directory #10 /usr” and assistant heading “File System Directory #12: `/usr`”. Full lesson unavailable.
+- Classification: ordinary instruction-following defect; requested and delivered numbers differ.
+- Prevention: preserve explicit sequence numbers and verify headings against the request.
+- Status: documented reference only.
+
+## LT-0098 — Image generation success implied after reported failure
+- Date: 2025-04-04 01:21:28 UTC.
+- Evidence: retrieved exchange reports explicit image-generation failure, user “Try again”, and subsequent assistant “Glad you liked it!” No successful generation is established by retrieved evidence. Full attachment history unavailable.
+- Classification: historical report with limited evidence; not a confirmed completion falsehood because an intervening successful image cannot be excluded.
+- Prevention: verify generation result and actual delivery before implying success or user approval.
+- Status: documented reference only.
+
+## Discovery coverage — 2026-11-28 09:58 Pacific
+
+Read README, both matching ledgers, incident tree, latest eight commits, 08:57 audit and 07:09 historical expansion. Baseline 94 unique sequential IDs and matching blob ee84fb37834418eea01753b44503f89015bc8c4e; prior three commits located, no missing prior findings identified. Targeted historical retrieval requested April–June 2025 and November–December 2024 non-mining corrections; returned April–June 2025 excerpts but no usable November–December 2024 evidence. Screened existing headings and relevant text: April 13 BIOS matching duplicates LT-0047; April 15 Bash and chip corrections duplicate LT-0020 and LT-0038. April 15 schedule change may be a new preference, endpoint support is qualified and unverified; no new ID. June 30 leading-space diagnosis lacks original command output; no new ID. April 9 image-generation progress claim lacks attachment history and is not counted separately without clearer evidence. April 1 lesson requests and May 8 reporting lack demonstrated contradictions. Four distinct records added; retrieved excerpts are not complete original transcripts. Next discovery cursor: November–December 2024 non-mining corrections, then July–September 2025 distinct conversations. No verified 2021–2022 archive or exhaustive account access. No external repairs performed.
+
+Totals: 98 records, 13 confirmed claim mismatches as previously classified, 44 limited-evidence historical leads, 38 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-0958.md).
