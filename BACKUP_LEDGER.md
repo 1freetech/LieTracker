@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 102 |
+| All recorded entries | 104 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 13 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 47 |
+| Closed historical leads (classification not independently established) | 49 |
 | Other technical/editorial defects | 39 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 102 |
+| Records retained as closed prevention references | 104 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1292,3 +1292,25 @@ Read README, master, backup, incident directory, recent six commits, 10:57 audit
 Totals: 102 records, 13 confirmed mismatches as previously classified, 47 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-1159.md).
+
+## LT-0103 — Mining image title spelling correction
+- Date: 2025-08-04 10:36:48 UTC.
+- Evidence: historical retrieval reports user requested remake with title “THE FUTURE OF BITCOIN MINING MACHINE HASHRATE AND ASIC CHIP EFFICIENCY” after reported “MIHING” typo. Original image unavailable; distinct date from LT-0021.
+- Classification: historical report with limited evidence.
+- Prevention: inspect rendered title letter by letter against approved text before delivery.
+- Status: documented reference only.
+
+## LT-0104 — Incorrect equation retained in revised image
+- Date: 2025-11-30 10:11:55 UTC.
+- Evidence: retrieved user correction reports image repeatedly retained original incorrect equation despite correction, described as a “critical failure”; requested only corrected equation from screenshot. Original screenshot, equation and rendered images unavailable.
+- Classification: historical report with limited evidence; no independent mathematical finding.
+- Prevention: transcribe approved equation exactly and compare rendered output with reference before delivery.
+- Status: documented reference only.
+
+## Discovery coverage — 2026-11-28 12:58 Pacific
+
+Read README, both ledgers, incident directory, recent five commits, 11:59 audit and documentation-only policy. Baseline 102 sequential records, matching blob 1a1ace46fa1eb9b1e2622004e0761a8d1ced0d6e; prior audit and ledger commits present. Targeted July–December 2025 retrieval returned historical excerpts and summaries, not full transcripts. Screened against all ledger headings and relevant text: interpreter and graded-answer corrections duplicate LT-0039 and LT-0026; growth-rate disputes overlap LT-0017, LT-0018 and LT-0027. July chart corrections overlap prior chart topics and were not counted separately without clearer occurrence evidence. Two distinct image corrections recorded. Other retrieved private or insufficiently contextualized topics excluded from public writes. Next cursor: October–December 2025 distinct non-image corrections, then January–March 2026; July–September 2025 remains partially reviewed. No verified 2021–2022 archive or exhaustive account access. No external repairs.
+
+Totals: 104 records, 13 confirmed mismatches as previously classified, 49 limited-evidence historical leads, 39 other defects, 3 disproven/not substantiated; zero pending investigations or active repairs. Historical independent repair count unchanged at 1.
+
+Source: [hourly audit](incidents/2026-11-28-hourly-1258.md).
