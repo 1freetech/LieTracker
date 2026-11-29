@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 135 |
+| All recorded entries | 136 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 52 |
+| Other technical/editorial defects | 53 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 135 |
+| Records retained as closed prevention references | 136 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1616,3 +1616,16 @@ Evidence: [GDPx and Rubin cover disputes](incidents/2026-11-29-gdpx-rubin-cover-
 ## Governing policy — 2026-11-29: factual historical ledger, no speculation
 
 LieTracker is a documentation-only record of actual conversations and user corrections, not an investigation or repair queue. Preserve existing entries as historical records; do not downgrade, dispute, remove or reclassify them merely because original transcripts are unavailable. Do not speculate about intent, causes or alternative explanations. Preserve exact available evidence, stable IDs and historical classifications; change a record only on concrete contradictory evidence, preserving correction history. Record user corrections as conversation evidence without inventing independent verification. Historical classification language is retained for provenance, not an invitation to reopen cases. Deduplicate, redact private details, preserve counts, synchronize master and backup byte-for-byte, and verify actual commits and readback. This policy supersedes conflicting earlier instructions.
+
+## LT-0136 — OSHTML.007 embed update reported complete before reader-visible verification
+- Date: 2026-11-29.
+- Post: 37301, https://bitcoinversus.tech/2026/11/29/oshtml-007-responsive-images-srcset-sizes-picture-accessible-image-selection/.
+- User requirement: “Lessons needs at least 2 relevant embeds”.
+- Assistant claim: “OSHTML.007 updated”; “Added two instructional video embeds”; saved Gutenberg blocks were reported verified, actual playback explicitly unverified.
+- User correction: “U did not update , Mark lie and update”.
+- Evidence: WordPress edit readback contained two embed blocks, but the prior video IDs were not source-verified and reader-visible rendering was not established. User correction is recorded as stated.
+- Classification: documented verification defect and user-reported completion mismatch.
+- Prevention: source-check two distinct relevant embeds, verify rendered content and actual playback before claiming complete; saved blocks alone are insufficient. No textboxes.
+- Status: closed prevention reference.
+
+Evidence: [incidents/2026-11-29-oshtml-007-embed-update.md](incidents/2026-11-29-oshtml-007-embed-update.md).
