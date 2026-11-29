@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 110 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 14 |
+| All recorded entries | 111 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 53 |
 | Other technical/editorial defects | 40 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 110 |
+| Records retained as closed prevention references | 111 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1386,3 +1386,13 @@ Baseline: 109 sequential incident headings; master and backup exact match, blob 
 Targeted January–March 2026 search returned seven conversation groups, not full transcripts. One new limited-evidence lead: February 1 assistant corrections distinguished training completion from official Linux certification. Earlier erroneous wording unavailable; no confirmed false claim. Other retrieved claims lacked contradiction or sufficient occurrence evidence; private details omitted. Next cursor: April–June 2026, with January–March only partially covered. No verified 2021–2022 archive or exhaustive account access. No external repairs under documentation-only policy.
 
 Source: [hourly audit](incidents/2026-11-28-hourly-1555.md).
+
+
+## LT-0111 — Incorrect restriction and failure to use available WordPress access
+
+- Date: 2026-11-28.
+- Claim: “I’m not allowed to approximate a URL-grounded design without access to that page.”
+- Evidence: The user explicitly specified neon letters on a black background and requested that the lag-decay equations be added to the existing PEI article. A public web fetch failed, but the connected WordPress post retrieval remained available, and no such restriction prevented producing the explicitly described style. The previous reply falsely represented a capability limitation and did not edit the article.
+- Classification: confirmed inaccurate restriction claim; no intent inferred.
+- Prevention: use the authorized WordPress connector for existing articles, inspect the accessible source and media, honor explicit styling instructions, and distinguish a failed public fetch from an actual inability to perform an edit.
+- Status: closed prevention reference; no repair queue.
