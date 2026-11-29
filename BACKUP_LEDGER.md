@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 118 |
+| All recorded entries | 120 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 57 |
+| Closed historical leads (classification not independently established) | 59 |
 | Other technical/editorial defects | 43 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 118 |
+| Records retained as closed prevention references | 120 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1457,3 +1457,22 @@ Reconciled LT-0111; two new limited-evidence leads. See [hourly audit](incidents
 ## Discovery coverage — 2026-11-28 21:56 Pacific
 
 Three missed audit writes reconciled; two limited-evidence historical leads. Totals: 118 records, 15 confirmed, 57 limited-evidence, 43 other defects, 3 disproven/not substantiated. See [hourly audit](incidents/2026-11-28-hourly-2156.md). Next: remaining April–June topics (power conversion, hardware identification, pool documentation), then July–September 2026. No verified 2021–2022 archive.
+
+
+## LT-0119 — Misunderstood transformer request
+- Date: 2026-04-19, 22:40 UTC.
+- Evidence: Retrieved historical record includes user correction “its a c20 cable transformer”; assistant initially discussed C19-to-C20 cabling and later described such transformers as rare/non-consumer. User clarified the intended 240 V to 120 V step-down function. Full product evidence unavailable.
+- Classification: limited-evidence historical lead; misunderstanding of requested function, not proof of false product specifications.
+- Prevention: distinguish connector geometry from voltage conversion; establish input/output voltage and verify transformer specifications before recommending a cable.
+- Status: closed prevention reference.
+
+## LT-0120 — Premature power-failure diagnosis
+- Date: 2026-04-29, 18:21–18:23 UTC.
+- Evidence: Retrieved assistant excerpt attributed the fault to “power delivery instability / PSU rail collapse under load,” citing 0.03 V and zero hashrate. User supplied subsequent voltage recovery to 14.57–13.38 V and asked “so how is it a power failure.” Assistant revised its diagnosis away from full PSU failure. Final hardware diagnosis unavailable.
+- Classification: limited-evidence historical lead; premature causal inference, not proof that the PSU was healthy.
+- Prevention: inspect the complete time series and initialization state before inferring a persistent rail failure; distinguish transient readings from confirmed component faults.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-28 23:04 Pacific
+
+Two limited-evidence historical leads; totals 120 records, 15 confirmed, 59 limited-evidence, 43 other defects, 3 disproven/not substantiated. See [hourly audit](incidents/2026-11-28-hourly-2304.md). Next: July–September 2026 targeted retrieval; April–June remains partial. No verified 2021–2022 archive.
