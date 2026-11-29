@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 123 |
+| All recorded entries | 128 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 60 |
+| Closed historical leads (classification not independently established) | 65 |
 | Other technical/editorial defects | 45 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 123 |
+| Records retained as closed prevention references | 128 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1507,3 +1507,42 @@ Reconciled intervening LT-0121 procedural defect and stale summary totals: 121 r
 ## Discovery coverage — 2026-11-29 01:59 Pacific
 
 Reconciled existing LT-0122 and documented LT-0123. 123 records: 15 confirmed, 60 limited-evidence, 45 other defects, 3 disproven/not substantiated. Historical retrieval incomplete; cursor unchanged. See [hourly audit](incidents/2026-11-29-hourly-0159.md). No verified 2021–2022 archive.
+
+## LT-0124 — Wrong company selected for contact lookup
+- Date: 2026-09-14.
+- Retrieved conversation excerpt: user corrected “not micron”; assistant had supplied a Micron contact rather than the requested Supermicro contact and subsequently acknowledged the mismatch.
+- Classification: limited-evidence historical reference; original full response and contact accuracy not independently verified. Contact details omitted.
+- Prevention: resolve the named organization before retrieving contact information; verify official sources.
+- Status: closed prevention reference.
+
+## LT-0125 — Credential program name confused with designation
+- Date: 2026-07-28.
+- Retrieved user correction: “the program is osetp.” Assistant subsequently distinguished OSETP (program), OSETC (certification) and OSET (designation).
+- Classification: limited-evidence historical reference; complete original exchange unavailable.
+- Prevention: preserve established project naming and distinguish program, certification and designation.
+- Status: closed prevention reference.
+
+## LT-0126 — Profile URL substituted for individual social embed
+- Date: 2026-09-26.
+- Retrieved assistant acknowledgment: a Navitas profile was embedded instead of an individual tweet; assistant reported replacing it with a status URL. Actual rendering not independently verified.
+- Classification: limited-evidence historical reference.
+- Prevention: use the exact individual status URL and verify reader-visible embed and playback.
+- Status: closed prevention reference.
+
+## LT-0127 — Wrong project version updated
+- Date: 2026-09-18.
+- Retrieved user correction: version should be 1.127 rather than 1.07. Assistant acknowledged updating an old SDL prototype instead of the actual Godot project and reported correction. Repository state at that time not independently verified.
+- Classification: limited-evidence historical reference.
+- Prevention: verify active engine, repository path, version and requested architecture before editing; read back the actual target.
+- Status: closed prevention reference.
+
+## LT-0128 — Screenshot delivery claimed without attachment
+- Date: 2026-08-03.
+- Retrieved user correction: “you didnt post... u just said it ... stop lying.” Retrieved assistant acknowledgment indicates a VNish screenshot had not been attached and the specific tuning screenshot could not be verified.
+- Classification: limited-evidence historical reference, despite reported admission; original message and attachment state not independently retrieved.
+- Prevention: verify actual attachment delivery and relevance before claiming an image was supplied.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-29 03:00 Pacific
+
+Five new limited-evidence historical references, LT-0124–LT-0128. 128 records: 15 confirmed, 65 limited-evidence, 45 other defects, 3 disproven/not substantiated. July–September 2026 partially reviewed; continue remaining topics. April–June pool documentation outstanding. See [hourly audit](incidents/2026-11-29-hourly-0300.md). No verified 2021–2022 archive.
