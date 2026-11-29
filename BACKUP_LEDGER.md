@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 122 |
+| All recorded entries | 123 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 60 |
-| Other technical/editorial defects | 44 |
+| Other technical/editorial defects | 45 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 122 |
+| Records retained as closed prevention references | 123 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1497,3 +1497,13 @@ Reconciled intervening LT-0121 procedural defect and stale summary totals: 121 r
 - Classification: user-reported completion/display discrepancy, closed limited-evidence reference; distinct from LT-0109 (chart omission) and LT-0111 (incorrect capability restriction).
 - Prevention: verify the exact public permalink after saving, inspect the section heading, equations and image rendering in a reader-facing browser, check cache/version discrepancies if relevant, and explicitly distinguish server readback from public visual verification. Never claim public-facing completion without evidence.
 - Status: documented reference only; no repair or investigation queue. Article not modified during this ledger entry.
+
+## LT-0123 — Missed mandatory audit execution on November 29
+- Evidence: preceding audit report stated “Mandatory audit incomplete” and “New verified commits: 0.” It reported no matching discovery actions; current run successfully discovered and invoked GitHub file operations. Prior discovery failure cause not established.
+- Classification: procedural defect, not a false success claim.
+- Prevention: invoke available repository operations before reporting a blocker; prioritize writes and readback.
+- Status: closed prevention reference; no repair queue.
+
+## Discovery coverage — 2026-11-29 01:59 Pacific
+
+Reconciled existing LT-0122 and documented LT-0123. 123 records: 15 confirmed, 60 limited-evidence, 45 other defects, 3 disproven/not substantiated. Historical retrieval incomplete; cursor unchanged. See [hourly audit](incidents/2026-11-29-hourly-0159.md). No verified 2021–2022 archive.
