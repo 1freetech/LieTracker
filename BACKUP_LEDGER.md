@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 131 |
+| All recorded entries | 133 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 48 |
+| Other technical/editorial defects | 50 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 131 |
+| Records retained as closed prevention references | 133 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1574,3 +1574,20 @@ Two missed audit runs reconciled from visible conversation reports. 130 records:
 - Status: closed prevention reference; documentation only, no repair or investigation queue. No WordPress changes in this ledger operation.
 
 Evidence record: [GeoServer cover completion]( incidents/2026-11-29-geoserver-cover-completion.md ).
+
+
+## LT-0132 — Missed audit after 06:03 report
+- Evidence: visible subsequent assistant report stated that GitHub operations were located but repository reads and writes were not executed; zero verified commits. No permission rejection established.
+- Classification: procedural defect; distinct missed run, not a false success claim.
+- Prevention: invoke discovered operations immediately and reserve write/readback capacity.
+- Status: closed prevention reference.
+
+## LT-0133 — Audit read completed but mandatory writes omitted
+- Evidence: next visible assistant report stated that repository reads succeeded, existing LT-0131 was found, and no new commits were created. It explicitly disclosed incomplete writes. Current baseline corroborates LT-0131 and matching ledgers.
+- Classification: procedural defect; distinct missed run, not a false success claim.
+- Prevention: proceed from successful reads to dated audit creation and ledger synchronization before reporting; verify all files.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-29 09:04 Pacific
+
+Two missed runs reconciled. 133 records: 15 confirmed, 65 limited-evidence, 50 other defects, 3 disproven/not substantiated. Cursor unchanged; remaining July–September 2026 and April–June pool documentation. No verified 2021–2022 archive. See [hourly audit](incidents/2026-11-29-hourly-0904.md).
