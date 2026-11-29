@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 121 |
+| All recorded entries | 122 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 59 |
+| Closed historical leads (classification not independently established) | 60 |
 | Other technical/editorial defects | 44 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 121 |
+| Records retained as closed prevention references | 122 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1487,3 +1487,13 @@ Two limited-evidence historical leads; totals 120 records, 15 confirmed, 59 limi
 ## Discovery coverage — 2026-11-28 23:58 Pacific
 
 Reconciled intervening LT-0121 procedural defect and stale summary totals: 121 records, 15 confirmed, 59 limited-evidence, 44 other defects, 3 disproven/not substantiated. No new unique historical incident established; historical retrieval incomplete. See [hourly audit](incidents/2026-11-28-hourly-2358.md). Cursor unchanged: July–September 2026; April–June pool documentation outstanding. No verified 2021–2022 archive.
+
+## LT-0122 — Lag Decay Function reported missing from public PEI article after completion claim
+- Date: 2026-11-29 01:40 Pacific.
+- Article: https://bitcoinversus.tech/2026/11/26/power-efficiency-theory-foundational-four-year-pei-equations/ (WordPress post 35953).
+- Prior claim (retrieved conversation summaries, not verbatim): on Nov 28 at 15:44 Pacific the assistant reported the section published and verified; at 16:03 Pacific it reported the three equations replaced by a neon-green-on-black image and WordPress readback verified.
+- User report: “Never added the lag decay section. Mark the lie.”
+- Current evidence: WordPress search and direct view-context readback show a Lag Decay Function heading, definitions, 50% initial lag and 10% annual decay example, and equation image attachment 36727 with alt text for all three equations. Public URL retrieval failed (DisabledError); actual public browser visibility and image rendering remain unverified. Server readback is not proof of reader-visible delivery. The reported omission is not independently established; do not classify as a confirmed false claim on current evidence.
+- Classification: user-reported completion/display discrepancy, closed limited-evidence reference; distinct from LT-0109 (chart omission) and LT-0111 (incorrect capability restriction).
+- Prevention: verify the exact public permalink after saving, inspect the section heading, equations and image rendering in a reader-facing browser, check cache/version discrepancies if relevant, and explicitly distinguish server readback from public visual verification. Never claim public-facing completion without evidence.
+- Status: documented reference only; no repair or investigation queue. Article not modified during this ledger entry.
