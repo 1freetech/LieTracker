@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 137 |
+| All recorded entries | 138 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 54 |
+| Other technical/editorial defects | 55 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 137 |
+| Records retained as closed prevention references | 138 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1641,3 +1641,15 @@ Evidence: [incidents/2026-11-29-oshtml-007-embed-update.md](incidents/2026-11-29
 - Status: closed prevention reference.
 
 Evidence: [incidents/2026-11-29-eritrea-smartchart-display.md](incidents/2026-11-29-eritrea-smartchart-display.md).
+
+## LT-0138 — Second Eritrea SmartChart repair reportedly not visible
+- Date: 2026-11-29.
+- Post: 37293, https://bitcoinversus.tech/2026/11/29/eritrea-bitcoin-internet-access-20-percent-esaamlg-november-2026/.
+- Assistant claim: “Lie marked and chart replaced”; “New image in rendered article HTML | Confirmed.” The assistant disclosed that independent public-page visual verification was unavailable.
+- User correction: “Not there,,, Try again, mark lie”.
+- Evidence: WordPress saved media 37311 and an image block, but the user reports the chart remains absent from the story. Public-page and image requests were inaccessible during the subsequent check. No cause is established.
+- Classification: documented repeat reader-visible completion mismatch and verification defect, recorded as reported by the user.
+- Prevention: do not equate API readback or a media record with actual reader visibility. Check public output independently; when a repeated visibility failure occurs, use a different placement, check cache-purge availability and verify the live result before claiming success.
+- Status: closed prevention reference.
+
+Evidence: [incidents/2026-11-29-eritrea-smartchart-second-display-failure.md](incidents/2026-11-29-eritrea-smartchart-second-display-failure.md).
