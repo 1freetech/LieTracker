@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 136 |
+| All recorded entries | 137 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 53 |
+| Other technical/editorial defects | 54 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 136 |
+| Records retained as closed prevention references | 137 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1629,3 +1629,15 @@ LieTracker is a documentation-only record of actual conversations and user corre
 - Status: closed prevention reference.
 
 Evidence: [incidents/2026-11-29-oshtml-007-embed-update.md](incidents/2026-11-29-oshtml-007-embed-update.md).
+
+## LT-0137 — Eritrea SmartChart reportedly absent from live story after completion claim
+- Date: 2026-11-29.
+- Post: 37293, https://bitcoinversus.tech/2026/11/29/eritrea-bitcoin-internet-access-20-percent-esaamlg-november-2026/.
+- Assistant claim: “SmartChart added to the Eritrea story”; “Chart present in rendered WordPress content.”
+- User correction: “It’s here but in story mark lie and try again”.
+- Evidence: The prior assistant displayed the waffle chart in chat; WordPress readback contained an external GitHub SVG image tag, but reader-visible image display was not verified. The user reports the chart missing in the story.
+- Classification: documented verification defect and user-reported completion mismatch.
+- Prevention: use a WordPress-hosted PNG attachment for SmartChart publication, verify attachment MIME/dimensions and saved article image reference, then independently check live image rendering before claiming reader-visible completion. Chat preview and saved HTML are not proof of public visibility.
+- Status: closed prevention reference.
+
+Evidence: [incidents/2026-11-29-eritrea-smartchart-display.md](incidents/2026-11-29-eritrea-smartchart-display.md).
