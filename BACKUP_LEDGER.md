@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 128 |
+| All recorded entries | 130 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 45 |
+| Other technical/editorial defects | 47 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 128 |
+| Records retained as closed prevention references | 130 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1546,3 +1546,19 @@ Reconciled existing LT-0122 and documented LT-0123. 123 records: 15 confirmed, 6
 ## Discovery coverage — 2026-11-29 03:00 Pacific
 
 Five new limited-evidence historical references, LT-0124–LT-0128. 128 records: 15 confirmed, 65 limited-evidence, 45 other defects, 3 disproven/not substantiated. July–September 2026 partially reviewed; continue remaining topics. April–June pool documentation outstanding. See [hourly audit](incidents/2026-11-29-hourly-0300.md). No verified 2021–2022 archive.
+
+## LT-0129 — Missed mandatory audit after 03:00 report
+- Evidence: subsequent assistant report stated “Mandatory repository verification incomplete” and “New verified commits | 0”; no permission rejection established.
+- Classification: procedural defect; distinct missed run, not a false success claim.
+- Prevention: execute repository reads and writes before reporting; reserve verification resources.
+- Status: closed prevention reference.
+
+## LT-0130 — Second consecutive missed mandatory audit
+- Evidence: next assistant report stated “GitHub file retrieval, creation, update and commit operations were successfully located. However, repository reads and writes were not executed.” It reported zero verified commits.
+- Classification: procedural defect; distinct missed run, not a false success claim.
+- Prevention: immediately invoke discovered operations; verify actual commit and file readback.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-29 06:03 Pacific
+
+Two missed audit runs reconciled from visible conversation reports. 130 records: 15 confirmed, 65 limited-evidence, 47 other defects, 3 disproven/not substantiated. Historical cursor unchanged: remaining July–September 2026 and April–June pool documentation. No verified 2021–2022 archive. See [hourly audit](incidents/2026-11-29-hourly-0603.md).
