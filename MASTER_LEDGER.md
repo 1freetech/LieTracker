@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 113 |
+| All recorded entries | 118 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 55 |
-| Other technical/editorial defects | 40 |
+| Closed historical leads (classification not independently established) | 57 |
+| Other technical/editorial defects | 43 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 113 |
+| Records retained as closed prevention references | 118 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1417,3 +1417,43 @@ Source: [hourly audit](incidents/2026-11-28-hourly-1555.md).
 ## Discovery coverage — 2026-11-28 17:59 Pacific
 
 Reconciled LT-0111; two new limited-evidence leads. See [hourly audit](incidents/2026-11-28-hourly-1759.md) for evidence, Git history reconciliation and coverage cursor. Next: remaining April–June 2026 non-mining topics, then July–September 2026. No exhaustive account access or verified 2021–2022 archive.
+
+
+## LT-0114 — Missed mandatory audit write — first report after 17:59
+- Date: 2026-11-28; ordered by visible conversation, exact times unavailable.
+- Evidence: Visible report: “New audit file not committed.” The report disclosed noncompletion; no new commits were reported. Recent repository history and incident directory show no later audit after 17:59 before this run.
+- Classification: procedural defect, not a false success claim.
+- Prevention: prioritize repository writes and exact readback before optional searches; document failures without inventing a permission error.
+- Status: closed prevention reference; no repair queue.
+
+## LT-0115 — Missed mandatory audit write — second report after 17:59
+- Date: 2026-11-28; ordered by visible conversation, exact times unavailable.
+- Evidence: Visible report: “Audit incomplete — no new commit.” The report disclosed noncompletion; no new commits were reported. Recent repository history and incident directory show no later audit after 17:59 before this run.
+- Classification: procedural defect, not a false success claim.
+- Prevention: prioritize repository writes and exact readback before optional searches; document failures without inventing a permission error.
+- Status: closed prevention reference; no repair queue.
+
+## LT-0116 — Missed mandatory audit write — third report after 17:59
+- Date: 2026-11-28; ordered by visible conversation, exact times unavailable.
+- Evidence: Visible report: “Dated audit file | Not committed”. The report disclosed noncompletion; no new commits were reported. Recent repository history and incident directory show no later audit after 17:59 before this run.
+- Classification: procedural defect, not a false success claim.
+- Prevention: prioritize repository writes and exact readback before optional searches; document failures without inventing a permission error.
+- Status: closed prevention reference; no repair queue.
+
+## LT-0117 — Unsupported multi-agent inference
+- Date: 2026-04-15, 20:56 UTC.
+- Evidence: retrieved historical user correction challenged the source of a multi-agent claim; recalled assistant acknowledgment “inference ≠ confirmed reality” corrected the description to one agent with integrations. Original preceding claim unavailable.
+- Classification: limited-evidence historical lead.
+- Prevention: distinguish integrations and workflows from independently orchestrated agents; do not infer architecture from interface count.
+- Status: closed prevention reference.
+
+## LT-0118 — Overconfident laptop failure diagnosis
+- Date: 2026-04-26, 03:07 UTC.
+- Evidence: recalled assistant asserted “Motherboard / GPU-level failure” and “100% not OS or driver” based on reported display symptoms. No component test or final diagnosis available.
+- Classification: limited-evidence historical lead; certainty unsupported by retrieved evidence, actual diagnosis unknown.
+- Prevention: distinguish symptoms from confirmed component failure; qualify hypotheses and require diagnostic evidence before categorical exclusions.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-28 21:56 Pacific
+
+Three missed audit writes reconciled; two limited-evidence historical leads. Totals: 118 records, 15 confirmed, 57 limited-evidence, 43 other defects, 3 disproven/not substantiated. See [hourly audit](incidents/2026-11-28-hourly-2156.md). Next: remaining April–June topics (power conversion, hardware identification, pool documentation), then July–September 2026. No verified 2021–2022 archive.
