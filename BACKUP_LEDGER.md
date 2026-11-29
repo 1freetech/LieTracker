@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 138 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 15 |
+| All recorded entries | 141 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 55 |
+| Other technical/editorial defects | 57 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 138 |
+| Records retained as closed prevention references | 141 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1653,3 +1653,28 @@ Evidence: [incidents/2026-11-29-eritrea-smartchart-display.md](incidents/2026-11
 - Status: closed prevention reference.
 
 Evidence: [incidents/2026-11-29-eritrea-smartchart-second-display-failure.md](incidents/2026-11-29-eritrea-smartchart-second-display-failure.md).
+
+## LT-0139 — Incorrect WordPress connector availability statement
+- Date: 2026-09-24.
+- Evidence: retrieved conversation excerpt: assistant admitted “my previous statement that I did not have the WordPress connector was incorrect.”
+- Classification: confirmed claim mismatch by assistant admission.
+- Prevention: check and invoke available connector before claiming it is unavailable.
+- Status: closed prevention reference.
+
+## LT-0140 — Audit write omitted after policy update
+- Date: 2026-11-29.
+- Evidence: visible report headed “Current audit incomplete” after the policy update stated that required reads and writes were not executed; zero new verified commits.
+- Classification: procedural defect.
+- Prevention: execute repository writes and readback before final report.
+- Status: closed prevention reference.
+
+## LT-0141 — Subsequent audit retrieved repository but omitted writes
+- Date: 2026-11-29.
+- Evidence: visible subsequent report headed “Repository retrieved; current audit write incomplete” reported 138 existing records and zero new commits.
+- Classification: procedural defect.
+- Prevention: commit dated audit and synchronize ledgers before reporting.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-29 13:56 Pacific
+
+September 16–30 excerpts reviewed selectively; remaining July–September and April–June pool documentation still partial. 141 records. See [dated audit](incidents/2026-11-29-hourly-1356.md). No verified 2021–2022 archive.
