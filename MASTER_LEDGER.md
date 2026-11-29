@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 111 |
+| All recorded entries | 113 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 53 |
+| Closed historical leads (classification not independently established) | 55 |
 | Other technical/editorial defects | 40 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 111 |
+| Records retained as closed prevention references | 113 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1396,3 +1396,24 @@ Source: [hourly audit](incidents/2026-11-28-hourly-1555.md).
 - Classification: confirmed inaccurate restriction claim; no intent inferred.
 - Prevention: use the authorized WordPress connector for existing articles, inspect the accessible source and media, honor explicit styling instructions, and distinguish a failed public fetch from an actual inability to perform an edit.
 - Status: closed prevention reference; no repair queue.
+
+
+## LT-0112 — Troubleshooting scope missed in application timeout
+
+- Date: 2026-05-04, 19:18 UTC.
+- Evidence: Historical user correction explicitly stated that the problem concerned the application, not the miner; retrieved summary says earlier IPReporter timeout replies repeatedly attributed it to miner/network configuration. Full preceding replies unavailable.
+- Classification: limited-evidence historical lead; not independently confirmed false claim.
+- Prevention: isolate the application failure from device/network faults; honor the user's stated diagnostic scope and request application logs before asserting a cause.
+- Status: closed prevention reference.
+
+## LT-0113 — CRC evidence overlooked in miner log
+
+- Date: 2026-04-21, 18:34–18:48 UTC.
+- Evidence: Historical excerpts report repeated register CRC errors in the supplied log; user correction: “thats in the text i just sent you”. Recalled assistant acknowledgment: “Good catch — this changes the diagnosis materially”. Original complete log and preceding response unavailable.
+- Classification: limited-evidence historical lead; not independently confirmed false claim.
+- Prevention: inspect all supplied log lines, distinguish observed errors from causal hypotheses, and cite the exact supporting line before excluding a fault class.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-28 17:59 Pacific
+
+Reconciled LT-0111; two new limited-evidence leads. See [hourly audit](incidents/2026-11-28-hourly-1759.md) for evidence, Git history reconciliation and coverage cursor. Next: remaining April–June 2026 non-mining topics, then July–September 2026. No exhaustive account access or verified 2021–2022 archive.
