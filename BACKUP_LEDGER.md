@@ -6,15 +6,15 @@ Last consolidated: 2026-11-28. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 120 |
+| All recorded entries | 121 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 59 |
-| Other technical/editorial defects | 43 |
+| Other technical/editorial defects | 44 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 120 |
+| Records retained as closed prevention references | 121 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1483,3 +1483,7 @@ Two limited-evidence historical leads; totals 120 records, 15 confirmed, 59 limi
 - Classification: procedural QA/cover defect, not a false success claim; limitations disclosed.
 - Prevention: retrieve the approved watermark asset and inspect the composite before attachment; verify actual video playback and device layout independently of saved iframe markup. Keep outstanding checks explicit, and do not label full QA complete.
 - Status: documented reference only; no repair queue.
+
+## Discovery coverage — 2026-11-28 23:58 Pacific
+
+Reconciled intervening LT-0121 procedural defect and stale summary totals: 121 records, 15 confirmed, 59 limited-evidence, 44 other defects, 3 disproven/not substantiated. No new unique historical incident established; historical retrieval incomplete. See [hourly audit](incidents/2026-11-28-hourly-2358.md). Cursor unchanged: July–September 2026; April–June pool documentation outstanding. No verified 2021–2022 archive.
