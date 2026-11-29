@@ -1612,3 +1612,7 @@ Two missed runs reconciled. 133 records: 15 confirmed, 65 limited-evidence, 50 o
 - Status: closed prevention reference.
 
 Evidence: [GDPx and Rubin cover disputes](incidents/2026-11-29-gdpx-rubin-cover-dispute.md).
+
+## Governing policy — 2026-11-29: factual historical ledger, no speculation
+
+LieTracker is a documentation-only record of actual conversations and user corrections, not an investigation or repair queue. Preserve existing entries as historical records; do not downgrade, dispute, remove or reclassify them merely because original transcripts are unavailable. Do not speculate about intent, causes or alternative explanations. Preserve exact available evidence, stable IDs and historical classifications; change a record only on concrete contradictory evidence, preserving correction history. Record user corrections as conversation evidence without inventing independent verification. Historical classification language is retained for provenance, not an invitation to reopen cases. Deduplicate, redact private details, preserve counts, synchronize master and backup byte-for-byte, and verify actual commits and readback. This policy supersedes conflicting earlier instructions.
