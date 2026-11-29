@@ -1476,3 +1476,10 @@ Three missed audit writes reconciled; two limited-evidence historical leads. Tot
 ## Discovery coverage — 2026-11-28 23:04 Pacific
 
 Two limited-evidence historical leads; totals 120 records, 15 confirmed, 59 limited-evidence, 43 other defects, 3 disproven/not substantiated. See [hourly audit](incidents/2026-11-28-hourly-2304.md). Next: July–September 2026 targeted retrieval; April–June remains partial. No verified 2021–2022 archive.
+
+## LT-0121 — OSGo.007 incomplete cover and functional multimedia QA
+- Date: 2026-11-29 (WordPress publication date).
+- Evidence: post 36869 published; server readback confirms two YouTube iframe IDs Uv4ZLaV6a9g and 1sM2bDSz5QA, no boxed markup, and featured media 36863 at 1200×630. Approved watermark binary retrieval failed DNS in the execution container; the credited cropped photograph has no approved tag. Actual playback and desktop/mobile pixel testing were not performed. Publication status and Go runtime/vet results are supported, but full release standard is not met.
+- Classification: procedural QA/cover defect, not a false success claim; limitations disclosed.
+- Prevention: retrieve the approved watermark asset and inspect the composite before attachment; verify actual video playback and device layout independently of saved iframe markup. Keep outstanding checks explicit, and do not label full QA complete.
+- Status: documented reference only; no repair queue.
