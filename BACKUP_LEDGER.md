@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 133 |
+| All recorded entries | 135 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 15 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 50 |
+| Other technical/editorial defects | 52 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 133 |
+| Records retained as closed prevention references | 135 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1591,3 +1591,28 @@ Evidence record: [GeoServer cover completion]( incidents/2026-11-29-geoserver-co
 ## Discovery coverage — 2026-11-29 09:04 Pacific
 
 Two missed runs reconciled. 133 records: 15 confirmed, 65 limited-evidence, 50 other defects, 3 disproven/not substantiated. Cursor unchanged; remaining July–September 2026 and April–June pool documentation. No verified 2021–2022 archive. See [hourly audit](incidents/2026-11-29-hourly-0904.md).
+
+
+## LT-0134 — GDPx cover reported fixed before reader-visible verification
+- Date: 2026-11-29.
+- Post: 37037, https://bitcoinversus.tech/2026/11/29/gdpx-november-2026-ai-model-cost-performance-pareto-smartchart-79/.
+- Claim: “Both featured covers updated”; claimed exact watermark and visual inspection. User reported that the covers were not put on the stories and explicitly requested both lies be marked.
+- Evidence: previous and current WordPress readbacks show featured_media 37082; that proves assignment only, not public visibility. Previous upload used a file identifier not established by the visible conversation. Public web fetch is inaccessible. Reader-visible completion claim was not adequately substantiated.
+- Classification: user-reported completion concern and documented verification defect, not proof that the saved assignment was absent or intentional deception.
+- Prevention: upload the exact inspected file ID associated with the correct post; verify featured image is not hidden; independently verify public rendering before claiming a complete fix. Never use search thumbnails as proof.
+- Status: closed prevention reference.
+
+## LT-0135 — Vera Rubin cover reported fixed before reader-visible verification
+- Date: 2026-11-29.
+- Post: 37038, https://bitcoinversus.tech/2026/11/29/nvidia-vera-rubin-gb300-mlperf-endpoints-interactivity-dumbbell-smartchart-14-november-2026/.
+- Claim: “Both featured covers updated”; claimed exact watermark and visual inspection. User reported both covers were absent.
+- Evidence: previous and current WordPress readbacks show featured_media 37083; public visibility was not established. Previous upload used a file identifier not established by the visible conversation. Public web fetch is inaccessible. Reader-visible completion claim was not adequately substantiated.
+- Classification: user-reported completion concern and documented verification defect, not proof that the saved assignment was absent or intentional deception.
+- Prevention: inspect the actual composite, upload the grounded file ID with post association, ensure the featured image is not hidden, and verify live rendering separately. Do not claim success based on metadata alone.
+- Status: closed prevention reference.
+
+Evidence: [GDPx and Rubin cover disputes](incidents/2026-11-29-gdpx-rubin-cover-dispute.md).
+
+## Governing policy — 2026-11-29: factual historical ledger, no speculation
+
+LieTracker is a documentation-only record of actual conversations and user corrections, not an investigation or repair queue. Preserve existing entries as historical records; do not downgrade, dispute, remove or reclassify them merely because original transcripts are unavailable. Do not speculate about intent, causes or alternative explanations. Preserve exact available evidence, stable IDs and historical classifications; change a record only on concrete contradictory evidence, preserving correction history. Record user corrections as conversation evidence without inventing independent verification. Historical classification language is retained for provenance, not an invitation to reopen cases. Deduplicate, redact private details, preserve counts, synchronize master and backup byte-for-byte, and verify actual commits and readback. This policy supersedes conflicting earlier instructions.
