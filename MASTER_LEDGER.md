@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 154 |
+| All recorded entries | 157 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 70 |
+| Other technical/editorial defects | 73 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 154 |
+| Records retained as closed prevention references | 157 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1828,3 +1828,14 @@ Evidence: [incident](incidents/2026-11-29-osshakespeare-005-release-qa.md).
 - Status: closed prevention reference.
 
 Evidence: [incident](incidents/2026-11-29-osdotnet-006-release-qa.md).
+
+## LT-0157 — Hourly audit omitted after publication-nonexecution commit
+- Date: 2026-11-29.
+- Evidence: subsequent assistant report stated “the current hourly audit did not execute fresh repository reads, historical searches or mandatory writes” and reported zero new commits.
+- Classification: documented procedural nonexecution, not a false success claim.
+- Prevention: perform mandatory repository writes and readback before reporting; reserve capacity for verification.
+- Status: closed prevention reference.
+
+## Discovery coverage — 2026-11-29 17:55 Pacific
+
+Reviewed visible subsequent audit response and prior publication-nonexecution record. Historical archive cursor unchanged; older July–September and April–June coverage remains partial. No verified 2021–2022 archive. Reconciled two existing release-standard entries omitted from summary counts and added LT-0157. See [dated audit](incidents/2026-11-29-hourly-1755.md).
