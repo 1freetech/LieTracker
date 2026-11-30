@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 163 |
+| All recorded entries | 164 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 73 |
+| Other technical/editorial defects | 74 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 163 |
+| Records retained as closed prevention references | 164 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1952,3 +1952,20 @@ README, full master and backup, preceding 07:57 audit and six recent commits ret
 ## Discovery coverage — 2026-11-30 09:57 Pacific
 
 README, full master and backup, preceding 09:01 audit, 128 incident directory entries and six recent commits retrieved; all three preceding commits present. Baseline ledgers identical. Targeted February–June 2024 and October 2025 retrieval returned April 25 Cisco reset, May 7 BIOS image-generation promise, June 6 Python list syntax diagnosis and June 12 Cisco configuration-save suggestions. No explicit user correction or complete original artifact was retrieved; the image promise excerpt does not establish the full attachment history. June 6 date already appears in ledger. No distinct new incident established. Coverage cursor: four 2024 assistant excerpts reviewed; October 2025 no matching excerpt returned; coverage partial. No verified 2021–2022 archive. No external repairs or classification changes. Existing totals preserved: 163 unique IDs (16 confirmed, 71 historical limited-evidence, 73 technical/editorial defects, 3 other historical classifications). See [dated audit](incidents/2026-11-30-hourly-0957.md).
+
+## LT-0164 — Incorrect weekday after calendar correction
+- Date: 2025-07-01.
+- Evidence: Retrieved user excerpt: “Friday is the 4th of July not Thursday re asses”. Retrieved assistant response acknowledged the correction but stated “Thursday: July 4” and identified Friday as July 5.
+- Finding: Ordinary factual calendar error; July 4, 2025 was Friday. No intent inferred. Evidence is excerpt-based, not a full transcript.
+- Prevention: Calculate weekday from the actual year and date before responding; recheck corrected dates rather than repeating the original error.
+- Status: Historical prevention reference; no external repair.
+- Source: [dated audit](incidents/2026-11-30-hourly-1055.md).
+
+## Discovery coverage — 2026-11-30 10:55 Pacific
+
+README, full master and backup, preceding 09:57 audit, 129 incident directory entries and six recent commits retrieved. Previous three commits present; baseline contents and blob SHA identical.
+
+Historical retrieval targeted January–March 2024 and July–September 2025. July 2025 excerpts rediscovered LT-0017, LT-0023, LT-0024, LT-0026 and LT-0027. July 1 calendar correction is distinct: user said “Friday is the 4th of July not Thursday re asses”; retrieved assistant response acknowledged correction but again stated “Thursday: July 4” and Friday July 5. July 4, 2025 was Friday (Gregorian calendar). LT-0164 records an ordinary factual error, not inferred intent. July 19 chart line request and July 22 motor/HMI challenge lack sufficient assistant context to establish distinct errors; August 20 scope and formatting requests alone do not establish errors. No early-2024 excerpt returned.
+
+Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts reviewed; partial coverage only. No verified 2021–2022 archive. No external repairs or existing classification changes. New unique incident: 1; totals 164 (16 confirmed claim/completion mismatches, 71 historical limited-evidence, 74 technical/editorial defects including ordinary factual errors, 3 other historical classifications). No private details included.
+
