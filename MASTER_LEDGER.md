@@ -1,6 +1,6 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
@@ -1904,3 +1904,7 @@ Retrieved January–March 2026 conversation excerpts; four unique corrections re
 ## Discovery coverage — 2026-11-29 23:03 Pacific
 
 Targeted January 2026 and December 2025 search reviewed three January excerpts; no new unique incidents established. December 2025 retrieval yielded no matching excerpt. Coverage remains partial. See [dated audit](incidents/2026-11-29-hourly-2303.md).
+
+## Discovery coverage — 2026-11-30 00:07 Pacific
+
+Targeted 2025 retrieval returned excerpts on directory notices, ECC truncation, IBM–AMD placeholder links, storage terminology, networking, shell commands and a title typo. Directory notice, ECC and IBM–AMD dates already appear in the ledger. Other excerpts do not establish a distinct error with sufficient evidence; no new IDs or classification changes. Coverage cursor: 2025 January–August targeted excerpt review, partial; earlier cursors retained. No verified 2021–2022 archive. No external repairs. Full directory enumeration and fresh Git history review not completed. See [dated audit](incidents/2026-11-30-hourly-0007.md).
