@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 165 |
+| All recorded entries | 166 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 75 |
+| Other technical/editorial defects | 76 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 165 |
+| Records retained as closed prevention references | 166 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1981,3 +1981,14 @@ Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts rev
 - Prevention: Complete the actual upload and attachment before reporting a cover fix; inspect exact 1200×630 pixels and single approved bottom-left watermark, then independently inspect public rendering. State unverified steps explicitly; do not substitute a plan or image-generation attempt for a repair.
 - Status: Historical prevention reference. Repair requested separately in the current conversation.
 - Source: [incident](incidents/2026-11-30-osemojicode-005-cover-noncompletion.md).
+
+## LT-0166 — OSEmojicode.005 second cover repair disputed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #37962.
+- User correction: “Mark lie 2nd time and try again”.
+- Evidence: Previous response reported replacement media #37965 assigned and displayed a locally generated 1200×630 pixel-art source with recreated watermark; it acknowledged that the approved asset was not used and public-page visual inspection was unverified. Fresh WordPress readback still reports featured_media 37965. User disputes the repair; no inference about the cause or actual public pixels is made.
+- Classification: User-designated lie; second distinct cover compliance/verification defect.
+- Prevention: Use the approved watermark asset once, choose visually rich relevant art in the proper rotation, inspect actual uploaded pixels and public reader-visible cover before declaring the repair complete. Do not substitute attachment metadata for visual QA.
+- Status: Historical prevention reference; separate cover repair requested.
+- Source: [incident](incidents/2026-11-30-osemojicode-005-second-cover-dispute.md).
