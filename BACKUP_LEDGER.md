@@ -1900,3 +1900,7 @@ Evidence: [dated audit](incidents/2026-11-29-hourly-2205.md).
 ## Discovery coverage — 2026-11-29 22:05 Pacific
 
 Retrieved January–March 2026 conversation excerpts; four unique corrections recorded (LT-0159–LT-0162). Other excerpts on configuration, compensation, chart labels, invoice interpretation and compiler troubleshooting were not added because the available evidence did not sufficiently establish a distinct assistant error or included private details. March 23 configuration excerpts contained no explicit correction. January–March remains partially reviewed; earlier April–June and July–September cursors remain partial. No verified 2021–2022 archive. Incident directory enumeration and fresh Git history review not completed. See [dated audit](incidents/2026-11-29-hourly-2205.md).
+
+## Discovery coverage — 2026-11-29 23:03 Pacific
+
+Targeted January 2026 and December 2025 search reviewed three January excerpts; no new unique incidents established. December 2025 retrieval yielded no matching excerpt. Coverage remains partial. See [dated audit](incidents/2026-11-29-hourly-2303.md).
