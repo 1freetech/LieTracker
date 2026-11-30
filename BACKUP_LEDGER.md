@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 162 |
+| All recorded entries | 163 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 70 |
+| Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 73 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 162 |
+| Records retained as closed prevention references | 163 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1920,3 +1920,15 @@ Targeted historical retrieval for 2023–October 2024 and September–December 2
 ## Discovery coverage — 2026-11-30 03:02 Pacific
 
 Targeted January–June 2024 and September–December 2025 retrieval returned one January 10, 2024 Windows account-renaming command excerpt, without a user correction or concrete contradictory evidence. No new unique incident established. No matching late-2025 excerpt retrieved. Coverage cursor: January 10, 2024 excerpt reviewed; both periods remain partial. README, both full ledgers and prior 01:56 audit reviewed; baseline ledgers identical. Incident directory listing returned 122 entries; six recent Git commits retrieved, including all three prior-run commits. No verified 2021–2022 archive. No external repairs or classification changes. See [dated audit](incidents/2026-11-30-hourly-0302.md).
+
+## LT-0163 — Windows esptool executable correction
+
+- Date: 2025-09-04 14:55–14:56 UTC.
+- Retrieved assistant excerpt used `esptool.py` in Windows commands. User correction: “its not ‘esptool.py’ its just esptool we're in windows”.
+- Classification: historical user-documented correction; installed environment not independently tested.
+- Prevention: verify platform-specific executable names and installed CLI before providing commands.
+- Source: targeted historical conversation retrieval, 2026-11-30; [dated audit](incidents/2026-11-30-hourly-0356.md).
+
+## Discovery coverage — 2026-11-30 03:56 Pacific
+
+Targeted late-2025 retrieval returned September 4 Bitaxe troubleshooting and command correction, November 27 chart diagnosis, November 30 equation image, December 11–13 efficiency correction and December 26 duplicate code. Four latter subjects already recorded as LT-0048, LT-0104, LT-0046 and LT-0107. September command correction is new LT-0163; other troubleshooting excerpts establish no distinct correction. Coverage cursor: late-2025 targeted excerpts, partial. README, both ledgers, prior 03:02 audit, 123 directory entries and six recent commits retrieved. Baseline ledgers identical. No verified 2021–2022 archive. No external repairs or reclassification.
