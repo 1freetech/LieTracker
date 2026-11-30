@@ -2038,3 +2038,14 @@ Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts rev
 - Prevention: Preserve native featured-image visibility, avoid substituting in-body images for the requested cover, check actual public image and page rendering, and report limits accurately.
 - Status: Historical prevention reference; separate repair requested.
 - Source: [incident](incidents/2026-11-30-braiins-toolbox-second-cover-dispute.md).
+
+
+## Coverage update — 2026-11-30 13:03 Pacific
+
+README, master, backup, 136 incident directory entries, 10:55 audit and eight recent commit references retrieved. Baseline master and backup identical (ca9dea0769b27c100e2f784ca8b1276077acb48f); 170 unique IDs. Six intervening cover incidents LT-0165–0170 already present; preserve them. The 11:58 report acknowledged nonexecution; no corresponding dated audit was found in directory listing. Record that gap here without assigning a new incident ID absent a distinct false completion claim.
+
+Historical cursor: targeted August–December 2024. November 16 finance app ranking correction and November 18 mining figures already represented. September 21 Python image-display indentation lead returned only a summary, without original code or explicit correction; no new incident established. No verified 2021–2022 archive. Partial excerpt coverage only. No external repairs or reclassifications.
+
+New unique incidents: 0. Totals: 170 (16 confirmed claim/completion mismatches, 71 historical limited-evidence, 80 technical/editorial defects, 3 other historical classifications). Prevention: verify actual served cover pixels and native visibility; distinguish retrieval summaries from original code; never report repository completion without readback.
+
+See [dated audit](incidents/2026-11-30-hourly-1303.md).
