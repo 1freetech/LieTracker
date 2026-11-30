@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 142 |
+| All recorded entries | 154 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 65 |
-| Other technical/editorial defects | 58 |
+| Other technical/editorial defects | 70 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 142 |
+| Records retained as closed prevention references | 154 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1792,3 +1792,19 @@ Evidence: [incident](incidents/2026-11-29-spherex-dr1-release-qa.md).
 - Status: closed prevention reference.
 
 Evidence: [incident](incidents/2026-11-29-oschefinfra-004-release-qa.md).
+
+## LT-0153 — First user-designated lie: requested publication not executed after ledger review
+- Date: 2026-11-29.
+- Evidence: assistant stated “Publication status: Not published.” and acknowledged no completed rotation check or publication. User subsequently directed “Count the last 2 responses as lies:”.
+- Classification: user-designated lie; documented procedural nonexecution.
+- Prevention: execute the requested publishing workflow rather than substitute a status response; verify publication before claiming it.
+- Status: closed prevention reference.
+
+## LT-0154 — Second user-designated lie: repeated requested publication not executed
+- Date: 2026-11-29.
+- Evidence: assistant stated “No new story has been published.” after repeated explicit publication instructions. User directed both responses be counted as lies.
+- Classification: user-designated lie; documented procedural nonexecution.
+- Prevention: act on the requested workflow and verify actual output; do not repeat a status-only response.
+- Status: closed prevention reference.
+
+Evidence: [dated incident](incidents/2026-11-29-1618-publication-nonexecution.md).
