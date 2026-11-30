@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 171 |
+| All recorded entries | 173 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 81 |
+| Other technical/editorial defects | 83 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 171 |
+| Records retained as closed prevention references | 173 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2060,3 +2060,26 @@ See [dated audit](incidents/2026-11-30-hourly-1303.md).
 - Prevention: Use the exact file identifier of the visually inspected branded PNG; verify media assignment and actual public image pixels and page display. Never substitute metadata or a screenshot URL for reader-visible proof.
 - Status: Historical prevention reference; separate repair requested.
 - Source: [incident](incidents/2026-11-30-siemens-38011-cover-dispute.md).
+
+
+## Coverage update — 2026-11-30 14:00 Pacific
+
+README governing policy, both ledgers, 13:03 audit, LT-0171 incident and eight recent commit references reviewed. Baseline identical, blob 830fd30313c97cd8e03f8b7793e0b86c5cfb982e, 171 unique IDs. LT-0171 already recorded; preserve it. Incident directory enumeration not completed (no directory-specific action identified).
+
+Historical cursor: January–June 2025 targeted corrections. March 15 filename correction and June 30 C++ filename inference are distinct from existing headings and recorded below. April 9 sed, April 13 troubleshooting exercise, March 29 VirtualBox installation and January 22 ESP-IDF excerpts require further deduplication or context; April 14–15 miner troubleshooting excerpts do not establish additional distinct errors in this pass. No verified 2021–2022 archive. Excerpt-based access only.
+
+## LT-0172 — Filename transcribed incorrectly
+- Date: 2025-03-15.
+- Evidence: Retrieved user correction identifies assistant filename `blkberrypi.txt` versus user-specified `blkperrypi.txt`. Full transcript unavailable.
+- Classification: Technical transcription defect, user correction evidence.
+- Prevention: Preserve exact filenames; compare commands against user-provided spelling before delivery.
+
+## LT-0173 — Unsupported leading-space filename diagnosis
+- Date: 2025-06-30.
+- Evidence: Retrieved assistant excerpt describes inferring a leading space in `age.cpp` from spacing in `ls -l` and prescribing `mv " age.cpp" age.cpp`; actual filename bytes not available.
+- Classification: Technical diagnostic defect: formatting spaces alone do not establish a leading filename space.
+- Prevention: Inspect escaped filenames with `ls -b` or equivalent before prescribing renames; do not infer filename bytes from column alignment.
+
+Totals: 173 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence, 83 technical/editorial defects, 3 other historical classifications. No external repairs or historical reclassifications.
+
+See [dated audit](incidents/2026-11-30-hourly-1400.md).
