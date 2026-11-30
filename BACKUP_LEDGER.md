@@ -1839,3 +1839,7 @@ Evidence: [incident](incidents/2026-11-29-osdotnet-006-release-qa.md).
 ## Discovery coverage — 2026-11-29 17:55 Pacific
 
 Reviewed visible subsequent audit response and prior publication-nonexecution record. Historical archive cursor unchanged; older July–September and April–June coverage remains partial. No verified 2021–2022 archive. Reconciled two existing release-standard entries omitted from summary counts and added LT-0157. See [dated audit](incidents/2026-11-29-hourly-1755.md).
+
+## Discovery coverage — 2026-11-29 18:57 Pacific
+
+Targeted historical retrieval covered excerpts from April 23, May 4 and June 12, 2026 concerning mining pool documentation and network troubleshooting. April 23 excerpts included an assistant qualification about missing miners and a claim about inactive Antpool workers; no concrete contradictory evidence or explicit user correction was retrieved. May 4 and June 12 excerpts likewise established no unique incident. Zero new incidents; no speculative classification. April–June pool documentation partially reviewed; continue remaining April–June and July–September conversations. No verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-1857.md).
