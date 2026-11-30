@@ -1782,3 +1782,13 @@ Evidence: [incident](incidents/2026-11-29-social-platform-chart-embed-dispute.md
 - Status: closed prevention reference.
 
 Evidence: [incident](incidents/2026-11-29-spherex-dr1-release-qa.md).
+
+## LT-0152 — OSChefInfra.004 review and release verification limitations
+- Date: 2026-11-29.
+- Post: 37770, https://bitcoinversus.tech/2026/11/29/oschefinfra-004-test-kitchen-inspec-cookbook-integration-testing/.
+- Evidence: WordPress publish readback and public HTTP 200 confirmed. Two source-identified video players, four contextual internal links, exact footer, grammatical colon introductions and no boxed markup confirmed. Both Ruby code examples returned Syntax OK under Ruby 3.3.8; Chef and InSpec executables unavailable, so convergence and verification not executed. Original 1200 × 630 branded technical illustration locally inspected and attached as 37766; public social metadata confirmed. Image generator failed to start; prescribed artistic style rotation not met. Public desktop/mobile pixel inspection and actual video playback unavailable; direct source links included. Reviewed matching ledgers with 151 incident headings before publication, 43-track curriculum registry, 100 latest posts and targeted WordPress/GitHub searches; did not reread all 6,339 indexed posts.
+- Classification: documented release-standard and review-scope limitations; not a verified false publication or execution claim.
+- Prevention: independently test target-runtime behavior, video playback and live visual rendering; use approved cover art style; distinguish indexed searches and registry review from full article rereads; preserve exact watermark and unboxed grammatical code introductions.
+- Status: closed prevention reference.
+
+Evidence: [incident](incidents/2026-11-29-oschefinfra-004-release-qa.md).
