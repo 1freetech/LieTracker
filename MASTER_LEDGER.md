@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 169 |
+| All recorded entries | 170 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 79 |
+| Other technical/editorial defects | 80 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 169 |
+| Records retained as closed prevention references | 170 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2026,3 +2026,15 @@ Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts rev
 - Prevention: Use the exact inspected file identifier; verify assignment and independently inspect public rendering before declaring the cover fixed. Do not substitute metadata or an unrelated attachment identifier for visual verification.
 - Status: Historical prevention reference; separate repair requested.
 - Source: [incident](incidents/2026-11-30-braiins-toolbox-cover-dispute.md).
+
+
+## LT-0170 — Braiins Toolbox second cover repair disputed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #38001.
+- User correction: “Try again mark lie” (repeated in one message).
+- Evidence: Previous response reported media #38024 assigned and inserted above the opening paragraph, while acknowledging public browser verification failed. Fresh WordPress readback confirms media #38024, an explicit first image block and _jetpack_hide_featured_image=true. That setting suppresses native featured-image display on the post page. The user rejects the repair; no public pixels were established.
+- Classification: User-designated lie; distinct disputed cover repair and verification defect. Repetitions within the single correction refer to one previous repair.
+- Prevention: Preserve native featured-image visibility, avoid substituting in-body images for the requested cover, check actual public image and page rendering, and report limits accurately.
+- Status: Historical prevention reference; separate repair requested.
+- Source: [incident](incidents/2026-11-30-braiins-toolbox-second-cover-dispute.md).
