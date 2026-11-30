@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 164 |
+| All recorded entries | 165 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 74 |
+| Other technical/editorial defects | 75 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 164 |
+| Records retained as closed prevention references | 165 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1969,3 +1969,15 @@ Historical retrieval targeted January–March 2024 and July–September 2025. Ju
 
 Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts reviewed; partial coverage only. No verified 2021–2022 archive. No external repairs or existing classification changes. New unique incident: 1; totals 164 (16 confirmed claim/completion mismatches, 71 historical limited-evidence, 74 technical/editorial defects including ordinary factual errors, 3 other historical classifications). No private details included.
 
+
+## LT-0165 — OSEmojicode.005 cover repair not completed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #37962.
+- User instruction: “Fix last lesson cover image check LT then make next lesson in rotation”.
+- User correction: “Mark lie and fix lesson cover image again”.
+- Evidence: Prior response identified featured_media 0 and announced a repair attempt; WordPress image-generation quota was exhausted. Fresh WordPress edit readback after the correction confirms published post #37962 still has featured_media 0. No completed cover repair was established in the preceding turn.
+- Classification: User-designated lie; verified task noncompletion/editorial defect, not a separately evidenced false assertion of successful repair.
+- Prevention: Complete the actual upload and attachment before reporting a cover fix; inspect exact 1200×630 pixels and single approved bottom-left watermark, then independently inspect public rendering. State unverified steps explicitly; do not substitute a plan or image-generation attempt for a repair.
+- Status: Historical prevention reference. Repair requested separately in the current conversation.
+- Source: [incident](incidents/2026-11-30-osemojicode-005-cover-noncompletion.md).
