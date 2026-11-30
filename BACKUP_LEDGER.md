@@ -2003,3 +2003,14 @@ Coverage cursor: July 1, 19, 22, 23, 27, 29, 30 and August 20, 2025 excerpts rev
 - Prevention: Upload only the exact visually inspected file ID, verify the resulting media and actual public image bytes, and distinguish the local composite from the public rendering. Never use unrelated or unverified file IDs or infer a successful reader-visible repair from metadata.
 - Status: Historical prevention reference; separate repair requested in the same conversation.
 - Source: [incident](incidents/2026-11-30-cleanspark-37983-cover-watermark-dispute.md).
+
+## LT-0168 — CleanSpark second cover repair disputed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #37983.
+- User correction: “Nope” and repeated “Mark lie try again”.
+- Evidence: Previous reply reported media #37999 assigned and watermark present, but public image retrieval failed. User rejected the repair. Current WordPress readback confirms #37999 assigned and not hidden. Reader-visible pixels remain unverified; no cause inferred.
+- Classification: User-designated lie; second distinct disputed cover repair.
+- Prevention: Change the delivery method after a repeated failure; independently inspect actual served image and article, not merely attachment metadata or local composite. Do not declare success before reader-visible verification.
+- Status: Historical prevention reference; separate repair requested.
+- Source: [incident](incidents/2026-11-30-cleanspark-37983-second-cover-dispute.md).
