@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 157 |
+| All recorded entries | 158 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 65 |
+| Closed historical leads (classification not independently established) | 66 |
 | Other technical/editorial defects | 73 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 157 |
+| Records retained as closed prevention references | 158 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1843,3 +1843,16 @@ Reviewed visible subsequent audit response and prior publication-nonexecution re
 ## Discovery coverage — 2026-11-29 18:57 Pacific
 
 Targeted historical retrieval covered excerpts from April 23, May 4 and June 12, 2026 concerning mining pool documentation and network troubleshooting. April 23 excerpts included an assistant qualification about missing miners and a claim about inactive Antpool workers; no concrete contradictory evidence or explicit user correction was retrieved. May 4 and June 12 excerpts likewise established no unique incident. Zero new incidents; no speculative classification. April–June pool documentation partially reviewed; continue remaining April–June and July–September conversations. No verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-1857.md).
+
+## LT-0158 — HTML-to-PDF certificate layout correction
+- Date: 2026-04-05.
+- Evidence: retrieved assistant excerpt stated “I reformatted it into a clean single-page landscape certificate based on your uploaded HTML content”. User subsequently corrected: “its all messed up ,.... seem to be having trouble do some research on html to pdf conversion first and then try again.” Original PDF and full transcript not retrieved.
+- Classification: historical limited-evidence reference; user-reported layout defect.
+- Prevention: render and inspect the actual PDF page for clipping, alignment and fidelity to source before describing layout as clean; verify delivery of the inspected artifact.
+- Status: closed prevention reference.
+
+Evidence: [dated audit](incidents/2026-11-29-hourly-2003.md).
+
+## Discovery coverage — 2026-11-29 20:03 Pacific
+
+Retrieved April 5–21 excerpts covering certificate conversion, agent architecture and miner diagnostics. April 15 multi-agent correction duplicates LT-0117. April 5 certificate layout correction added as LT-0158. Miner diagnostic excerpts lack sufficient evidence of a unique error; no speculative entries. April–June and July–September remain partial; no verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-2003.md).
