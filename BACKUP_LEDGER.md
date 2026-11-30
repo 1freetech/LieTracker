@@ -6,15 +6,15 @@ Last consolidated: 2026-11-29. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 158 |
+| All recorded entries | 162 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
-| Closed historical leads (classification not independently established) | 66 |
+| Closed historical leads (classification not independently established) | 70 |
 | Other technical/editorial defects | 73 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 158 |
+| Records retained as closed prevention references | 162 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -1860,3 +1860,43 @@ Retrieved April 5–21 excerpts covering certificate conversion, agent architect
 ## Discovery coverage — 2026-11-29 21:04 Pacific
 
 Targeted historical search for March and remaining April–June 2026 corrections, excluding previously reviewed incidents, returned no matching conversations. Two reference documents provided general prevention rules but no dated incident evidence. No new unique incidents. Historical cursor remains partial and unchanged; no verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-2104.md).
+
+## LT-0159 — Roman emperor security wording correction
+- Date: 2026-02-08.
+- Evidence: User corrected “emperors come from the army, not the Senate or Guard” to “emperor’s security come from the army, not the Senate or Guard.” Assistant acknowledged and adopted the security wording.
+- Classification: historical limited-evidence reference; retrieved conversation excerpts, not full transcript verification.
+- Prevention: Distinguish accession from political and military security; preserve the intended historical proposition.
+- Status: closed prevention reference.
+
+Evidence: [dated audit](incidents/2026-11-29-hourly-2205.md).
+
+## LT-0160 — Quiz answer sequence rejected
+- Date: 2026-02-22.
+- Evidence: User reported “👉 HECGBFDA was wrong” after repeated quiz answers. Original questions and grading evidence not retrieved.
+- Classification: historical limited-evidence reference; retrieved conversation excerpts, not full transcript verification.
+- Prevention: Verify each answer against the actual question and available course material; do not repeat rejected sequences without new evidence.
+- Status: closed prevention reference.
+
+Evidence: [dated audit](incidents/2026-11-29-hourly-2205.md).
+
+## LT-0161 — Flet application compatibility failures
+- Date: 2026-03-08.
+- Evidence: User reported `AttributeError: module 'flet' has no attribute 'ImageFit'` and later `Image.__init__() got an unexpected keyword argument 'src_base64'`. Original code and installed version not retrieved.
+- Classification: historical limited-evidence reference; retrieved conversation excerpts, not full transcript verification.
+- Prevention: Check installed library version and supported API signatures; execute a minimal example before claiming compatibility.
+- Status: closed prevention reference.
+
+Evidence: [dated audit](incidents/2026-11-29-hourly-2205.md).
+
+## LT-0162 — Equation notation and truncated deliverable
+- Date: 2026-03-11.
+- Evidence: User corrected “the l can stay… just the subscript 0 needs to leave” and flagged a truncated cleaner version. Assistant subsequently acknowledged only L_0 to L changed.
+- Classification: historical limited-evidence reference; retrieved conversation excerpts, not full transcript verification.
+- Prevention: Preserve unchanged mathematical symbols and deliver the complete equation; compare requested edits against the final expression.
+- Status: closed prevention reference.
+
+Evidence: [dated audit](incidents/2026-11-29-hourly-2205.md).
+
+## Discovery coverage — 2026-11-29 22:05 Pacific
+
+Retrieved January–March 2026 conversation excerpts; four unique corrections recorded (LT-0159–LT-0162). Other excerpts on configuration, compensation, chart labels, invoice interpretation and compiler troubleshooting were not added because the available evidence did not sufficiently establish a distinct assistant error or included private details. March 23 configuration excerpts contained no explicit correction. January–March remains partially reviewed; earlier April–June and July–September cursors remain partial. No verified 2021–2022 archive. Incident directory enumeration and fresh Git history review not completed. See [dated audit](incidents/2026-11-29-hourly-2205.md).
