@@ -1944,3 +1944,7 @@ Reconciled preceding incomplete 06:03 run: its chat report stated no repository 
 ## Discovery coverage — 2026-11-30 07:57 Pacific
 
 README, full master and backup, preceding 07:03 audit, 126 incident directory entries and six recent commits retrieved; all three preceding commits present. Baseline ledgers identical. Targeted February–June 2024 and October 2025 correction retrieval returned a May 13, 2024 technical troubleshooting user excerpt without an assistant answer or correction establishing an incident. No new unique incident established; no October 2025 excerpt returned. Coverage cursor: May 13, 2024 excerpt reviewed; both periods remain partial. No verified 2021–2022 archive. No external repairs or classification changes. See [dated audit](incidents/2026-11-30-hourly-0757.md).
+
+## Discovery coverage — 2026-11-30 09:01 Pacific
+
+README, full master and backup, preceding 07:57 audit and six recent commits retrieved. Baseline ledgers identical. Directory fetch returned a directory-not-file error; enumeration not completed. Targeted October 2025 and February–June 2024 retrieval returned October 9, 2025 CMD scripting and November 20, 2025 remote-access command summaries, without explicit corrections or contradictory evidence. No new unique incident established. Coverage cursor: October 9 and November 20, 2025 summaries reviewed; earlier periods remain partial. No verified 2021–2022 archive. No external repairs or classification changes. See [dated audit](incidents/2026-11-30-hourly-0901.md).
