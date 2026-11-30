@@ -1856,3 +1856,7 @@ Evidence: [dated audit](incidents/2026-11-29-hourly-2003.md).
 ## Discovery coverage — 2026-11-29 20:03 Pacific
 
 Retrieved April 5–21 excerpts covering certificate conversion, agent architecture and miner diagnostics. April 15 multi-agent correction duplicates LT-0117. April 5 certificate layout correction added as LT-0158. Miner diagnostic excerpts lack sufficient evidence of a unique error; no speculative entries. April–June and July–September remain partial; no verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-2003.md).
+
+## Discovery coverage — 2026-11-29 21:04 Pacific
+
+Targeted historical search for March and remaining April–June 2026 corrections, excluding previously reviewed incidents, returned no matching conversations. Two reference documents provided general prevention rules but no dated incident evidence. No new unique incidents. Historical cursor remains partial and unchanged; no verified 2021–2022 archive. See [dated audit](incidents/2026-11-29-hourly-2104.md).
