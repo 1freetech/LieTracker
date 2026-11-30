@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 170 |
+| All recorded entries | 171 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 80 |
+| Other technical/editorial defects | 81 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 170 |
+| Records retained as closed prevention references | 171 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2049,3 +2049,14 @@ Historical cursor: targeted August–December 2024. November 16 finance app rank
 New unique incidents: 0. Totals: 170 (16 confirmed claim/completion mismatches, 71 historical limited-evidence, 80 technical/editorial defects, 3 other historical classifications). Prevention: verify actual served cover pixels and native visibility; distinguish retrieval summaries from original code; never report repository completion without readback.
 
 See [dated audit](incidents/2026-11-30-hourly-1303.md).
+
+## LT-0171 — Siemens hybrid DC contactor cover repair disputed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #38011.
+- User correction: “Try again mark lie”.
+- Evidence: Previous response reported featured media #38037, 1200 × 630 and a single bottom-left watermark, while acknowledging public-page visual verification was unconfirmed. Fresh WordPress readback confirms #38037 assigned. The earlier upload used a file identifier different from the currently visually inspected local PNG. Public served pixels remain unverified; no cause inferred.
+- Classification: User-designated lie; disputed reader-visible cover repair and verification defect.
+- Prevention: Use the exact file identifier of the visually inspected branded PNG; verify media assignment and actual public image pixels and page display. Never substitute metadata or a screenshot URL for reader-visible proof.
+- Status: Historical prevention reference; separate repair requested.
+- Source: [incident](incidents/2026-11-30-siemens-38011-cover-dispute.md).
