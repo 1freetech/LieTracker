@@ -6,15 +6,15 @@ Last consolidated: 2026-12-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 180 |
+| All recorded entries | 181 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 90 |
+| Other technical/editorial defects | 91 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 180 |
+| Records retained as closed prevention references | 181 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2214,3 +2214,29 @@ Historical coverage cursor: reviewed retrieved excerpts for 2024-11-16 and 11-18
 Totals: 180 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 90 technical/editorial defects, 3 other historical classifications. Zero newly assigned IDs; no external repairs or reclassifications. Prevention: distinguish command environments, verify source data and grading context, and distinguish user correction from independent verification.
 
 See [dated audit](incidents/2026-12-01-seven-hour-0855.md).
+
+
+## LT-0181 — Qualified-language fact-check assessment corrected
+- Date: 2025-02-20 (UTC).
+- Evidence: Retrieved historical conversation excerpts at 22:06:15 and 22:06:39 UTC report that the user challenged the assistant's “mostly correct” assessment, noting “usually” does not mean always and requesting a triple-check. The assistant subsequently revised its verdict to “100% Correct with No Errors”. Full original material unavailable.
+- Classification: User-reported assessment defect and documented verdict reversal; not an independently established false factual claim.
+- Prevention: Evaluate qualifiers in context, distinguish typical behavior from universal assertions, and verify the complete original material before issuing categorical accuracy judgments.
+- Status: Historical prevention reference; no external repair.
+- Source: [dated audit](incidents/2026-12-01-seven-hour-1558.md).
+
+## Coverage update — 2026-12-01 15:58 Pacific
+
+Governing README, complete master and backup, 151 incident directory entries, ten recent commits and prior 08:55 audit retrieved. Baseline ledgers identical (blob 7523dc20b429c8735883408fb0b3dd1fba173c2a); 180 unique incident headings. Prior audit commits corroborated in history. No intervening ledger changes or previously unwritten established findings identified.
+
+Historical excerpt review (dates UTC):
+- 2023-12-14: assistant answer evaluation concerning intermittent crashes and hard-drive health; existing LT-0033. No duplicate.
+- 2025-03-03: user corrected spelling of https; existing LT-0021. No duplicate.
+- 2025-04-13: assistant suggested “Replace lens” for a phone in a troubleshooting matching exercise. Existing LT-0047 covers the exercise; excerpt does not establish a separate rejected answer. Preserve classification.
+- 2025-02-19: user clarified “i can reach website but when i try to configure to a pool thats the error i get”. Exact preceding diagnosis and full subsequent response not retrieved; no distinct error established.
+- 2025-02-20: user challenged the assessment “mostly correct”, noting “usually” does not mean always; assistant subsequently revised verdict to “100% Correct with No Errors”. Original complete material and grading basis unavailable. Record the correction and reversal as a distinct user-reported assessment defect, not an independently established false factual claim (LT-0181).
+
+Coverage cursor: five distinct dated conversation excerpts reviewed, three overlap existing records, one insufficient for a distinct incident, one new record. Next pass seek older distinct corrections outside these dates. No verified 2021–2022 archive or exhaustive account access.
+
+Totals: 181 unique entries; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 91 technical/editorial defects, 3 other historical classifications. No existing classifications changed; no external repairs. Prevention: distinguish qualified language from universal claims and verify the full original text before assigning a categorical accuracy verdict.
+
+See [dated audit](incidents/2026-12-01-seven-hour-1558.md).
