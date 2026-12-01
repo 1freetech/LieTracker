@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 177 |
+| All recorded entries | 178 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 87 |
+| Other technical/editorial defects | 88 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 177 |
+| Records retained as closed prevention references | 178 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2172,3 +2172,14 @@ See [dated audit](incidents/2026-11-30-six-hour-1904.md).
 - Source: [WordPress article](https://bitcoinversus.tech/2026/11/30/power-efficiency-theory-retrospective-prospective-four-year-interval-standard/).
 
 See [incident](incidents/2026-11-30-pei-equation-poster-legibility.md).
+
+
+## LT-0178 — PEI equation image correction rejected on second attempt
+- Date: 2026-11-30 (Pacific).
+- Evidence: After LT-0177, assistant reported replacing five embeds in post #38363 and disclosed that actual image-pixel and mobile verification remained unconfirmed. User replied: “Try again mark lie”.
+- Classification: User-reported repeated technical/editorial defect; independent visual failure not established from HTML alone.
+- Prevention: Do not repeat uninspected chart-service images; render precise math into tightly cropped, large equation-only images, inspect actual pixels, and verify the reader-facing page. Report any unavailable verification explicitly.
+- Status: Historical prevention reference.
+- Source: [WordPress article](https://bitcoinversus.tech/2026/11/30/power-efficiency-theory-retrospective-prospective-four-year-interval-standard/).
+
+See [incident](incidents/2026-11-30-pei-equation-second-retry.md).
