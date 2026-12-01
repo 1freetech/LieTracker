@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 174 |
+| All recorded entries | 175 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 84 |
+| Other technical/editorial defects | 85 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 174 |
+| Records retained as closed prevention references | 175 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2115,3 +2115,15 @@ See [dated audit](incidents/2026-11-30-hourly-1704.md).
 - Prevention: Verify native embedding of the exact original individual post before publication; when unsupported, obtain and visually inspect an authentic screenshot of that same post and hyperlink it to the original. Do not substitute a different source or a text link and describe the requested visual repair as complete. Report any retrieval failure explicitly.
 - Status: Historical prevention reference; repair requested separately in the conversation.
 - Source: [incident](incidents/2026-11-30-tether-bitdeer-binance-embed-dispute.md).
+
+
+## LT-0175 — Tether–Bitdeer second embed repair retry rejected
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #38244.
+- User correction: Repeated “Mark lie, Try again” and supplied the article URL in a single message.
+- Evidence: Previous response recorded LT-0174 and reported that the article was left unchanged because the original Binance Square post and its screenshot were inaccessible. The user rejected the retry. Fresh WordPress readback confirms the alternate Binance News text link remains in the article. The repeated phrases in one message concern one previous response, not independently documented separate attempts.
+- Classification: User-designated lie; disputed incomplete embed repair.
+- Prevention: Attempt a genuinely different retrieval method and report actual tool results; preserve exact original post URL, and do not count text links or uninspected captures as a successful visual embed. Do not claim a retry occurred without executing it.
+- Status: Historical prevention reference; repair requested separately.
+- Source: [incident](incidents/2026-11-30-tether-bitdeer-binance-second-retry-dispute.md).
