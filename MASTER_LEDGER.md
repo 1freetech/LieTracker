@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 176 |
+| All recorded entries | 177 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 86 |
+| Other technical/editorial defects | 87 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 176 |
+| Records retained as closed prevention references | 177 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2161,3 +2161,14 @@ Historical cursor: September 8, 2024 assistant excerpt recovered at 16:03:15 UTC
 Totals: 176 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 86 technical/editorial defects, 3 other classifications. Zero new IDs, no reclassification or external repairs. Prevention: specify time interval, trading calendar and assumptions before comparing cumulative trading hours; do not infer errors from approximate figures alone.
 
 See [dated audit](incidents/2026-11-30-six-hour-1904.md).
+
+
+## LT-0177 — PEI equation poster legibility failure
+- Date: 2026-11-30 (Pacific).
+- Evidence: Assistant reported five equation posters added to WordPress post #38363, verified only through rendered HTML and explicitly disclosed device-level inspection was unverified. User corrected: “Mark lie try again just image embeds enlarged numbers/letters so u can see it better”.
+- Classification: User-reported technical/editorial defect, not an independently established intentional falsehood.
+- Prevention: Use equation-only image embeds with large, high-contrast mathematical glyphs, minimal margins, no heading or definitions inside the graphic; define variables in the following article paragraph. Inspect actual image pixels and reader-visible mobile rendering before claiming visual repair. HTML presence is not visual QA.
+- Status: Historical prevention reference; user requested correction separately in the same turn.
+- Source: [WordPress article](https://bitcoinversus.tech/2026/11/30/power-efficiency-theory-retrospective-prospective-four-year-interval-standard/).
+
+See [incident](incidents/2026-11-30-pei-equation-poster-legibility.md).
