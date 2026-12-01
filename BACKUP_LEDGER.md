@@ -2094,3 +2094,12 @@ Coverage cursor: revisit October 15 2024 sports-record correction and April 26 2
 Totals: 173 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence, 83 technical/editorial defects, 3 other historical classifications. Zero newly established incidents. No external repairs or reclassifications. Prevention: prioritize repository writes, distinguish prior reports from retrieved evidence, and deduplicate before assigning IDs.
 
 See [dated audit](incidents/2026-11-30-hourly-1556.md).
+
+
+## Coverage update — 2026-11-30 17:04 Pacific
+
+Governing README, master, backup and 15:56 audit retrieved. Baseline master and backup identical, blob aa220c9515672e43b7d213f23d1a71d65d81bd6c. Recent commit search and directory retrieval attempted. Historical cursor: October 15 2024 sports record lead revisited; retrieved assistant correction: “Peyton Manning actually set the record with 55 touchdown passes in the 2013 season, surpassing his previous record of 49.” Original erroneous claim and user correction not retrieved in this pass; no distinct incident established from the correction alone. Preserve prior classifications. No verified 2021–2022 archive; excerpt-based access only.
+
+Totals: 173 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence, 83 technical/editorial defects, 3 other historical classifications. Zero new established incidents. No external repairs. Prevention: distinguish a correct follow-up from evidence of the original error; prioritize actual commits and readback.
+
+See [dated audit](incidents/2026-11-30-hourly-1704.md).
