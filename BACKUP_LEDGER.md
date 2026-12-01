@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 179 |
+| All recorded entries | 180 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 89 |
+| Other technical/editorial defects | 90 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 179 |
+| Records retained as closed prevention references | 180 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2192,3 +2192,14 @@ See [incident](incidents/2026-11-30-pei-equation-second-retry.md).
 - Prevention: Before editing, confirm the exact video ID and actual uploader against original YouTube metadata; rotate channels and videos, inspect live reader-visible embeds, test playback and report any untested checks. An iframe alone is not evidence of a playable video or uploader identity.
 - Status: Historical prevention reference.
 - Source: [incident](incidents/2026-11-30-pei-youtube-channel-rotation-retry.md).
+
+
+## LT-0180 — PEI biotechnological article equation replacement disputed
+- Date: 2026-11-30 (Pacific).
+- Evidence: Assistant said “Equation replaced successfully” for WordPress post #38498 and reported media #38513; it disclosed that browser rendering remained untested. User repeated “Mark lie Try again replace again” and supplied the equation graphic again.
+- Classification: User-designated lie; disputed editorial completion, not independent proof of intentional deception. Repeated wording in one correction is recorded as one incident.
+- Prevention: Use the exact current editor-supplied image, replace the intended in-article image block rather than the cover, verify old media is absent and new media appears in rendered HTML, and inspect actual public-page pixels before declaring visible completion. If screenshot or public-image access fails, disclose the limitation.
+- Status: Historical prevention reference.
+- Source: [WordPress post #38498](https://bitcoinversus.tech/2026/11/30/power-efficiency-theory-bitcoin-as-a-biotechnological-system/).
+
+See [incident](incidents/2026-11-30-pei-biotechnological-equation-retry.md).
