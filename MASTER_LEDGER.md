@@ -6,15 +6,15 @@ Last consolidated: 2026-11-30. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 173 |
+| All recorded entries | 174 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 83 |
+| Other technical/editorial defects | 84 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 173 |
+| Records retained as closed prevention references | 174 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2103,3 +2103,15 @@ Governing README, master, backup and 15:56 audit retrieved. Baseline master and 
 Totals: 173 unique IDs; 16 confirmed claim/completion mismatches, 71 historical limited-evidence, 83 technical/editorial defects, 3 other historical classifications. Zero new established incidents. No external repairs. Prevention: distinguish a correct follow-up from evidence of the original error; prioritize actual commits and readback.
 
 See [dated audit](incidents/2026-11-30-hourly-1704.md).
+
+
+## LT-0174 — Tether–Bitdeer Binance Square embed repair disputed
+
+- Date: 2026-11-30.
+- Project: BitcoinVersus.tech, WordPress post #38244.
+- User correction: “Mark lie, Try again,” following the attempted embed repair.
+- Evidence: The original Binance Square post (https://www.binance.com/en/square/post/392853212448087) was inserted in a generic embed block without verified native rendering. After the user requested a fix, the assistant removed it and substituted an attributed summary and a different Binance News link (https://www.binance.com/en/square/post/392757822140015), explicitly reporting that the requested screenshot remained outstanding. The user rejected that substitution. WordPress readback and archive commit 1b549b081c26cec9a7c89496498f0db2df99f856 confirmed the text replacement, not an inline visual repair.
+- Classification: User-designated lie; disputed/incomplete editorial embed repair, not independently established deceptive intent.
+- Prevention: Verify native embedding of the exact original individual post before publication; when unsupported, obtain and visually inspect an authentic screenshot of that same post and hyperlink it to the original. Do not substitute a different source or a text link and describe the requested visual repair as complete. Report any retrieval failure explicitly.
+- Status: Historical prevention reference; repair requested separately in the conversation.
+- Source: [incident](incidents/2026-11-30-tether-bitdeer-binance-embed-dispute.md).
