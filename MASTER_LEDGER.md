@@ -6,15 +6,15 @@ Last consolidated: 2026-12-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 181 |
+| All recorded entries | 183 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 91 |
+| Other technical/editorial defects | 93 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 181 |
+| Records retained as closed prevention references | 183 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2255,3 +2255,13 @@ See [dated audit](incidents/2026-12-01-seven-hour-1558.md).
 - Prevention: Inspect actual reader-visible images and functional media before declaring full repair. Distinguish HTML, screenshot-link generation, source checks and actual playback. Correct confirmed defects and preserve unresolved checks explicitly.
 - Source: [incident](incidents/2026-12-01-three-post-multimedia-qa-rejected.md).
 
+
+## Audit reconciliation — 2026-12-01 22:58 Pacific
+
+Read governing README, both full ledgers, 154 incident directory entries, ten recent commits, prior 15:58 audit, LT-0182 and LT-0183 incident files, Engineer v12.0 and root Content Authoring Standards. No rotation work applicable. Baseline identical blob 59c36964a3eacdfb704d4d4431662a49d5998b00; 183 unique headings but summary totals stale at 181. Reconcile two already committed technical/editorial entries: LT-0182 duplicate draft, LT-0183 user-designated multimedia QA dispute. Prior audit commits present in history. Preserve both classifications and all prior evidence.
+
+Historical retrieval returned eight dated conversation groups: 2025-07-27 chart corrections, 2025-07-23 graded answer, 2025-07-10 interpreter diagnosis, 2024-11-18 mining figures, 2025-01-22 Windows commands, 2025-04-15 Bash syntax, 2025-03-14 IAS figures, 2025-07-30 growth rates, plus 2025-07-29 mean/CAGR correction. All nine groups overlap previously recorded topics (including LT-0039 and LT-0027); no distinct new occurrence established. Private paths omitted. Coverage cursor: these nine excerpt groups screened; seek distinct older conversations outside these dates next pass. No full account archive or verified 2021–2022 coverage.
+
+Totals: 183 unique entries; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 93 technical/editorial defects, 3 other historical classifications. Zero newly assigned IDs; two intervening entries reconciled. No external repairs or classification changes. Prevention: recalculate summary totals whenever appending an incident; exact slug lookup before creating drafts; distinguish reader-visible functional QA from stored markup.
+
+See [dated audit](incidents/2026-12-01-seven-hour-2258.md).
