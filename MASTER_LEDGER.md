@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-01. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-02. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 183 |
+| All recorded entries | 184 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 93 |
+| Other technical/editorial defects | 94 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 183 |
+| Records retained as closed prevention references | 184 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2265,3 +2265,19 @@ Historical retrieval returned eight dated conversation groups: 2025-07-27 chart 
 Totals: 183 unique entries; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 93 technical/editorial defects, 3 other historical classifications. Zero newly assigned IDs; two intervening entries reconciled. No external repairs or classification changes. Prevention: recalculate summary totals whenever appending an incident; exact slug lookup before creating drafts; distinguish reader-visible functional QA from stored markup.
 
 See [dated audit](incidents/2026-12-01-seven-hour-2258.md).
+
+
+## LT-0184 — Electrical load sufficiency recommendation revised
+- Date: 2025-01-20 (UTC).
+- Accessible historical excerpts: assistant calculated two 30 A circuits as 7,200 W total and 5,760 W continuous, then stated they “should be sufficient” for multiple devices and a heater. User stated “i need a 3rd circuit”; assistant subsequently recommended a third circuit.
+- Classification: technical recommendation defect / user correction, not independently established false electrical calculation. Complete load inventory, voltage, circuit configuration and original transcript unavailable.
+- Prevention: obtain actual equipment loads, circuit voltage and applicable continuous-load limits before declaring capacity sufficient; distinguish calculation assumptions from verified electrical safety.
+- Source: historical conversation excerpt, 2025-01-20; [dated audit](incidents/2026-12-02-seven-hour-1301.md).
+
+## Audit reconciliation — 2026-12-02 13:01 Pacific
+
+Governing README, Engineer v12.0, root Content Authoring Standards, both full ledgers, prior 22:58 audit, 155 incident directory entries and ten recent commit references retrieved. No rotation work applicable. Baseline master and backup identical, blob 260264bdc06aecd5fb49e0526560e17408b24490; 183 unique incident IDs. Prior three audit commits corroborated in history. The December 2 05:56 conversation report explicitly disclosed no repository write; reconcile that missed run here without inventing historical coverage.
+
+Historical excerpt review: 2025-01-20 electrical load recommendation and user correction not found by date or relevant terms in baseline ledger; record LT-0184 below. 2025-02-20 construction-material interpretation excerpt lacks a user rejection or original full context; no distinct incident established. Other returned groups (2025-03-14, 2025-07-30, 2025-04-15, 2025-03-03, 2025-07-27, 2025-07-29) overlap prior coverage; no duplicates added. Coverage cursor: two additional excerpt topics screened; seek distinct older corrections next run. No verified 2021–2022 archive or exhaustive account access.
+
+Totals: 184 unique entries; 16 confirmed, 71 historical limited-evidence, 94 technical/editorial, 3 other. See [dated audit](incidents/2026-12-02-seven-hour-1301.md).
