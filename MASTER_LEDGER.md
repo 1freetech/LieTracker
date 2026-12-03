@@ -1,6 +1,6 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-02. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-03. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
@@ -2300,3 +2300,13 @@ Totals: 184 unique entries; 16 confirmed, 71 historical limited-evidence, 94 tec
 - Classification: User-designated lie; disputed editorial/visual QA response. No independent finding of intent or additional false claim beyond the recorded evidence.
 - Prevention: Retrieve the exact watermark and source image, composite once at bottom left, inspect resulting pixels and published cover, and verify actual playback independently. Distinguish attachment metadata, ready screenshot links and markup from functional verification; never mark a provisional cover fully repaired.
 - Source: [incident](incidents/2026-12-02-39938-cover-playback-qa-dispute.md).
+
+## Audit reconciliation — 2026-12-03 09:58 Pacific
+
+README, Engineer v12.0, root Content Authoring Standards, master and backup, prior December 2 13:01 audit, 158 incident directory entries and six recent commit references retrieved. Baseline ledgers identical in full text and blob SHA 6f7446bf6891365968e0850839861f5a930fcefc; 186 unique incident headings. Prior conversation reports for December 2 evening and December 3 early morning explicitly disclose no writes; reconcile those missed runs here without inventing coverage. LT-0185 and LT-0186 already present; preserve classifications and evidence.
+
+Historical coverage: six dated excerpt groups retrieved. April 26 2025 directory interpretation, December 13 2025 efficiency model and October 15 2024 football record overlap prior ledger coverage. August 10 2025 shell syntax excerpt shows assistant correcting user syntax, not an established assistant error. February 20 2025 ECC metrics and September 24 2025 image preference excerpts do not establish distinct assistant defects. No new IDs assigned. Coverage cursor: six groups screened; seek distinct older excerpts next pass. No full account archive or verified 2021–2022 coverage.
+
+Totals: 186 unique records; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 96 technical/editorial defects, 3 other classifications, as retained in baseline summary. No external repairs, rotation work or classification changes. Prevention: do not confuse user syntax correction or preference refinement with assistant error; preserve exact evidence and verify repository writes. Category totals preserved from existing summary; independent per-entry category recount not performed.
+
+See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
