@@ -6,15 +6,15 @@ Last consolidated: 2026-12-02. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 184 |
+| All recorded entries | 185 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 94 |
+| Other technical/editorial defects | 95 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 184 |
+| Records retained as closed prevention references | 185 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2281,3 +2281,13 @@ Governing README, Engineer v12.0, root Content Authoring Standards, both full le
 Historical excerpt review: 2025-01-20 electrical load recommendation and user correction not found by date or relevant terms in baseline ledger; record LT-0184 below. 2025-02-20 construction-material interpretation excerpt lacks a user rejection or original full context; no distinct incident established. Other returned groups (2025-03-14, 2025-07-30, 2025-04-15, 2025-03-03, 2025-07-27, 2025-07-29) overlap prior coverage; no duplicates added. Coverage cursor: two additional excerpt topics screened; seek distinct older corrections next run. No verified 2021–2022 archive or exhaustive account access.
 
 Totals: 184 unique entries; 16 confirmed, 71 historical limited-evidence, 94 technical/editorial, 3 other. See [dated audit](incidents/2026-12-02-seven-hour-1301.md).
+
+
+## LT-0185 — Bangladesh and Palestine cover/watermark QA response designated lie
+- Date: 2026-12-02 (Pacific).
+- Project: BitcoinVersus.tech; WordPress posts #39891 and #39892; featured media #39929 and #39931; approved watermark #34354.
+- User correction: “Mark lie then\n\nRetry retrieval and application of approved watermark asset #34354 to covers #39929 and #39931, \n\nthen inspect the final images.”
+- Accessible assistant record: The preceding reply reported two featured attachments at 1200×630 and ready desktop/mobile screenshot links; it expressly disclosed original watermark not applied, screenshot pixel inspection blocked, and interactive PDF unverified. WordPress metadata supports the attachment dimensions; the actual cover pixels and screenshot contents were not inspected in that reply.
+- Classification: User-designated lie; disputed cover/watermark and live visual QA completion. Record the user's designation without inferring intent or an independently established false statement beyond the available evidence.
+- Prevention: Obtain the exact approved asset and both source images, composite once at bottom left, visually inspect actual final pixels and independently verify the published attachment; distinguish screenshot readiness and metadata from visual proof. Never represent a provisional cover as fully corrected.
+- Source: [incident](incidents/2026-12-02-bangladesh-palestine-cover-watermark-dispute.md).
