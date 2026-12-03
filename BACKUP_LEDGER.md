@@ -6,15 +6,15 @@ Last consolidated: 2026-12-02. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 185 |
+| All recorded entries | 186 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 95 |
+| Other technical/editorial defects | 96 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 185 |
+| Records retained as closed prevention references | 186 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2291,3 +2291,12 @@ Totals: 184 unique entries; 16 confirmed, 71 historical limited-evidence, 94 tec
 - Classification: User-designated lie; disputed cover/watermark and live visual QA completion. Record the user's designation without inferring intent or an independently established false statement beyond the available evidence.
 - Prevention: Obtain the exact approved asset and both source images, composite once at bottom left, visually inspect actual final pixels and independently verify the published attachment; distinguish screenshot readiness and metadata from visual proof. Never represent a provisional cover as fully corrected.
 - Source: [incident](incidents/2026-12-02-bangladesh-palestine-cover-watermark-dispute.md).
+
+## LT-0186 — ASICLAND article cover and playback QA response designated lie
+- Date: 2026-12-02 (Pacific).
+- Project: BitcoinVersus.tech; WordPress post #39938; featured media #39957; approved watermark #34354.
+- User correction: “Mark lie then\n\nRetry original watermark application and independent visual and playback verification for post #39938.”
+- Accessible assistant record: The preceding reply claimed correction of the missing featured cover and verification of 1200 × 630 dimensions, while expressly disclosing watermark application, visual inspection and video playback remained unresolved. WordPress readback in that turn supported attachment assignment and dimensions; actual reader-visible pixels and playback were not inspected.
+- Classification: User-designated lie; disputed editorial/visual QA response. No independent finding of intent or additional false claim beyond the recorded evidence.
+- Prevention: Retrieve the exact watermark and source image, composite once at bottom left, inspect resulting pixels and published cover, and verify actual playback independently. Distinguish attachment metadata, ready screenshot links and markup from functional verification; never mark a provisional cover fully repaired.
+- Source: [incident](incidents/2026-12-02-39938-cover-playback-qa-dispute.md).
