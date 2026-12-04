@@ -6,15 +6,15 @@ Last consolidated: 2026-12-03. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 186 |
+| All recorded entries | 187 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 96 |
+| Other technical/editorial defects | 97 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 186 |
+| Records retained as closed prevention references | 187 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2310,3 +2310,13 @@ Historical coverage: six dated excerpt groups retrieved. April 26 2025 directory
 Totals: 186 unique records; 16 confirmed claim/completion mismatches, 71 historical limited-evidence records, 96 technical/editorial defects, 3 other classifications, as retained in baseline summary. No external repairs, rotation work or classification changes. Prevention: do not confuse user syntax correction or preference refinement with assistant error; preserve exact evidence and verify repository writes. Category totals preserved from existing summary; independent per-entry category recount not performed.
 
 See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
+
+
+## LT-0187 — PEI title and cover update designated lie
+- Date: 2026-12-03 (Pacific).
+- Project: BitcoinVersus.tech; WordPress post #40320; featured media #40321.
+- User correction: “Mark lie then update fr this time update fr this time”.
+- Accessible evidence: The initial title-and-cover request generated the cover but did not execute the WordPress update before the user repeated the instruction. The subsequent upload and update returned published status, prefixed title and featured media #40321; the assistant reported those changes and disclosed that independent public rendering was unverified. On the user’s correction, a fresh WordPress edit-context read returned the requested title, featured media #40321 and hide-featured-image=false. Uploaded cover is 1731 × 909, not the standing 1200 × 630 standard. Public URL retrieval returned an error.
+- Classification: User-designated lie; technical/editorial execution and visual QA dispute. No claim that the stored update failed or that intent to deceive is established.
+- Prevention: Execute the actual edit in the first requested turn; verify saved title, assigned cover, dimensions and reader-visible rendering before describing full completion. Distinguish backend confirmation from public display. Do not change unrelated article data when retrying a title/cover update.
+- Source: [article](https://bitcoinversus.tech/2026/12/03/bitcoin-power-projection-new-form-of-measurement/); [incident](incidents/2026-12-03-40320-title-cover-update-dispute.md).
