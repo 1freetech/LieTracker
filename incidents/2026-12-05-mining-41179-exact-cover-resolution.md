@@ -1,0 +1,3 @@
+# Resolution — #41179
+
+Exact previously generated artwork uploaded and resized to 1200 × 630, media 41199; post published. A concurrent edit temporarily changed cover to 41203; restored 41199 and verified in WordPress public view. All three archives reconciled and re-read with identical blob SHA 81cc7a6dfc2ceda313394517d3e9747577f43fc6. Descending cursor #12 verified; ascending preserved. Ledger commit 49eb1f1edb6a51edc6e1d0d48663acd226292357. Actual multimedia playback, resized image pixels and screenshot pixel inspection remain unverified. Original incident b3a77598d9fb8e59f14ad950c9ef4c2459c31328.
