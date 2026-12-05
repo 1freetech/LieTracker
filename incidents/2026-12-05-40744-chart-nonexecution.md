@@ -1,0 +1,2 @@
+# Post 40744 — chart correction non-execution
+User requested chart publication. Assistant incorrectly stated WordPress connector was unavailable without testing it and did not execute the request. Connector discovery subsequently confirmed the tools are available. User classified this as a lie. Corrective action: add data-matched charts to each table, preserve the report and verify rendered content. No rotation change.
