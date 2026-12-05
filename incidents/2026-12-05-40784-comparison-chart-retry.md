@@ -1,0 +1,2 @@
+# Post 40784 — comparison chart retry
+User classified the prior comparison chart correction as a lie and requested another attempt. Prior WordPress readback confirmed markup but did not prove visual quality. No specific visual defect was supplied. Corrective action: inspect current article and independently render the intended comparison with legible labels, clearly distinguished baseline scenarios and AQFP markers; verify publication and disclose remaining limitations.
