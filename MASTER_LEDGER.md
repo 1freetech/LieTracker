@@ -6,15 +6,15 @@ Last consolidated: 2026-12-04. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 188 |
+| All recorded entries | 191 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 98 |
+| Other technical/editorial defects | 101 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 188 |
+| Records retained as closed prevention references | 191 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2329,3 +2329,34 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Classification: User-designated lie; documented technical/editorial noncompletion. No inference of intent or additional false completion statement.
 - Prevention: For requests to generate and apply a cover, complete both the image generation and WordPress assignment in the same turn; retrieve the post afterward and verify the exact new media ID. Never substitute a local image path for a requested live update. Distinguish attachment verification from independent visual QA.
 - Source: [article](https://bitcoinversus.tech/2026/12/04/power-efficiency-theory-measure-bitcoin-on-its-own-terms/); [incident](incidents/2026-12-04-40421-revised-cover-not-applied.md).
+
+
+## LT-0189 — Intel Foundry semiconductor screening preprint: mobile PDF scrolling repair rejected
+- Date: 2026-12-04 (Pacific).
+- Project: BitcoinVersus.tech; WordPress post #40523.
+- User correction: “Mark all 3 as lies they’re there but u can’t scrolll like other ones you’ve done”. The editor explicitly designated each of the three examples as a lie.
+- Accessible assistant record: The assistant reported a site-wide mobile PDF compatibility fix and offered this article for testing, while disclosing that physical iPhone touchscreen scrolling had not been verified. Edit-context read showed displayPreview=false and a separate PDF link; inline multipage scrolling was not demonstrated.
+- Classification: User-designated lie; reported functional multimedia repair failure, counted as a technical/editorial defect, not an independently verified false factual claim. No intent inferred.
+- Prevention: Preserve an actually scrollable inline multipage PDF viewer on mobile, consistent with previously working examples. A separate PDF link is a fallback, not a substitute for the requested inline viewer. Test touch scrolling through multiple pages on a mobile browser and check desktop rendering before describing the repair as successful; saved CSS and HTML do not prove functionality.
+- Status: Historical prevention reference; documentation only, no repair performed in this audit.
+- Source: [article](https://bitcoinversus.tech/2026/12/04/intel-foundry-gate-all-around-transistor-screening-simulation-257x-december-2026/); [incident](incidents/2026-12-04-mobile-pdf-scroll-three-posts.md).
+
+## LT-0190 — Ai2 DR Tulu 2 technical report: mobile PDF scrolling repair rejected
+- Date: 2026-12-04 (Pacific).
+- Project: BitcoinVersus.tech; WordPress post #39902.
+- User correction: “Mark all 3 as lies they’re there but u can’t scrolll like other ones you’ve done”. The editor explicitly designated each of the three examples as a lie.
+- Accessible assistant record: The assistant reported a site-wide mobile PDF compatibility fix and offered this article for testing, while disclosing that physical iPhone touchscreen scrolling had not been verified. WordPress update disabled the native preview and removed its PDF object; saved and view-context readback verified the link, not inline scrolling.
+- Classification: User-designated lie; reported functional multimedia repair failure, counted as a technical/editorial defect, not an independently verified false factual claim. No intent inferred.
+- Prevention: Preserve an actually scrollable inline multipage PDF viewer on mobile, consistent with previously working examples. A separate PDF link is a fallback, not a substitute for the requested inline viewer. Test touch scrolling through multiple pages on a mobile browser and check desktop rendering before describing the repair as successful; saved CSS and HTML do not prove functionality.
+- Status: Historical prevention reference; documentation only, no repair performed in this audit.
+- Source: [article](https://bitcoinversus.tech/2026/12/02/ai2-dr-tulu-2-4b-simulated-search-training-benchmarks-december-2026/); [incident](incidents/2026-12-04-mobile-pdf-scroll-three-posts.md).
+
+## LT-0191 — IEEE 400 Gb/s per lane Ethernet research PDFs: mobile PDF scrolling repair rejected
+- Date: 2026-12-04 (Pacific).
+- Project: BitcoinVersus.tech; WordPress post #37570.
+- User correction: “Mark all 3 as lies they’re there but u can’t scrolll like other ones you’ve done”. The editor explicitly designated each of the three examples as a lie.
+- Accessible assistant record: The assistant reported a site-wide mobile PDF compatibility fix and offered this article for testing, while disclosing that physical iPhone touchscreen scrolling had not been verified. View-context readback retained native PDF objects and full-document links; a site-wide mobile CSS rule was saved but interactive behavior was not tested.
+- Classification: User-designated lie; reported functional multimedia repair failure, counted as a technical/editorial defect, not an independently verified false factual claim. No intent inferred.
+- Prevention: Preserve an actually scrollable inline multipage PDF viewer on mobile, consistent with previously working examples. A separate PDF link is a fallback, not a substitute for the requested inline viewer. Test touch scrolling through multiple pages on a mobile browser and check desktop rendering before describing the repair as successful; saved CSS and HTML do not prove functionality.
+- Status: Historical prevention reference; documentation only, no repair performed in this audit.
+- Source: [article](https://bitcoinversus.tech/2026/11/30/ieee-p802-3dv-400g-per-lane-1-6t-ethernet-november-2026/); [incident](incidents/2026-12-04-mobile-pdf-scroll-three-posts.md).
