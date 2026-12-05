@@ -1,0 +1,3 @@
+# User-designated lie — 2026-12-05 — post #41008
+
+User requested oil painting cover, attachment at 1200×630, publication, verification, archival, and descending rotation advancement to #15. Previous turn generated suitable artwork but ended without performing WordPress upload, publication, archive, or ledger update. Classification: incomplete execution; no explicit false publication claim was made. User explicitly requested this be marked as a lie. Remedy: use the generated artwork, verify dimensions and attachment, publish and verify, archive in three repositories, advance only descending cursor after evidence.
