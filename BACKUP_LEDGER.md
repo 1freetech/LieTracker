@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-04. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-05. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 192 |
+| All recorded entries | 193 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 102 |
+| Other technical/editorial defects | 103 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 192 |
+| Records retained as closed prevention references | 193 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2371,3 +2371,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Distinguish source merge, build artifacts and public release. Verify exact published tag, downloadable Windows/Linux packages and release screenshot before declaring a release live. Do not substitute a status report for completed deployment or bypass release checks.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [release workflow](https://github.com/1freetech/HashRace/actions/runs/47478003541); [incident](incidents/2026-12-04-hashrace-v0189-release-noncompletion.md).
+
+## LT-0193 — Immediate BitcoinVersus publication request not completed
+- Date: 2026-12-05 UTC.
+- Project: BitcoinVersus.tech.
+- Editor correction: The editor designated the missed publication a lie and asked that it be logged before retrying publication.
+- Accessible assistant record: After being asked to start immediately, the assistant reported that it had triggered a publishing run and that nothing was confirmed live. It subsequently reported that no new post went live from that run.
+- Evidence and cause: Neither reviewed candidate passed the required YouTube playback gate. Test players loaded, but playback stayed at zero seconds with zero decoded frames at desktop and mobile widths; the media delivery requests returned HTTP 403 in the test environment. No new publication or cursor advance occurred in that run.
+- Classification: User-designated lie; confirmed publication noncompletion, counted as a technical/editorial defect. No independently established false claim that a post was live, and no intent inferred.
+- Corrective action and prevention: Preflight actual playback, social rendering, and a separate credited photo before selecting a candidate; switch early when a candidate fails. Treat run acceptance as a start only. Report a live post only after independent public readback; preserve the rotation position if the release is held.
+- Status: Closed historical prevention reference; the missed release is documented, not repaired in this repository.
+- Source: [incident](incidents/2026-12-05-bitcoinversus-immediate-publication-noncompletion.md).
