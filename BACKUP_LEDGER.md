@@ -6,15 +6,15 @@ Last consolidated: 2026-12-05. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 195 |
+| All recorded entries | 196 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 105 |
+| Other technical/editorial defects | 106 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 195 |
+| Records retained as closed prevention references | 196 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2404,3 +2404,13 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Verify exact capitalization on the public heading and social metadata, not only edit-context storage; synchronize archive metadata and QA record, retain the existing URL unless instructed otherwise, and distinguish server verification from actual device display.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [article](https://bitcoinversus.tech/2026/12/05/power-efficiency-theory-bitcoin-as-the-yardstick-two-civilizations/); [incident](incidents/2026-12-05-40815-alien-thought-experiment-title-dispute.md).
+
+## LT-0196 — Daily PEI update misidentified noncanonical equation as foundational
+- Date: 2026-12-05 (Pacific).
+- Project: BitcoinVersus.tech; Daily Bitcoin PEI SmartChart.
+- Accessible assistant record: The December 5 update labeled `R_4 = P_{physical,4} × (H_1/H_0) × (J_0/J_1)` as the “Foundational equation” and “FOUR-YEAR POWER EFFICIENCY MODEL,” then stated “The original equation and November 2022 baseline remain unchanged.”
+- User correction: “mark lie thats not foundational equation as we want it expressed...”
+- Classification: User-designated lie; documented equation-presentation/editorial defect. The user rejected the expression as the approved foundational form. This does not establish that the ratio calculation itself is mathematically invalid. No intent inferred.
+- Prevention: Retrieve the exact user-approved foundational equation from the canonical Power Efficiency Theory material before each presentation; preserve the approved variables, subscripts, notation, term ordering and model designation. Distinguish a computationally equivalent ratio used for chart calculations from the approved foundational expression. Do not label a substituted expression foundational or claim the original notation was preserved without direct comparison. If the approved expression cannot be recovered, omit it and disclose that limitation rather than improvising. Apply prior notation lesson LT-0162.
+- Status: Closed historical prevention reference; documentation only. The exact approved replacement was not supplied in this correction and is not asserted here.
+- Source: [incident](incidents/2026-12-05-pei-foundational-equation-expression.md).
