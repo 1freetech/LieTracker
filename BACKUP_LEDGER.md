@@ -6,15 +6,15 @@ Last consolidated: 2026-12-05. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 193 |
+| All recorded entries | 194 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 103 |
+| Other technical/editorial defects | 104 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 193 |
+| Records retained as closed prevention references | 194 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2382,3 +2382,13 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Corrective action and prevention: Preflight actual playback, social rendering, and a separate credited photo before selecting a candidate; switch early when a candidate fails. Treat run acceptance as a start only. Report a live post only after independent public readback; preserve the rotation position if the release is held.
 - Status: Closed historical prevention reference; the missed release is documented, not repaired in this repository.
 - Source: [incident](incidents/2026-12-05-bitcoinversus-immediate-publication-noncompletion.md).
+
+## LT-0194 — Neurophos SmartChart completion dispute
+- Date: 2026-12-05.
+- Project: BitcoinVersus.tech / SmartChart.
+- Editor correction: “fmark lie then ollow up with the smart chart story shown here in a follow up story about nerophos and re assess all charts available and add one more... post story now”.
+- Evidence: Prior assistant said both SmartCharts were added to post 40724; WordPress readback confirmed two external SVG image elements, but actual mobile/browser rendering was explicitly unverified. The response showed separate in-chat chart previews, including a 95% sensitivity scenario not present in the archived waterfall. The preview also labeled a 95% share as 14.49×; under the stated formula the correct value is 14.49× (rounded), but the preview was not identical to the article image.
+- Classification: User-designated lie; recorded as an editorial/verification defect and preview-to-published-artifact mismatch, not an independently established false claim of visible rendering. No intent inferred.
+- Prevention: Publish the exact charts shown or clearly identify differences; verify actual rendered chart images, not just stored HTML. For follow-ups, review all 100 catalog entries, retain requested chart content and add a distinct source-grounded visualization.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [post 40724](https://bitcoinversus.tech/2026/12/05/neurophos-optical-computing-2-million-modulators-56-ghz-ai-efficiency/); [incident](incidents/2026-12-05-neurophos-smartchart-preview-dispute.md).
