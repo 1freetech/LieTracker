@@ -1,0 +1,2 @@
+# Post 40744 — broken draft link and publication non-execution
+User requested full report posted. Assistant saved a draft only and presented https://bitcoinversus.tech/?p=40744 as a link. User reported broken link; independent web retrieval also failed. Assistant did disclose draft status, so no false publication claim is recorded. Failure: requested publication not executed and inaccessible link supplied. Correction: finish report QA, publish, verify public URL. Status: open. Prevention: never present draft permalink as a public article.
