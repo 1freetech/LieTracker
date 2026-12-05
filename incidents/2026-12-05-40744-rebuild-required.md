@@ -1,0 +1,2 @@
+# Report 40744 — failed correction
+The previous correction inserted seven images and five tables but did not deliver the original report structure, interactive calculator, verified live embeds or full QA. User requested a rebuild and classified the failure as a lie. Status: open until independently verified.
