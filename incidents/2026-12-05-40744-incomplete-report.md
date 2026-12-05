@@ -1,0 +1,2 @@
+# Incomplete optical mining report #40744
+User requested the complete prior illustrated analysis. Published report omitted the supplied illustrations, comparison tables, and interactive model. Publication was real but fidelity to requested material was inadequate. User classified this as a lie. Correction: restore supplied content and visuals in existing post; disclose any unsupported interactive functionality or unverified sources.
