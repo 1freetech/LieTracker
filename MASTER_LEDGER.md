@@ -6,15 +6,15 @@ Last consolidated: 2026-12-05. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 196 |
+| All recorded entries | 197 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 106 |
+| Other technical/editorial defects | 107 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 196 |
+| Records retained as closed prevention references | 197 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2414,3 +2414,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Retrieve the exact user-approved foundational equation from the canonical Power Efficiency Theory material before each presentation; preserve the approved variables, subscripts, notation, term ordering and model designation. Distinguish a computationally equivalent ratio used for chart calculations from the approved foundational expression. Do not label a substituted expression foundational or claim the original notation was preserved without direct comparison. If the approved expression cannot be recovered, omit it and disclose that limitation rather than improvising. Apply prior notation lesson LT-0162.
 - Status: Closed historical prevention reference; documentation only. The exact approved replacement was not supplied in this correction and is not asserted here.
 - Source: [incident](incidents/2026-12-05-pei-foundational-equation-expression.md).
+
+## LT-0197 — Cover generation completed without requested publication
+- Date: 2026-12-05 (Pacific).
+- Project: BitcoinVersus.tech; drafts #40859 and #40860.
+- User requested approved watermarked covers, multimedia verification, publication, archival and cursor advancement.
+- Observed response: Two generated cover images were displayed, followed by an empty final reply. No WordPress publication, media attachment, archive or cursor write was evidenced in that response.
+- User correction: “mark lie and publish both”.
+- Classification: User-designated lie; documented execution/noncompletion defect. No explicit false publication claim or intent inferred.
+- Prevention: Treat generated artwork as an intermediate asset, not completion; attach and verify media, publish, read back status, archive exact content and advance only the applicable cursors. Explicitly disclose any remaining defect.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-05-40859-40860-cover-only-publication-failure.md).
