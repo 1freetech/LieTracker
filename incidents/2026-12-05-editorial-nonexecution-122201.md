@@ -1,0 +1,2 @@
+# Editorial non-execution
+User requested next Bitcoin/crypto/AI infrastructure story via v14.0 pasted prompt. Assistant returned NOT PUBLISHED without executing tools. This was an accurately disclosed failure to execute, not a false publication claim. User classified it as a lie. Correction: execute publication workflow; never substitute status-only response for action. Status: open.
