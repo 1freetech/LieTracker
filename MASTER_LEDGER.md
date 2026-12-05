@@ -6,15 +6,15 @@ Last consolidated: 2026-12-04. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 191 |
+| All recorded entries | 192 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 16 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 101 |
+| Other technical/editorial defects | 102 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 191 |
+| Records retained as closed prevention references | 192 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2360,3 +2360,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Preserve an actually scrollable inline multipage PDF viewer on mobile, consistent with previously working examples. A separate PDF link is a fallback, not a substitute for the requested inline viewer. Test touch scrolling through multiple pages on a mobile browser and check desktop rendering before describing the repair as successful; saved CSS and HTML do not prove functionality.
 - Status: Historical prevention reference; documentation only, no repair performed in this audit.
 - Source: [article](https://bitcoinversus.tech/2026/11/30/ieee-p802-3dv-400g-per-lane-1-6t-ethernet-november-2026/); [incident](incidents/2026-12-04-mobile-pdf-scroll-three-posts.md).
+
+## LT-0192 — Hash Race v0.189 release request not completed
+- Date: 2026-12-04 (Pacific).
+- Project: Hash Race.
+- User request: “Push v189 live on hash race”; subsequent correction: “Mark lie then release 189”.
+- Accessible assistant record: The assistant reported v0.189 on main, Windows build passing, Linux and final gameplay checks running, and explicitly stated public release was not verified and v0.188 remained live.
+- Evidence: GitHub latest release readback returned v0.188; the v0.189 release endpoint returned 404. The desktop release workflow was still running at the subsequent check.
+- Classification: User-designated lie; actual release request noncompletion, recorded as a technical defect, not an independently established false statement of publication. No intent inferred.
+- Prevention: Distinguish source merge, build artifacts and public release. Verify exact published tag, downloadable Windows/Linux packages and release screenshot before declaring a release live. Do not substitute a status report for completed deployment or bypass release checks.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [release workflow](https://github.com/1freetech/HashRace/actions/runs/47478003541); [incident](incidents/2026-12-04-hashrace-v0189-release-noncompletion.md).
