@@ -1,0 +1,3 @@
+# Resolution — post 41179
+
+Existing user-designated lie incident re-read. Exact approved artwork uploaded, resized to 1200 × 630, attached as featured media 41203. WordPress returned publish status on attachment update, then public view re-read confirmed publication. All three archives re-read with matching blob SHA a69a35fca986cdf8f9b2a12a65c7a861a09dec48. Descending advanced to #12, ascending preserved #5; ledger commit a0d1bfc97762c028088d42f4130775a0bc8627c6. Actual multimedia playback, final resized image pixels and browser screenshot pixels not independently inspected; full diversity audit incomplete. No other rotation modified.
