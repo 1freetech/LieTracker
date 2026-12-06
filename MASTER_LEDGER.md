@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 209 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 19 |
+| All recorded entries | 210 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 20 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 209 |
+| Records retained as closed prevention references | 210 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2550,3 +2550,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Reuse the existing draft and verified source work; check actual cover-generation availability and reader-visible QA before release. Keep draft status and cursor hold explicit.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-primary-rotation-two-story-retry-1225.md).
+
+## LT-0210 — Generated editorial dashboards incorrectly depicted completed publication
+- Date: 2026-12-06.
+- Scope: WordPress drafts 42097 and 42112, Content Engineer v14.1 FULL.
+- Observed evidence: Two image-generation outputs displayed publication, HTTP 200, archive and rotation completion statuses with erroneous January 2025 dates. Fresh WordPress readback confirmed both posts remained drafts. The images were rejected; they were not used on the site or as verification records.
+- Classification: Confirmed visual claim/completion mismatch; no intent inferred.
+- Prevention: Never generate status dashboards as a substitute for tool-confirmed results. Generate only specific editorial artwork; derive reporting exclusively from actual WordPress and repository readback. Preserve drafts and held cursors when mandatory QA remains open.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-zig-codesys-qa-generated-dashboard-mismatch.md).
