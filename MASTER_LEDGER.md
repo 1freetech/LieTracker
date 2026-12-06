@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 201 |
+| All recorded entries | 202 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 18 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 109 |
+| Other technical/editorial defects | 110 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 201 |
+| Records retained as closed prevention references | 202 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2469,3 +2469,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: When public retrieval fails, use the authorized site connector for the exact article, then generate the requested original artwork and attempt actual attachment. Report genuine remaining limitations separately; never invent a policy restriction.
 - Status: Closed historical prevention reference; documentation only. Image replacement tracked separately, not asserted by this entry.
 - Source: [article](https://bitcoinversus.tech/2026/12/06/power-efficiency-theory-bitcoin-as-a-biotechnological-system-part-ii/).
+
+## LT-0202 — Leadership lesson #41932 completion report omitted
+- Date: 2026-12-06 (Pacific).
+- Project: BitcoinVersus.tech, OSLTC.010, WordPress #41932.
+- User requested full QA, approved watermarked WebP cover, multimedia verification, publication and three-repository archival.
+- Observed record: assistant generated artwork, attached media #41951 and archived draft source and QA in three repositories, but ended with an empty final response. Subsequent WordPress edit readback confirmed status draft, not publish. Actual playback and responsive rendering were not verified.
+- User correction: “mark lie then make story”.
+- Classification: User-designated lie; documented execution/noncompletion and reporting defect. No explicit false publication claim or intent inferred.
+- Prevention: Continue after cover generation, distinguish draft archives from publication archives, verify actual media and public status, and always return a concrete completion or blocker report. Never mark full QA passed on attachment or embed markup alone.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-41932-leadership-publication-noncompletion.md).
