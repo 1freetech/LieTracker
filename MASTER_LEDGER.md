@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 204 |
+| All recorded entries | 207 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 19 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 111 |
+| Other technical/editorial defects | 114 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 204 |
+| Records retained as closed prevention references | 207 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2502,3 +2502,33 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Treat targeted spelling/legibility corrections to canonical PEI graphics as localized edits. Preserve original font family, weight, size, color, baseline, layout, equations, definitions, and all other elements. Do not highlight or emphasize corrected words unless explicitly requested. Compare the output against the original before delivery.
 - Status: Closed historical prevention reference; documentation only. No WordPress replacement asserted.
 - Source: [incident](incidents/2026-12-06-pei-valuation-unrequested-highlight.md).
+
+## LT-0205 — 7:30 a.m. Pacific hourly news slot did not publish
+- Date: 2026-12-06; slot 7:30 a.m. Pacific (15:30 UTC).
+- Scope: BitcoinVersus.tech general hourly publishing run. The separate Bitcoin Mining Full Rotation and posts made through other workflows are not counted as delivery by this run.
+- Editor correction: The editor designated the three missed scheduled publications as lies and asked that each be recorded separately.
+- Observed result: The run checked the live rotation and screened Godot 4.8 RC 2. It identified the official release and announcement forum, but no appropriate playable video had been verified. No WordPress article was published by the run.
+- Classification: User-designated lie; confirmed publication noncompletion, counted as a technical/editorial defect. No independently established false claim that a new article went live or intent inferred.
+- Prevention: Check release-ready multimedia before committing a slot to a candidate. If a category is blocked, try another eligible rotation without silently counting research as publication.
+- Status: Closed historical prevention reference; documentation only. No schedule or rotation change asserted.
+- Source: [incident](incidents/2026-12-06-hourly-news-no-publication-0730-pacific.md).
+
+## LT-0206 — 8:30 a.m. Pacific hourly news slot did not publish
+- Date: 2026-12-06; slot 8:30 a.m. Pacific (16:30 UTC).
+- Scope: BitcoinVersus.tech general hourly publishing run. The separate Bitcoin Mining Full Rotation and posts made through other workflows are not counted as delivery by this run.
+- Editor correction: The editor designated the three missed scheduled publications as lies and asked that each be recorded separately.
+- Observed result: The run continued looking for an appropriate Godot video. The official showreel is general background, not evidence of the December release fixes; required playback verification remained incomplete. No new article was published by the run.
+- Classification: User-designated lie; confirmed publication noncompletion, counted as a technical/editorial defect. No independently established false claim that a new article went live or intent inferred.
+- Prevention: Use genuinely new verification evidence or another eligible story when a blocker persists. Repeated research or an unchanged queue does not count as a release.
+- Status: Closed historical prevention reference; documentation only. No schedule or rotation change asserted.
+- Source: [incident](incidents/2026-12-06-hourly-news-no-publication-0830-pacific.md).
+
+## LT-0207 — 9:30 a.m. Pacific hourly news slot did not publish
+- Date: 2026-12-06; slot 9:30 a.m. Pacific (17:30 UTC).
+- Scope: BitcoinVersus.tech general hourly publishing run. The separate Bitcoin Mining Full Rotation and posts made through other workflows are not counted as delivery by this run.
+- Editor correction: The editor designated the three missed scheduled publications as lies and asked that each be recorded separately.
+- Observed result: The run saved Godot 4.8 RC 2 as WordPress draft #42042 and checked its four internal links. Required cover, media and visual checks were still open. A later edit-context status check confirmed it remained a draft. No new article was published by the run.
+- Classification: User-designated lie; confirmed publication noncompletion, counted as a technical/editorial defect. No independently established false claim that a new article went live or intent inferred.
+- Prevention: Distinguish draft, held, and live in status reports. A scheduled run, saved draft, or completed link check does not fulfill a publication slot. Do not waive QA or move a cursor to meet cadence.
+- Status: Closed historical prevention reference; documentation only. No schedule or rotation change asserted.
+- Source: [incident](incidents/2026-12-06-hourly-news-no-publication-0930-pacific.md).
