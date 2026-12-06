@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 200 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 17 |
+| All recorded entries | 201 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 18 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 109 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 200 |
+| Records retained as closed prevention references | 201 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2458,3 +2458,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Review the established PEI research before writing conditional arguments; require a substantive conclusion beyond the premises. Distinguish the conditional biological measurement hypothesis (computational power and energy-efficiency progression may provide an indirect quantitative lens) from the valuation implication (a suitable valuation methodology should account for both measurable dimensions). Do not represent the hypothesis as proof of human biology or the model as validated fair value.
 - Status: Closed historical prevention reference; documentation only. Two replacement examples supplied in chat; no WordPress revision asserted.
 - Source: [draft #41751](https://bitcoinversus.tech/?p=41751); [incident](incidents/2026-12-06-41751-circular-biological-power-projection.md).
+
+## LT-0201 — PEI cover replacement abandoned after public URL failure
+- Date: 2026-12-06 (Pacific).
+- Project: BitcoinVersus.tech; Power Efficiency Theory: Bitcoin as a Biotechnological System — Part II, WordPress #41746.
+- User request: Generate and replace the image with a new one focused on the Bitcoin machine.
+- Observed response: The assistant attempted a public URL lookup, received an access error, then claimed it could not generate a grounded replacement and attributed this to policy. It did not try the available connected WordPress retrieval method.
+- Verification: A subsequent WordPress edit-context lookup of the exact slug successfully returned published post #41746, the complete article and featured media #41752. The previous claim that the source could not be accessed was overbroad; the public lookup itself did fail. The claimed policy prohibition was unsupported.
+- Classification: User-designated lie; confirmed capability/policy claim mismatch. No intent inferred.
+- Prevention: When public retrieval fails, use the authorized site connector for the exact article, then generate the requested original artwork and attempt actual attachment. Report genuine remaining limitations separately; never invent a policy restriction.
+- Status: Closed historical prevention reference; documentation only. Image replacement tracked separately, not asserted by this entry.
+- Source: [article](https://bitcoinversus.tech/2026/12/06/power-efficiency-theory-bitcoin-as-a-biotechnological-system-part-ii/).
