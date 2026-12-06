@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 207 |
+| All recorded entries | 208 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 19 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 114 |
+| Other technical/editorial defects | 115 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 207 |
+| Records retained as closed prevention references | 208 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2532,3 +2532,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Distinguish draft, held, and live in status reports. A scheduled run, saved draft, or completed link check does not fulfill a publication slot. Do not waive QA or move a cursor to meet cadence.
 - Status: Closed historical prevention reference; documentation only. No schedule or rotation change asserted.
 - Source: [incident](incidents/2026-12-06-hourly-news-no-publication-0930-pacific.md).
+
+## LT-0208 — Requested two-story primary run did not publish
+- Date: 2026-12-06.
+- Scope: BitcoinVersus.tech primary ascending rotation, Content Engineer v14.1 FULL.
+- Observed result: No new publication in this execution. Existing #41474 was already published and archived, but the cursor remained at #14 because its visual and interactive QA was open. #42080 was created as a draft; WordPress cover generation returned a site image limit error. Mandatory multimedia and visual QA remained incomplete. No cursor advanced.
+- Classification: Technical/editorial execution shortfall, not an independently established false claim or intent to deceive.
+- Prevention: Check image pipeline availability and actual reader-visible playback before committing to a release. Do not count earlier publications or new drafts as completed stories; do not bypass the held cursor.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-primary-rotation-two-story-noncompletion.md).
