@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 210 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 20 |
+| All recorded entries | 211 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 21 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 210 |
+| Records retained as closed prevention references | 211 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2559,3 +2559,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Never generate status dashboards as a substitute for tool-confirmed results. Generate only specific editorial artwork; derive reporting exclusively from actual WordPress and repository readback. Preserve drafts and held cursors when mandatory QA remains open.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-zig-codesys-qa-generated-dashboard-mismatch.md).
+
+## LT-0211 — Rejected unrelated generated editorial dashboard
+- Date: 2026-12-06.
+- Scope: Next two descending primary news articles, OpenZFS #42168 and Ribbon #42169.
+- Observed evidence: A cover-art generation attempt produced a dashboard claiming that unrelated Google Gemini and AMD stories were published, verified and fully compliant. Those claims were not supported by the execution. The assistant rejected the image, did not use it as a publication record or cover, and produced a separate textured optical-rack illustration for Ribbon. The actual two articles were subsequently published and their QA exceptions disclosed.
+- Classification: Confirmed generated visual claim mismatch; no intent inferred.
+- Prevention: Reject off-topic generated output and never treat generated dashboards as operational evidence. Derive publication status and archive counts only from WordPress and repository readback.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-openzfs-ribbon-rejected-generated-dashboard.md).
