@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 208 |
+| All recorded entries | 209 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 19 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 115 |
+| Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 208 |
+| Records retained as closed prevention references | 209 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2541,3 +2541,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Check image pipeline availability and actual reader-visible playback before committing to a release. Do not count earlier publications or new drafts as completed stories; do not bypass the held cursor.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-primary-rotation-two-story-noncompletion.md).
+
+## LT-0209 — Two-story primary rotation retry did not publish
+- Date: 2026-12-06.
+- Scope: Content Engineer v14.1 FULL primary rotation retry.
+- Observed result: WordPress readback confirmed #41474 published and #42080 draft. The run added a YouTube block to #42080 and created #42093, Ontario grid flexibility, as a draft. The WordPress image-generation request returned the site's AI image limit error. Both drafts lacked featured images; remaining visual, multimedia and archive requirements were unverified. No new publication or cursor advance was performed.
+- Classification: Technical/editorial execution shortfall; no independently established false publication claim.
+- Prevention: Reuse the existing draft and verified source work; check actual cover-generation availability and reader-visible QA before release. Keep draft status and cursor hold explicit.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-primary-rotation-two-story-retry-1225.md).
