@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 203 |
+| All recorded entries | 204 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 19 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 110 |
+| Other technical/editorial defects | 111 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 203 |
+| Records retained as closed prevention references | 204 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2491,3 +2491,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Invoke the authorized WordPress connector directly before reporting access constraints; do not infer connector availability from a local execution error. Attach the exact approved final asset, verify readback, and distinguish media assignment from independent browser rendering and playback.
 - Status: Closed historical prevention reference; documentation only. Cover assignment externally verified; actual browser rendering remains unverified.
 - Source: [article](https://bitcoinversus.tech/2026/12/06/home-bitcoin-mining-retail-availability-december-6-2026/); [incident](incidents/2026-12-06-41697-cover-connector-claim.md).
+
+## LT-0204 — Unrequested highlight in canonical PEI equation graphic
+- Date: 2026-12-06 (Pacific).
+- Project: BitcoinVersus.tech; canonical Power Efficiency Theory — Relative Price Framework graphic.
+- User request: “Fix so ‘valuation’ is written out clearly”.
+- Observed output: the revised graphic placed the word valuation in bold black text inside a neon-green rectangular highlight, instead of preserving the surrounding white definition typography. The graphic also changed the original layout proportions.
+- User correction: “You ain’t to highlight that shit bruh keep it the same font and mark the lie”.
+- Classification: User-designated lie; directly observable image-edit instruction deviation, counted as a technical/editorial defect. No explicit false completion claim or intent inferred.
+- Prevention: Treat targeted spelling/legibility corrections to canonical PEI graphics as localized edits. Preserve original font family, weight, size, color, baseline, layout, equations, definitions, and all other elements. Do not highlight or emphasize corrected words unless explicitly requested. Compare the output against the original before delivery.
+- Status: Closed historical prevention reference; documentation only. No WordPress replacement asserted.
+- Source: [incident](incidents/2026-12-06-pei-valuation-unrequested-highlight.md).
