@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-05. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 198 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 16 |
+| All recorded entries | 199 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 17 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 108 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 198 |
+| Records retained as closed prevention references | 199 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2436,3 +2436,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Inspect topic accuracy before upload; verify exact dimensions, watermark and featured assignment; complete publication, signed-out readback and exact archival rather than ending at image generation. Preserve unrelated rotation cursors.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-05-41039-auditpol-cover-publication-noncompletion.md).
+
+## LT-0199 — Post 41525 — SmartChart schematic omission
+- Date: 2026-12-06.
+- Project: BitcoinVersus.tech; Yaskawa robotics article #41525.
+- User correction: “Use smart chart #11 just like u did here” and “Mark lie and put in actual story”, with screenshot showing two seven-axis arms, one waist axis, and 7–1–7 stacked bar.
+- Evidence: Previous response displayed complete schematic and stacked bar and reported original SmartChart attached. WordPress edit-context retrieval showed only a stacked bar and text, without the schematic. This is a confirmed mismatch between chat preview and published artifact.
+- Classification: User-designated lie; confirmed completion mismatch. No intent inferred.
+- Prevention: Attach the exact complete chart shown in chat, including schematic, labels and stacked composition. Read back the image block and compare actual asset pixels; do not claim live visual or mobile verification based on storage or HTTP status alone. Use SmartChart #11 with a supporting engineering schematic when requested and appropriate.
+- Correction evidence: WordPress media #41567 (user-supplied screenshot, 1170 × 864) replaces the incomplete block; post readback confirms image block and removal of prior bar-only block, public HTTP 200, and updated article archive commit cbd90e454a8c597d63e63848c842ea6dafc181c9. Actual device rendering remains unverified. No rotation changed.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [article](https://bitcoinversus.tech/2026/12/06/yaskawa-motoman-next-nhc10de-15-axis-dual-arm-robot-december-2026/); [incident](incidents/2026-12-06-41525-smartchart-schematic-omission.md).
