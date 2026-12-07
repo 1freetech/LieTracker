@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 213 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 23 |
+| All recorded entries | 214 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 24 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 213 |
+| Records retained as closed prevention references | 214 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2586,3 +2586,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Do not use generated dashboards as operational evidence. Reject off-topic artwork and use actual WordPress status, signed-out accessibility and exact archive readback for publication claims.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-molmo-fujifilm-rejected-generated-dashboards.md).
+
+## LT-0214 — Rejected generated gaming and mining publication dashboard
+- Date: 2026-12-06.
+- Scope: Gaming #42359 and Bitcoin Mining #42360 cover improvement.
+- Observed evidence: Cover generation returned an unrelated dashboard depicting different stories and unsupported publication and archival claims. The dashboard was rejected; actual covers were corrected using the original neon-green watermark and attached to the two intended articles. Actual publication and archive verification subsequently succeeded, with documented QA exceptions.
+- Classification: Confirmed generated visual claim mismatch; no intent inferred.
+- Prevention: Reject dashboards and derive operational status only from WordPress and repository verification. Label generated art as illustration rather than documentary photography.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-gaming-mining-rejected-generated-dashboard.md).
