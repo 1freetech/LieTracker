@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 220 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 26 |
+| All recorded entries | 221 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 27 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 120 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 220 |
+| Records retained as closed prevention references | 221 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2649,3 +2649,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Treat artwork as an intermediate step; attach the generated asset to its intended post, verify the saved assignment, reconcile concurrent changes and explicitly report incomplete publication or QA.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-museum-lunar-cover-only-execution.md).
+
+## LT-0221 — Rejected inaccurate publication dashboard during mobile and audio cover generation
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech #42986 iPhone Duo repair inventory and #42987 Sony UAB-C200.
+- Evidence: Image generation returned a dashboard claiming unrelated iPhone 17 and Alexa+ stories #42911/#42912 had been published, QA-verified and archived, and falsely identified the next category. The actual intended drafts were #42986 and #42987 with no featured covers at that point. The dashboard was rejected. Subsequent images depicted a conventional phone and an unrelated robot vacuum; they were also rejected. The WordPress image generator returned a quota error.
+- Classification: Confirmed generated visual claim mismatch; no intent inferred.
+- Prevention: Generate only subject-specific artwork, reject unrelated outputs, and derive completion claims exclusively from WordPress and repository readback. Preserve explicit rotation changes and disclose blockers.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-iphone-duo-sony-dac-rejected-dashboard.md).
