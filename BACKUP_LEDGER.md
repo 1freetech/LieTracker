@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 211 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 21 |
+| All recorded entries | 212 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 22 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 211 |
+| Records retained as closed prevention references | 212 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2568,3 +2568,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Reject off-topic generated output and never treat generated dashboards as operational evidence. Derive publication status and archive counts only from WordPress and repository readback.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-openzfs-ribbon-rejected-generated-dashboard.md).
+
+## LT-0212 — Rejected inaccurate generated publication dashboard and concurrent duplicate discovery
+- Date: 2026-12-06.
+- Scope: Descending primary news #8/#7, LG GS Neotek #42191 and AMD Liqid #42192.
+- Observed evidence: A GPU cover generation attempt produced an unrelated report asserting publication of Equinix and NVIDIA stories, incorrect IDs, and an incorrect next category. It was rejected and never used as publication or cover evidence. A separately generated original conceptual GPU illustration was attached instead. Separately, WordPress readback showed two published OpenZFS articles #42165 and #42168 covering the same release, and a concurrent LG draft #42189 overlapping #42191. The duplicate draft was preserved rather than deleted; the current run published only #42191 and #42192. No causal attribution for another run is inferred.
+- Classification: Confirmed generated visual claim mismatch; duplicate-content process defect observed. No intent inferred.
+- Prevention: Use actual readback for all operational reports; rerun deduplication immediately before release, coordinate parallel executions, and preserve competing draft IDs. Never treat a generated dashboard as verification.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-lg-amd-rejected-dashboard-and-concurrent-duplicates.md).
