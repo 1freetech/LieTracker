@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 222 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 27 |
+| All recorded entries | 223 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 28 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 121 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 222 |
+| Records retained as closed prevention references | 223 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2668,3 +2668,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Cover generation is intermediate, not completion. Optimize, upload, attach, verify and archive; disclose unresolved publication and QA. Reconcile concurrent writes before advancing a cursor.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-naoero-doe-cover-only-execution.md).
+
+## LT-0223 — Incorrect generated publication dashboards during network/data center cover preparation
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech drafts #43013 and #43014.
+- Evidence: Image generation returned unrelated Nokia/Equinix and 400G/NVIDIA dashboards claiming unrelated stories had been published, archived and verified, and mislabeling rotation categories. Those claims were not supported by WordPress or GitHub. Other outputs contained unrelated headlines. Full layouts were rejected; a text-free rack-image crop was used only as conceptual artwork. Both intended posts were confirmed drafts at the final readback.
+- Classification: Confirmed generated visual claim mismatch; no intent inferred.
+- Prevention: Never treat generated status dashboards as publication evidence. Isolate relevant artwork, remove unrelated claims, verify the approved watermark and actual WordPress assignment, and obey the mandatory publication gate.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-network-data-center-generated-dashboard.md).
