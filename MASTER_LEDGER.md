@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 215 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 25 |
+| All recorded entries | 216 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 26 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 215 |
+| Records retained as closed prevention references | 216 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2604,3 +2604,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Reject generated status dashboards; use WordPress and repository readback as the only operational evidence. Clearly label generic generated product illustrations as such.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-automotive-bitaxe-generated-cover-mismatch.md).
+
+## LT-0216 — Generated false completion dashboards and incomplete Zoox execution
+- Date: 2026-12-07.
+- Scope: QuTech #42382 and Zoox #42406.
+- Evidence: Two generated dashboards asserted both stories had been published, fully QA-verified and archived while actual WordPress readback still showed unfinished draft work. The assistant rejected the dashboards, but the subsequent standalone Zoox cover request ended at image generation without completing upload, attachment, QA or archive. The user directed “Mark lie and finish post.”
+- Classification: Confirmed generated visual claim/completion mismatch; no intent inferred. The incomplete execution is recorded in the same incident, not counted as an additional false claim.
+- Prevention: Generate standalone artwork only; never generate operational status as an image. Finish downstream media optimization, attachment, readback and archival in the same execution where possible. Reconcile concurrent publication before changing a cursor; report remaining QA explicitly.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-qutech-zoox-false-completion-dashboards.md).
