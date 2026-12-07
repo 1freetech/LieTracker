@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 225 |
+| All recorded entries | 226 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 122 |
+| Other technical/editorial defects | 123 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 225 |
+| Records retained as closed prevention references | 226 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2695,3 +2695,13 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Do not use generated images as operational evidence. Verify live post and archive state separately, stop repeated dashboard generation, preserve the actual rotation and disclose unresolved cover and QA work.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-descending-five-story-false-dashboards.md).
+
+## LT-0226 — Three country covers returned without publication execution
+
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech #43101, #43103, #43104 and #43105.
+- Evidence: User explicitly authorized publication of all four drafts and requested completion of the three outstanding covers, attachment, QA, publication and archives. Assistant returned the three cover illustrations and an empty final response without completing or reporting downstream work. User instructed “Mark lie - Use them for the stories publish now”. Current WordPress recovery readback showed the three intended stories still drafts; recovered cover attachments #43193, #43196 and #43198 verified as 1200×630 WebP.
+- Classification: User-reported lie; confirmed incomplete execution / technical-editorial defect. No explicit false success claim or intent inferred.
+- Prevention: Treat image generation as an intermediate operation; optimize and attach the exact intended artwork, verify saved state, honor article-specific publication authorization, archive exact published content and disclose remaining exceptions.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-palau-san-marino-pakistan-cover-only-execution.md).
