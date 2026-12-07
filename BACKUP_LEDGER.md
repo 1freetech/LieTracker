@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 221 |
+| All recorded entries | 222 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 27 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 120 |
+| Other technical/editorial defects | 121 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 221 |
+| Records retained as closed prevention references | 222 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2658,3 +2658,13 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Generate only subject-specific artwork, reject unrelated outputs, and derive completion claims exclusively from WordPress and repository readback. Preserve explicit rotation changes and disclose blockers.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-iphone-duo-sony-dac-rejected-dashboard.md).
+
+## LT-0222 — Naoero and DOE cover-only execution
+
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech drafts #43013 and #43014.
+- Evidence: User requested distinct watermarked 1200×630 WebP covers, complete QA, publication, verification and archives. Assistant returned two generated images without completing or reporting downstream execution. User instructed “Mark lie Use photo for story Then post next 4 stories”. Subsequent WordPress readback showed both drafts; #43013 had no featured image and #43014 already had media #43041 (concurrent change, not attributed to the cover-only turn). Recovery converted the two intended illustrations to WebP, applied recovered canonical watermark, uploaded and verified featured media #43044 and #43046.
+- Classification: User-reported lie; confirmed incomplete execution / technical-editorial defect. No explicit false completion claim or intent inferred.
+- Prevention: Cover generation is intermediate, not completion. Optimize, upload, attach, verify and archive; disclose unresolved publication and QA. Reconcile concurrent writes before advancing a cursor.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-naoero-doe-cover-only-execution.md).
