@@ -6,15 +6,15 @@ Last consolidated: 2026-12-06. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 214 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 24 |
+| All recorded entries | 215 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 25 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 116 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 214 |
+| Records retained as closed prevention references | 215 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2595,3 +2595,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Reject dashboards and derive operational status only from WordPress and repository verification. Label generated art as illustration rather than documentary photography.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-06-gaming-mining-rejected-generated-dashboard.md).
+
+## LT-0215 — Rejected unrelated cover and publication dashboard renders
+- Date: 2026-12-06.
+- Scope: Automotive #42389 and Bitaxe #42390.
+- Observed evidence: Generated outputs depicted earlier unrelated stories and a dashboard claiming unrelated publication and archival completion. The incorrect outputs were rejected. Two relevant conceptual illustrations were cropped and branded with the canonical watermark; both actual articles were subsequently published and archived, with QA exceptions disclosed.
+- Classification: Confirmed generated visual claim mismatch; no intent inferred.
+- Prevention: Reject generated status dashboards; use WordPress and repository readback as the only operational evidence. Clearly label generic generated product illustrations as such.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-06-automotive-bitaxe-generated-cover-mismatch.md).
