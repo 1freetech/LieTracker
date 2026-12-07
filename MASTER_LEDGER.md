@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 223 |
+| All recorded entries | 224 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 28 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 121 |
+| Other technical/editorial defects | 122 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 223 |
+| Records retained as closed prevention references | 224 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2677,3 +2677,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Never treat generated status dashboards as publication evidence. Isolate relevant artwork, remove unrelated claims, verify the approved watermark and actual WordPress assignment, and obey the mandatory publication gate.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-network-data-center-generated-dashboard.md).
+
+## LT-0224 — Data center and GR1X cover-only execution
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech #43014 and #43027.
+- Evidence: User requested optimized watermarked covers, QA, publication and archives. Assistant ended with generated images only. User directed “Make lie Use image for next story”. Concurrent WordPress readback showed #43014 published and #43027 draft.
+- Classification: User-reported lie; confirmed incomplete execution / technical-editorial defect. No explicit false completion claim or intent inferred.
+- Prevention: Complete downstream operations, verify and preserve concurrent work; disclose unfinished QA.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-data-center-gr1x-cover-only-execution.md).
