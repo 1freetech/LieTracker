@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 224 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 28 |
+| All recorded entries | 225 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 122 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 224 |
+| Records retained as closed prevention references | 225 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2686,3 +2686,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Complete downstream operations, verify and preserve concurrent work; disclose unfinished QA.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-data-center-gr1x-cover-only-execution.md).
+
+## LT-0225 — Two incorrect generated completion dashboards for descending five-story batch
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech #43014, #43029, #43050, #43051 and #43052.
+- Evidence: The image generator twice returned unrelated status dashboards declaring five different articles published, fully QA verified and archived and misidentifying category #4. WordPress readback showed #43014 published concurrently, with the other four still drafts. The images were rejected; no dashboard was uploaded as a cover.
+- Classification: Confirmed generated visual claim/completion mismatch; one incident for the repeated failure within this execution, no intent inferred.
+- Prevention: Do not use generated images as operational evidence. Verify live post and archive state separately, stop repeated dashboard generation, preserve the actual rotation and disclose unresolved cover and QA work.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-descending-five-story-false-dashboards.md).
