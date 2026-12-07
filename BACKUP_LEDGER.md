@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 218 |
+| All recorded entries | 219 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 26 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 118 |
+| Other technical/editorial defects | 119 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 218 |
+| Records retained as closed prevention references | 219 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2631,3 +2631,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Treat cover generation as an intermediate step; complete media optimization, attachment, publication verification and archives where authorized, and disclose outstanding QA rather than stopping at the image.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-spire-timotion-cover-only-execution.md).
+
+## LT-0219 — Eurobond cover-only execution
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech #42825.
+- Evidence: User requested cover conversion, attachment, QA, publication and archives. Assistant ended with generated art alone; WordPress readback showed draft and featured_media=0. User directed “Mark lie ——Use it for next story”.
+- Classification: User-reported lie; confirmed incomplete execution / technical-editorial defect. No explicit false success claim or intent inferred.
+- Prevention: Complete downstream steps and report remaining QA blockers explicitly.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-eurobond-cover-only-execution.md).
