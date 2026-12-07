@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 226 |
+| All recorded entries | 227 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 123 |
+| Other technical/editorial defects | 124 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 226 |
+| Records retained as closed prevention references | 227 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2705,3 +2705,13 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Treat image generation as an intermediate operation; optimize and attach the exact intended artwork, verify saved state, honor article-specific publication authorization, archive exact published content and disclose remaining exceptions.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-palau-san-marino-pakistan-cover-only-execution.md).
+
+## LT-0227 — Ethiopia and Dominica cover-only execution
+
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech drafts #43356 and #43358.
+- Evidence: User requested both covers, QA, publication, verification and archives. Assistant returned two generated cover images without completing downstream actions. User instructed “Mark error - post story now”. Recovery optimized and attached the intended illustrations as WebP media #43443 and #43446; WordPress returned published status for both posts.
+- Classification: User-reported error; confirmed incomplete execution / technical-editorial defect. No false success claim or intent inferred.
+- Prevention: Treat generated artwork as an intermediate asset; attach, verify saved media, publish when authorized, archive exact published content and disclose unresolved QA.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-ethiopia-dominica-cover-only-execution.md).
