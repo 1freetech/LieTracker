@@ -6,15 +6,15 @@ Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 217 |
+| All recorded entries | 218 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 26 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 117 |
+| Other technical/editorial defects | 118 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 217 |
+| Records retained as closed prevention references | 218 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2622,3 +2622,12 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Cover generation is intermediate; optimize, upload, attach, verify and complete authorized publishing workflow. Disclose all unfinished operations.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-oring-art-basel-cover-only-execution.md).
+
+## LT-0218 — Cover-only execution after explicit publication request
+- Date: 2026-12-07.
+- Scope: BitcoinVersus.tech drafts #42777 and #42778.
+- Evidence: User requested standalone actuator cover, both optimized WebP attachments, QA, publication, verification, archival and primary rotation advancement. Assistant returned the generated actuator image and ended the turn without reporting or completing those downstream operations. Subsequent WordPress readback showed both posts still drafts, with #42778 missing featured media. User instructed “Mark lie then Use pic  for story.”
+- Classification: User-reported lie; confirmed incomplete execution / technical-editorial defect. No explicit false success claim or intent inferred.
+- Prevention: Treat cover generation as an intermediate step; complete media optimization, attachment, publication verification and archives where authorized, and disclose outstanding QA rather than stopping at the image.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-07-spire-timotion-cover-only-execution.md).
