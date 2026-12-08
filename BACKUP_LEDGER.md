@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-07. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-08. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 227 |
+| All recorded entries | 229 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 124 |
+| Other technical/editorial defects | 126 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 227 |
+| Records retained as closed prevention references | 229 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2715,3 +2715,17 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Treat generated artwork as an intermediate asset; attach, verify saved media, publish when authorized, archive exact published content and disclose unresolved QA.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-07-ethiopia-dominica-cover-only-execution.md).
+
+
+## 2026-12-08 — Article #44059 X embed error
+- Scope: Power Efficiency Theory: Retrospective and Prospective Price.
+- Classification: User-reported multimedia QA error; no intent inferred.
+- Correction: Native Twitter compatibility URL and direct X fallback retained and retested; correct post blockquote and widget script confirmed in rendered content, public HTTP 200. Browser interaction remains unverified.
+- Prevention: Inspect returned post content and embed markup, not just URL presence; retain an accessible direct fallback.
+- Source: [incident](incidents/2026-12-08-44059-x-embed-error.md).
+
+## 2026-12-08 — Article #45208 Bitcoin 401(k) X embed error
+- Classification: User-reported multimedia QA error; no intent or independent rendering failure inferred.
+- Correction: Native Twitter compatibility URL saved and independently read back; original X direct link retained. Live rendering and oEmbed retrieval remain unverified.
+- Prevention: Require reader-visible embed verification before claiming functional completion; stored markup alone is insufficient.
+- Source: [incident](incidents/2026-12-08-45208-bitcoin-401k-x-embed-error.md).
