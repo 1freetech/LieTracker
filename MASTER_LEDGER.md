@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-08. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 229 |
+| All recorded entries | 230 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 126 |
+| Other technical/editorial defects | 127 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 229 |
+| Records retained as closed prevention references | 230 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -2729,3 +2729,14 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Correction: Native Twitter compatibility URL saved and independently read back; original X direct link retained. Live rendering and oEmbed retrieval remain unverified.
 - Prevention: Require reader-visible embed verification before claiming functional completion; stored markup alone is insufficient.
 - Source: [incident](incidents/2026-12-08-45208-bitcoin-401k-x-embed-error.md).
+
+
+## LT-0228 — Five-draft repair and publication not completed
+
+- Date: 2026-12-09.
+- Scope: BitcoinVersus.tech drafts #46144, #46145, #46147, #46148 and #46149.
+- Evidence: User requested canonical single-watermark WebP repair, full QA, publication, verification and archives. Assistant reported direct image retrieval failures and stated that no requested downstream operations were completed. User instructed “Mark error and finish publishing”. The present session discovers WordPress and GitHub tools; availability in the previous session is not independently established.
+- Classification: User-reported error; confirmed incomplete execution / technical-editorial defect. No false success claim or intent inferred.
+- Prevention: Discover available connector actions before declaring them unavailable; distinguish asset retrieval from publishing permissions, test supported alternatives, verify actual media and post state, record unresolved QA precisely, and never claim completion without evidence.
+- Status: Closed historical prevention reference; documentation only.
+- Source: [incident](incidents/2026-12-09-five-draft-incomplete-repair.md).
