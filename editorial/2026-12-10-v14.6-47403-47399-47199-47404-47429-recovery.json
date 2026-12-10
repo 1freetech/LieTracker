@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "classification": "incomplete execution, technical limitations",
+  "status": "DRAFT, publication held for unresolved hard QA gates",
+  "qa": [
+    {
+      "id": 47403,
+      "status": "draft",
+      "cover": 47448,
+      "photos": [
+        41454
+      ],
+      "chart": false,
+      "youtube": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article",
+      "brandBlocks": 2,
+      "footer": true
+    },
+    {
+      "id": 47399,
+      "status": "draft",
+      "cover": 47445,
+      "photos": [
+        42910
+      ],
+      "chart": false,
+      "youtube": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article",
+      "brandBlocks": 2,
+      "footer": true
+    },
+    {
+      "id": 47199,
+      "status": "draft",
+      "cover": 47492,
+      "photos": [
+        40803
+      ],
+      "chart": false,
+      "youtube": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article",
+      "brandBlocks": 2,
+      "footer": true
+    },
+    {
+      "id": 47404,
+      "status": "draft",
+      "cover": 47449,
+      "photos": [
+        47274
+      ],
+      "chart": true,
+      "youtube": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article",
+      "brandBlocks": 2,
+      "footer": true
+    },
+    {
+      "id": 47429,
+      "status": "draft",
+      "cover": 47433,
+      "photos": [
+        26765
+      ],
+      "chart": false,
+      "youtube": true,
+      "social": true,
+      "internalLinks": 5,
+      "seo": "article",
+      "brandBlocks": 2,
+      "footer": true
+    }
+  ],
+  "remaining": [
+    "Four contextual photographs are JPEG; the fifth is WebP. Canonical watermark pixels and photo conversion could not be established: raw downloads failed and Library search did not recover originals.",
+    "All five posts now have photo, YouTube and social markup; actual playback/audio, social rendering and mobile inspection not established. Canaan X URL corroborated by ForkLog link, direct open failed.",
+    "Final source-link destination retest and public article access not verified; no published archive."
+  ]
+}
