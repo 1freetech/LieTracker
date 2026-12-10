@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "batch": [
+    47175,
+    47176,
+    47177,
+    47178,
+    47179
+  ],
+  "classification": "duplicate missed in original targeted screening; incomplete execution",
+  "facts": [
+    "Draft 47177 duplicates published post 41296 dated December 5, with existing chart 41319. Exclude 47177 from publication; retain existing published article.",
+    "Four eligible covers repaired with original watermark asset 34354; media 47204–47207. Chart 47208 attached to 47175.",
+    "Four credited photos and social/video blocks saved; photograph WebP conversion and watermark application, playback and responsive visual verification remained outstanding at the prior checkpoint.",
+    "Three recovery draft archives verified byte-identical; no final published archive at that checkpoint.",
+    "Generated montage with fabricated statistics and completion claims rejected; never uploaded."
+  ]
+}
