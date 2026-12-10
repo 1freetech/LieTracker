@@ -1,0 +1,868 @@
+{
+  "date": "2026-12-10",
+  "classification": "editor-authorized publication with outstanding QA exceptions",
+  "published": [
+    {
+      "id": 47403,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/10/thinking-machines-tinker-serving-public-beta-seven-models-december-2026/",
+      "cover": 47448,
+      "passwordProtected": false,
+      "video": true,
+      "social": true,
+      "images": [
+        41454
+      ],
+      "internalLinks": 4,
+      "seo": "article",
+      "newsletterOptOut": true
+    },
+    {
+      "id": 47399,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/10/hyundai-zaheerabad-678-acre-14-track-proving-ground-december-2026/",
+      "cover": 47445,
+      "passwordProtected": false,
+      "video": true,
+      "social": true,
+      "images": [
+        42910
+      ],
+      "internalLinks": 4,
+      "seo": "article",
+      "newsletterOptOut": true
+    },
+    {
+      "id": 47199,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/10/apple-xcode-agentic-coding-five-part-developer-video-series-december-2026/",
+      "cover": 47492,
+      "passwordProtected": false,
+      "video": true,
+      "social": true,
+      "images": [
+        40803
+      ],
+      "internalLinks": 4,
+      "seo": "article",
+      "newsletterOptOut": true
+    },
+    {
+      "id": 47404,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/10/edgeconnex-vaasa-finland-3-billion-data-center-campus-december-2026/",
+      "cover": 47449,
+      "passwordProtected": false,
+      "video": true,
+      "social": true,
+      "images": [
+        47432,
+        47274
+      ],
+      "internalLinks": 4,
+      "seo": "article",
+      "newsletterOptOut": true
+    },
+    {
+      "id": 47429,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/10/canaan-powered-by-avalon-direct-asic-supply-independent-hardware-makers-december-2026/",
+      "cover": 47433,
+      "passwordProtected": false,
+      "video": true,
+      "social": true,
+      "images": [
+        26765
+      ],
+      "internalLinks": 5,
+      "seo": "article",
+      "newsletterOptOut": true
+    }
+  ],
+  "exceptions": [
+    "Four contextual photos remain JPEG; exact canonical watermark verification on documentary photographs outstanding.",
+    "Actual playback, social interaction and responsive browser testing unverified. Server-rendered summary is not visual browser QA.",
+    "Covers retained from locally inspected prior recovery workflow; hosted pixel equivalence not re-established."
+  ],
+  "rendered": [
+    {
+      "id": 47403,
+      "result": {
+        "url": "https://bitcoinversus.tech/2026/12/10/thinking-machines-tinker-serving-public-beta-seven-models-december-2026/",
+        "final_url": "https://bitcoinversus.tech/2026/12/10/thinking-machines-tinker-serving-public-beta-seven-models-december-2026/",
+        "status": 200,
+        "site_visibility": "public",
+        "page_shows": "page",
+        "truncated": false,
+        "seo_plugins": [
+          "jetpack"
+        ],
+        "head": {
+          "title": "Thinking Machines Opens Tinker Serving Beta With Seven Supported AI Models",
+          "description": "Tinker offers managed inference endpoints for custom checkpoints with a 99.9% beta uptime target.",
+          "robots": "max-image-preview:large",
+          "canonical": "https://bitcoinversus.tech/2026/12/10/thinking-machines-tinker-serving-public-beta-seven-models-december-2026/",
+          "social_tags": {
+            "total": 14,
+            "items": [
+              {
+                "name": "og:type",
+                "content": "article"
+              },
+              {
+                "name": "og:title",
+                "content": "Thinking Machines Opens Tinker Serving Beta With Seven Supported AI Models"
+              },
+              {
+                "name": "og:url",
+                "content": "https://bitcoinversus.tech/2026/12/10/thinking-machines-tinker-serving-public-beta-seven-models-december-2026/"
+              },
+              {
+                "name": "og:description",
+                "content": "Tinker offers managed inference endpoints for custom checkpoints with a 99.9% beta uptime target."
+              },
+              {
+                "name": "og:site_name",
+                "content": "Bitcoin Versus"
+              },
+              {
+                "name": "og:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47403-canonical-cover.webp?fit=1200%2C630&ssl=1"
+              },
+              {
+                "name": "og:image:width",
+                "content": "1200"
+              },
+              {
+                "name": "og:image:height",
+                "content": "630"
+              },
+              {
+                "name": "og:image:alt",
+                "content": "Conceptual training and inference server infrastructure, not Thinking Machines hardware"
+              },
+              {
+                "name": "og:locale",
+                "content": "en_US"
+              },
+              {
+                "name": "twitter:text:title",
+                "content": "Thinking Machines Opens Tinker Serving Beta With Seven Supported AI Models"
+              },
+              {
+                "name": "twitter:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47403-canonical-cover.webp?fit=1200%2C630&ssl=1&w=1200"
+              },
+              {
+                "name": "twitter:image:alt",
+                "content": "Conceptual training and inference server infrastructure, not Thinking Machines hardware"
+              },
+              {
+                "name": "twitter:card",
+                "content": "summary_large_image"
+              }
+            ]
+          },
+          "json_ld_types": [
+            "Person",
+            "Article",
+            "BreadcrumbList"
+          ],
+          "json_ld_unparsable": 0
+        },
+        "structure": {
+          "headings": {
+            "total": 10,
+            "items": [
+              {
+                "level": 2,
+                "text": "Thinking Machines Opens Tinker Serving Beta With Seven Supported AI Models"
+              },
+              {
+                "level": 2,
+                "text": "From training to inference"
+              },
+              {
+                "level": 2,
+                "text": "Why separating workloads matters"
+              },
+              {
+                "level": 2,
+                "text": "Interfaces and operating limits"
+              },
+              {
+                "level": 2,
+                "text": "Reliability is a measured outcome"
+              },
+              {
+                "level": 2,
+                "text": "Related reporting"
+              },
+              {
+                "level": 2,
+                "text": "Sources"
+              },
+              {
+                "level": 3,
+                "text": "Share this:"
+              },
+              {
+                "level": 3,
+                "text": "Like this:"
+              },
+              {
+                "level": 3,
+                "text": "Leave a Reply Cancel reply"
+              }
+            ]
+          },
+          "images_missing_alt": {
+            "total": 0,
+            "items": []
+          },
+          "empty_links": {
+            "total": 0,
+            "items": []
+          },
+          "links_to_nowhere": {
+            "total": 4,
+            "items": [
+              "Share",
+              "Toggle photo metadata visibility",
+              "Toggle photo comments visibility",
+              "Download image"
+            ]
+          },
+          "word_count": 1008
+        },
+        "robots_txt": null,
+        "sitemap": null,
+        "file_read": null
+      }
+    },
+    {
+      "id": 47399,
+      "result": {
+        "url": "https://bitcoinversus.tech/2026/12/10/hyundai-zaheerabad-678-acre-14-track-proving-ground-december-2026/",
+        "final_url": "https://bitcoinversus.tech/2026/12/10/hyundai-zaheerabad-678-acre-14-track-proving-ground-december-2026/",
+        "status": 200,
+        "site_visibility": "public",
+        "page_shows": "page",
+        "truncated": false,
+        "seo_plugins": [
+          "jetpack"
+        ],
+        "head": {
+          "title": "Hyundai Begins Construction of 678-Acre Vehicle Proving Ground With 14 Test Tracks",
+          "description": "Hyundai starts construction of an India vehicle validation center targeting operations by the end of 2028.",
+          "robots": "max-image-preview:large",
+          "canonical": "https://bitcoinversus.tech/2026/12/10/hyundai-zaheerabad-678-acre-14-track-proving-ground-december-2026/",
+          "social_tags": {
+            "total": 14,
+            "items": [
+              {
+                "name": "og:type",
+                "content": "article"
+              },
+              {
+                "name": "og:title",
+                "content": "Hyundai Begins Construction of 678-Acre Vehicle Proving Ground With 14 Test Tracks"
+              },
+              {
+                "name": "og:url",
+                "content": "https://bitcoinversus.tech/2026/12/10/hyundai-zaheerabad-678-acre-14-track-proving-ground-december-2026/"
+              },
+              {
+                "name": "og:description",
+                "content": "Hyundai starts construction of an India vehicle validation center targeting operations by the end of 2028."
+              },
+              {
+                "name": "og:site_name",
+                "content": "Bitcoin Versus"
+              },
+              {
+                "name": "og:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47399-canonical-cover.webp?fit=1200%2C630&ssl=1"
+              },
+              {
+                "name": "og:image:width",
+                "content": "1200"
+              },
+              {
+                "name": "og:image:height",
+                "content": "630"
+              },
+              {
+                "name": "og:image:alt",
+                "content": "Generic vehicle testing and simulation lab, not Hyundai's proposed facility"
+              },
+              {
+                "name": "og:locale",
+                "content": "en_US"
+              },
+              {
+                "name": "twitter:text:title",
+                "content": "Hyundai Begins Construction of 678-Acre Vehicle Proving Ground With 14 Test Tracks"
+              },
+              {
+                "name": "twitter:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47399-canonical-cover.webp?fit=1200%2C630&ssl=1&w=1200"
+              },
+              {
+                "name": "twitter:image:alt",
+                "content": "Generic vehicle testing and simulation lab, not Hyundai's proposed facility"
+              },
+              {
+                "name": "twitter:card",
+                "content": "summary_large_image"
+              }
+            ]
+          },
+          "json_ld_types": [
+            "Person",
+            "Article",
+            "BreadcrumbList"
+          ],
+          "json_ld_unparsable": 0
+        },
+        "structure": {
+          "headings": {
+            "total": 10,
+            "items": [
+              {
+                "level": 2,
+                "text": "Hyundai Begins Construction of 678-Acre Vehicle Proving Ground With 14 Test Tracks"
+              },
+              {
+                "level": 2,
+                "text": "A controlled environment for vehicle tests"
+              },
+              {
+                "level": 2,
+                "text": "Turning observations into measurements"
+              },
+              {
+                "level": 2,
+                "text": "The role of software"
+              },
+              {
+                "level": 2,
+                "text": "From construction to engineering capability"
+              },
+              {
+                "level": 2,
+                "text": "Related reporting"
+              },
+              {
+                "level": 2,
+                "text": "Sources"
+              },
+              {
+                "level": 3,
+                "text": "Share this:"
+              },
+              {
+                "level": 3,
+                "text": "Like this:"
+              },
+              {
+                "level": 3,
+                "text": "Leave a Reply Cancel reply"
+              }
+            ]
+          },
+          "images_missing_alt": {
+            "total": 0,
+            "items": []
+          },
+          "empty_links": {
+            "total": 0,
+            "items": []
+          },
+          "links_to_nowhere": {
+            "total": 4,
+            "items": [
+              "Share",
+              "Toggle photo metadata visibility",
+              "Toggle photo comments visibility",
+              "Download image"
+            ]
+          },
+          "word_count": 995
+        },
+        "robots_txt": null,
+        "sitemap": null,
+        "file_read": null
+      }
+    },
+    {
+      "id": 47199,
+      "result": {
+        "url": "https://bitcoinversus.tech/2026/12/10/apple-xcode-agentic-coding-five-part-developer-video-series-december-2026/",
+        "final_url": "https://bitcoinversus.tech/2026/12/10/apple-xcode-agentic-coding-five-part-developer-video-series-december-2026/",
+        "status": 200,
+        "site_visibility": "public",
+        "page_shows": "page",
+        "truncated": false,
+        "seo_plugins": [
+          "jetpack"
+        ],
+        "head": {
+          "title": "Apple Introduces Five-Part Agentic Coding Video Series for Xcode Developers",
+          "description": "Apple’s December 8 Hello Developer announcement introduced a new educational video series about agentic coding in Xcode, the company’s integrated development environment for building applications across its device ecosystem.",
+          "robots": "max-image-preview:large",
+          "canonical": "https://bitcoinversus.tech/2026/12/10/apple-xcode-agentic-coding-five-part-developer-video-series-december-2026/",
+          "social_tags": {
+            "total": 14,
+            "items": [
+              {
+                "name": "og:type",
+                "content": "article"
+              },
+              {
+                "name": "og:title",
+                "content": "Apple Introduces Five-Part Agentic Coding Video Series for Xcode Developers"
+              },
+              {
+                "name": "og:url",
+                "content": "https://bitcoinversus.tech/2026/12/10/apple-xcode-agentic-coding-five-part-developer-video-series-december-2026/"
+              },
+              {
+                "name": "og:description",
+                "content": "Apple’s December 8 Hello Developer announcement introduced a new educational video series about agentic coding in Xcode, the company’s integrated development environment for building applications across its device ecosystem."
+              },
+              {
+                "name": "og:site_name",
+                "content": "Bitcoin Versus"
+              },
+              {
+                "name": "og:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47199-canonical-cover.webp?fit=1200%2C630&ssl=1"
+              },
+              {
+                "name": "og:image:width",
+                "content": "1200"
+              },
+              {
+                "name": "og:image:height",
+                "content": "630"
+              },
+              {
+                "name": "og:image:alt",
+                "content": "Conceptual laptop development workspace with a code editor and mobile preview"
+              },
+              {
+                "name": "og:locale",
+                "content": "en_US"
+              },
+              {
+                "name": "twitter:text:title",
+                "content": "Apple Introduces Five-Part Agentic Coding Video Series for Xcode Developers"
+              },
+              {
+                "name": "twitter:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47199-canonical-cover.webp?fit=1200%2C630&ssl=1&w=1200"
+              },
+              {
+                "name": "twitter:image:alt",
+                "content": "Conceptual laptop development workspace with a code editor and mobile preview"
+              },
+              {
+                "name": "twitter:card",
+                "content": "summary_large_image"
+              }
+            ]
+          },
+          "json_ld_types": [
+            "Person",
+            "Article",
+            "BreadcrumbList"
+          ],
+          "json_ld_unparsable": 0
+        },
+        "structure": {
+          "headings": {
+            "total": 10,
+            "items": [
+              {
+                "level": 2,
+                "text": "Apple Introduces Five-Part Agentic Coding Video Series for Xcode Developers"
+              },
+              {
+                "level": 2,
+                "text": "What agentic coding means"
+              },
+              {
+                "level": 2,
+                "text": "Where the technology fits"
+              },
+              {
+                "level": 2,
+                "text": "Testing remains essential"
+              },
+              {
+                "level": 2,
+                "text": "A developer education initiative"
+              },
+              {
+                "level": 2,
+                "text": "Sources"
+              },
+              {
+                "level": 2,
+                "text": "Related reading"
+              },
+              {
+                "level": 3,
+                "text": "Share this:"
+              },
+              {
+                "level": 3,
+                "text": "Like this:"
+              },
+              {
+                "level": 3,
+                "text": "Leave a Reply Cancel reply"
+              }
+            ]
+          },
+          "images_missing_alt": {
+            "total": 0,
+            "items": []
+          },
+          "empty_links": {
+            "total": 0,
+            "items": []
+          },
+          "links_to_nowhere": {
+            "total": 4,
+            "items": [
+              "Share",
+              "Toggle photo metadata visibility",
+              "Toggle photo comments visibility",
+              "Download image"
+            ]
+          },
+          "word_count": 1040
+        },
+        "robots_txt": null,
+        "sitemap": null,
+        "file_read": null
+      }
+    },
+    {
+      "id": 47404,
+      "result": {
+        "url": "https://bitcoinversus.tech/2026/12/10/edgeconnex-vaasa-finland-3-billion-data-center-campus-december-2026/",
+        "final_url": "https://bitcoinversus.tech/2026/12/10/edgeconnex-vaasa-finland-3-billion-data-center-campus-december-2026/",
+        "status": 200,
+        "site_visibility": "public",
+        "page_shows": "page",
+        "truncated": false,
+        "seo_plugins": [
+          "jetpack"
+        ],
+        "head": {
+          "title": "EdgeConneX Announces €3 Billion Vaasa Data Center Campus With Capacity Planned for 2028–2029",
+          "description": "EdgeConneX announces a phased Finnish data center development with potential heat reuse.",
+          "robots": "max-image-preview:large",
+          "canonical": "https://bitcoinversus.tech/2026/12/10/edgeconnex-vaasa-finland-3-billion-data-center-campus-december-2026/",
+          "social_tags": {
+            "total": 14,
+            "items": [
+              {
+                "name": "og:type",
+                "content": "article"
+              },
+              {
+                "name": "og:title",
+                "content": "EdgeConneX Announces €3 Billion Vaasa Data Center Campus With Capacity Planned for 2028–2029"
+              },
+              {
+                "name": "og:url",
+                "content": "https://bitcoinversus.tech/2026/12/10/edgeconnex-vaasa-finland-3-billion-data-center-campus-december-2026/"
+              },
+              {
+                "name": "og:description",
+                "content": "EdgeConneX announces a phased Finnish data center development with potential heat reuse."
+              },
+              {
+                "name": "og:site_name",
+                "content": "Bitcoin Versus"
+              },
+              {
+                "name": "og:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47404-canonical-cover.webp?fit=1200%2C630&ssl=1"
+              },
+              {
+                "name": "og:image:width",
+                "content": "1200"
+              },
+              {
+                "name": "og:image:height",
+                "content": "630"
+              },
+              {
+                "name": "og:image:alt",
+                "content": "Generic computing infrastructure, not the proposed Vaasa facility"
+              },
+              {
+                "name": "og:locale",
+                "content": "en_US"
+              },
+              {
+                "name": "twitter:text:title",
+                "content": "EdgeConneX Announces €3 Billion Vaasa Data Center Campus With Capacity Planned for 2028–2029"
+              },
+              {
+                "name": "twitter:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47404-canonical-cover.webp?fit=1200%2C630&ssl=1&w=1200"
+              },
+              {
+                "name": "twitter:image:alt",
+                "content": "Generic computing infrastructure, not the proposed Vaasa facility"
+              },
+              {
+                "name": "twitter:card",
+                "content": "summary_large_image"
+              }
+            ]
+          },
+          "json_ld_types": [
+            "Person",
+            "Article",
+            "BreadcrumbList"
+          ],
+          "json_ld_unparsable": 0
+        },
+        "structure": {
+          "headings": {
+            "total": 10,
+            "items": [
+              {
+                "level": 2,
+                "text": "EdgeConneX Announces €3 Billion Vaasa Data Center Campus With Capacity Planned for 2028–2029"
+              },
+              {
+                "level": 2,
+                "text": "A campus is a collection of infrastructure systems"
+              },
+              {
+                "level": 2,
+                "text": "The fiber connection"
+              },
+              {
+                "level": 2,
+                "text": "Recovering heat from computation"
+              },
+              {
+                "level": 2,
+                "text": "Investment and commissioning"
+              },
+              {
+                "level": 2,
+                "text": "Related reporting"
+              },
+              {
+                "level": 2,
+                "text": "Sources"
+              },
+              {
+                "level": 3,
+                "text": "Share this:"
+              },
+              {
+                "level": 3,
+                "text": "Like this:"
+              },
+              {
+                "level": 3,
+                "text": "Leave a Reply Cancel reply"
+              }
+            ]
+          },
+          "images_missing_alt": {
+            "total": 0,
+            "items": []
+          },
+          "empty_links": {
+            "total": 0,
+            "items": []
+          },
+          "links_to_nowhere": {
+            "total": 4,
+            "items": [
+              "Share",
+              "Toggle photo metadata visibility",
+              "Toggle photo comments visibility",
+              "Download image"
+            ]
+          },
+          "word_count": 1028
+        },
+        "robots_txt": null,
+        "sitemap": null,
+        "file_read": null
+      }
+    },
+    {
+      "id": 47429,
+      "result": {
+        "url": "https://bitcoinversus.tech/2026/12/10/canaan-powered-by-avalon-direct-asic-supply-independent-hardware-makers-december-2026/",
+        "final_url": "https://bitcoinversus.tech/2026/12/10/canaan-powered-by-avalon-direct-asic-supply-independent-hardware-makers-december-2026/",
+        "status": 200,
+        "site_visibility": "public",
+        "page_shows": "page",
+        "truncated": false,
+        "seo_plugins": [
+          "jetpack"
+        ],
+        "head": {
+          "title": "Canaan Launches Powered by Avalon Program to Supply Bitcoin Mining Chips to Independent Hardware Makers",
+          "description": "Canaan’s December 8 program formalizes direct Avalon ASIC sourcing and engineering support for independent consumer mining manufacturers.",
+          "robots": "max-image-preview:large",
+          "canonical": "https://bitcoinversus.tech/2026/12/10/canaan-powered-by-avalon-direct-asic-supply-independent-hardware-makers-december-2026/",
+          "social_tags": {
+            "total": 14,
+            "items": [
+              {
+                "name": "og:type",
+                "content": "article"
+              },
+              {
+                "name": "og:title",
+                "content": "Canaan Launches Powered by Avalon Program to Supply Bitcoin Mining Chips to Independent Hardware Makers"
+              },
+              {
+                "name": "og:url",
+                "content": "https://bitcoinversus.tech/2026/12/10/canaan-powered-by-avalon-direct-asic-supply-independent-hardware-makers-december-2026/"
+              },
+              {
+                "name": "og:description",
+                "content": "Canaan’s December 8 program formalizes direct Avalon ASIC sourcing and engineering support for independent consumer mining manufacturers."
+              },
+              {
+                "name": "og:site_name",
+                "content": "Bitcoin Versus"
+              },
+              {
+                "name": "og:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47429-canonical-cover.webp?fit=1200%2C630&ssl=1"
+              },
+              {
+                "name": "og:image:width",
+                "content": "1200"
+              },
+              {
+                "name": "og:image:height",
+                "content": "630"
+              },
+              {
+                "name": "og:image:alt",
+                "content": "Conceptual semiconductor wafer and chip being handled with tweezers."
+              },
+              {
+                "name": "og:locale",
+                "content": "en_US"
+              },
+              {
+                "name": "twitter:text:title",
+                "content": "Canaan Launches Powered by Avalon Program to Supply Bitcoin Mining Chips to Independent Hardware Makers"
+              },
+              {
+                "name": "twitter:image",
+                "content": "https://i0.wp.com/bitcoinversus.tech/wp-content/uploads/2026/12/47429-canonical-cover.webp?fit=1200%2C630&ssl=1&w=1200"
+              },
+              {
+                "name": "twitter:image:alt",
+                "content": "Conceptual semiconductor wafer and chip being handled with tweezers."
+              },
+              {
+                "name": "twitter:card",
+                "content": "summary_large_image"
+              }
+            ]
+          },
+          "json_ld_types": [
+            "Person",
+            "Article",
+            "BreadcrumbList"
+          ],
+          "json_ld_unparsable": 0
+        },
+        "structure": {
+          "headings": {
+            "total": 11,
+            "items": [
+              {
+                "level": 2,
+                "text": "Canaan Launches Powered by Avalon Program to Supply Bitcoin Mining Chips to Independent Hardware Makers"
+              },
+              {
+                "level": 2,
+                "text": "From recovered silicon to direct supply"
+              },
+              {
+                "level": 2,
+                "text": "What the chip does"
+              },
+              {
+                "level": 2,
+                "text": "Engineering around a small power envelope"
+              },
+              {
+                "level": 2,
+                "text": "Why the supplier relationship matters"
+              },
+              {
+                "level": 2,
+                "text": "A different milestone from the original product launch"
+              },
+              {
+                "level": 2,
+                "text": "Related reporting"
+              },
+              {
+                "level": 2,
+                "text": "Sources"
+              },
+              {
+                "level": 3,
+                "text": "Share this:"
+              },
+              {
+                "level": 3,
+                "text": "Like this:"
+              },
+              {
+                "level": 3,
+                "text": "Leave a Reply Cancel reply"
+              }
+            ]
+          },
+          "images_missing_alt": {
+            "total": 0,
+            "items": []
+          },
+          "empty_links": {
+            "total": 0,
+            "items": []
+          },
+          "links_to_nowhere": {
+            "total": 4,
+            "items": [
+              "Share",
+              "Toggle photo metadata visibility",
+              "Toggle photo comments visibility",
+              "Download image"
+            ]
+          },
+          "word_count": 1033
+        },
+        "robots_txt": null,
+        "sitemap": null,
+        "file_read": null
+      }
+    }
+  ]
+}
