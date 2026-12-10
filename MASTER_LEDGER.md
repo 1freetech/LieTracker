@@ -2761,3 +2761,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - Prevention: Complete visual and functional QA before publication; use source-confirmed video and native social markup with direct fallbacks; use local optimized photo assets with exactly one baked canonical watermark; distinguish WordPress readback from independent public rendering and playback. Never certify untested requirements.
 - Status: Closed historical prevention reference; documentation only.
 - Source: [incident](incidents/2026-12-09-47159-multimedia-qa-exceptions.md).
+
+
+## 2026-12-10 — v14.7 five-post QA checkpoint (supplemental prevention reference)
+
+- Posts #47488 and #47365 reported published; #47227, #47230 and #47339 remained drafts without covers. Independent page retrieval and watermark binary retrieval failed; no full QA or final publication claimed. Exact five-post checkpoint synchronized and independently read back across the three archive repositories.
+- [Evidence, outstanding requirements and prevention rule](incidents/2026-12-10-v14.7-five-post-qa-checkpoint.md). This supplemental record does not reclassify existing incidents or alter historical totals.
