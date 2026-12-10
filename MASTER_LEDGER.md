@@ -2767,3 +2767,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Posts #47488 and #47365 reported published; #47227, #47230 and #47339 remained drafts without covers. Independent page retrieval and watermark binary retrieval failed; no full QA or final publication claimed. Exact five-post checkpoint synchronized and independently read back across the three archive repositories.
 - [Evidence, outstanding requirements and prevention rule](incidents/2026-12-10-v14.7-five-post-qa-checkpoint.md). This supplemental record does not reclassify existing incidents or alter historical totals.
+
+
+## 2026-12-10 — Five-story QA checkpoint (#47831–47837; supplemental prevention reference)
+
+- Five drafts preserved unpublished; five attributed documentary source JPEGs uploaded, three clustered embeds removed and verified. Canonical covers, WebP watermarking, full functional QA and publication remained incomplete. Three identical draft-source archives independently verified. No final publication or rotation advancement claimed.
+- [Evidence and prevention rule](incidents/2026-12-10-posts-47831-47837-qa-checkpoint.md). Supplemental factual checkpoint; historical totals unchanged.
