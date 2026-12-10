@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "classification": "blocked execution",
+  "duplicate": {
+    "draft": 47177,
+    "existing": 41296,
+    "excluded": true,
+    "lieTracker": "editorial/2026-12-09-v14.5-47175-47179-recovery.json"
+  },
+  "checks": {
+    "photoSourcePagesAndVisuals": "all four viewed",
+    "rawBytes": "WordPress URL inaccessible and DNS failure; Wikimedia original or thumbnail download failed for all four; exact filename searches in Library and Google Drive did not retrieve originals",
+    "watermark": "original #34354 backup already recovered and covers retained; documentary photo conversion and composition not performed",
+    "social": "three contextual posts confirmed via source page or indexed result; biotech Reddit link inaccessible",
+    "video": "four direct YouTube opens inaccessible; playback unverified",
+    "public": "not published; no signed-out article access claim"
+  },
+  "status": "DRAFT — publication gate remains open",
+  "posts": [
+    {
+      "id": 47175,
+      "status": "draft",
+      "featured_media": 47204
+    },
+    {
+      "id": 47176,
+      "status": "draft",
+      "featured_media": 47205
+    },
+    {
+      "id": 47178,
+      "status": "draft",
+      "featured_media": 47206
+    },
+    {
+      "id": 47179,
+      "status": "draft",
+      "featured_media": 47207
+    }
+  ]
+}
