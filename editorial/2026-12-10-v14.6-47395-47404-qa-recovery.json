@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-10",
+  "classification": "Incomplete execution",
+  "batch": [
+    47395,
+    47396,
+    47397,
+    47398,
+    47399,
+    47400,
+    47401,
+    47402,
+    47403,
+    47404
+  ],
+  "facts": [
+    "QA recovery checkpoint — not final publication",
+    "Nine cover files with original watermark locally inspected and attached; eight recovered concepts and one newly generated source. NASA cover unresolved.",
+    "Three real-data custom-rendered charts attached; duplicate Vaasa chart block removed.",
+    "Ten credited photo blocks present; documentary watermark, WebP conversion and hosted pixels unverified.",
+    "Image generation produced two inaccurate QA montages; rejected, never uploaded.",
+    "WordPress AI allowance exhausted; direct image downloads failed; no publication, no public accessibility verification."
+  ],
+  "qa": [
+    {
+      "id": 47395,
+      "status": "draft",
+      "cover": 47441,
+      "documentaryPhoto": 43880,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47396,
+      "status": "draft",
+      "cover": 47442,
+      "documentaryPhoto": 46492,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47397,
+      "status": "draft",
+      "cover": 47443,
+      "documentaryPhoto": 42781,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47398,
+      "status": "draft",
+      "cover": 47444,
+      "documentaryPhoto": 47460,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47399,
+      "status": "draft",
+      "cover": 47445,
+      "documentaryPhoto": 42910,
+      "photoPresent": true,
+      "charts": [],
+      "video": false,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47400,
+      "status": "draft",
+      "cover": 47446,
+      "documentaryPhoto": 41606,
+      "photoPresent": true,
+      "charts": [
+        47430
+      ],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47401,
+      "status": "draft",
+      "cover": 47447,
+      "documentaryPhoto": 43357,
+      "photoPresent": true,
+      "charts": [
+        47431
+      ],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47402,
+      "status": "draft",
+      "cover": 0,
+      "documentaryPhoto": 47440,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": false,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47403,
+      "status": "draft",
+      "cover": 47448,
+      "documentaryPhoto": 41454,
+      "photoPresent": true,
+      "charts": [],
+      "video": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article"
+    },
+    {
+      "id": 47404,
+      "status": "draft",
+      "cover": 47449,
+      "documentaryPhoto": 47274,
+      "photoPresent": true,
+      "charts": [
+        47432
+      ],
+      "video": true,
+      "social": true,
+      "internalLinks": 4,
+      "seo": "article"
+    }
+  ],
+  "releaseGates": [
+    "NASA cover absent",
+    "Documentary photo WebP conversion and canonical watermark incomplete",
+    "Social/video completeness, playback, responsive preview and internal link destinations unverified",
+    "Full duplicate screening pending beyond prior targeted searches",
+    "No public publication or signed-out verification"
+  ]
+}
