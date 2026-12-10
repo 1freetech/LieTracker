@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "batch": [
+    47395,
+    47396,
+    47397,
+    47398,
+    47399,
+    47400,
+    47401,
+    47402,
+    47403,
+    47404
+  ],
+  "classification": "incomplete execution",
+  "status": "DRAFT — release gates outstanding; no publication",
+  "release": "No publication; no signed-out new story verification or final publication archive. Preserve cursors.",
+  "missing": [
+    "NASA cover",
+    "documentary photo original watermark and optimization",
+    "actual playback and responsive visual QA",
+    "native SmartChart export not established"
+  ],
+  "rejected": "AI image output falsely claimed ten stories published and Super QA passed; rejected, not uploaded."
+}
