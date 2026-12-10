@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "ids": [
+    47564,
+    47565,
+    47567,
+    47568,
+    47570
+  ],
+  "classification": "incomplete editorial workflow",
+  "facts": [
+    "Draft build, not published",
+    "Targeted WordPress publish/draft queries, recent inventory. Excluded Zayo 43004 and SEMI 41565. Cross-repository exhaustive dedup not completed.",
+    "2 YouTube and 3 social blocks saved, playback unverified. Original photographs and five canonical covers absent. Full multimedia distribution and visual QA incomplete.",
+    "100 format names reviewed; no tables; no rendered charts.",
+    "Independent selection of five categories; no sequential cursor changes; not certified uniform random draw."
+  ]
+}
