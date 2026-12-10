@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "classification": "published with incomplete Super QA",
+  "ids": [
+    47395,
+    47396,
+    47397,
+    47398,
+    47399,
+    47400,
+    47401,
+    47402,
+    47403,
+    47404
+  ],
+  "exceptions": [
+    "Documentary photo optimization and exact watermark not fully verified.",
+    "Actual multimedia playback, English audio, social interaction and responsive appearance unverified.",
+    "Three custom SmartChart-style charts; native renderer not certified.",
+    "NASA cover upscaled from isolated conceptual image; not documentary photo. False montage status claims rejected.",
+    "Targeted duplicate screening, not exhaustive."
+  ],
+  "publicVerification": "All ten verified publish, public HTTP 200, matching canonical URL, Article schema, correct featured-image OG URL, zero missing alt attributes in previous signed-out check. Seven published in this turn, three preserved already live."
+}
