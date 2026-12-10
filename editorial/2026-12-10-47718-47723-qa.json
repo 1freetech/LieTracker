@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "ids": [
+    47718,
+    47719,
+    47721,
+    47722,
+    47723
+  ],
+  "state": "DRAFT — release gate not satisfied",
+  "exceptions": [
+    "All five documentary photograph raw bytes could not be retrieved for independent canonical watermark inspection/application; two JPEG, three WebP.",
+    "Three posts lack verified native social embeds (#47718, #47721, #47722); one contains a contextual forum link.",
+    "Video playback and English audio, interactive social rendering, responsive appearance and actual native SmartChart renderer not verified.",
+    "Public accessibility verification not applicable to drafts. Full Super QA not certified."
+  ]
+}
