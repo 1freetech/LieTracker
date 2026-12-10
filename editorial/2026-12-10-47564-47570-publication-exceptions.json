@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "ids": [
+    47564,
+    47565,
+    47567,
+    47568,
+    47570
+  ],
+  "classification": "published with incomplete full Super QA",
+  "facts": "All five published, signed-out HTTP 200, exact canonical, Article schema, correct OG featured cover, zero missing alt attributes verified.",
+  "exceptions": [
+    "Documentary photos remain JPEG and original watermark not applied; raw image download and remote processing unavailable; CDN conversion returned JPEG.",
+    "Actual playback, English audio and interactive social rendering unverified.",
+    "Responsive screenshot request results recorded below; independent screenshot pixel inspection not completed.",
+    "Native SmartChart renderer not used; two locally rendered, visually inspected charts follow catalog format.",
+    "Fresh targeted duplicate checks and 20 internal link placements verified; exhaustive cross-repository dedup not certified.",
+    "No sequential cursor advancement; independent batch."
+  ]
+}
