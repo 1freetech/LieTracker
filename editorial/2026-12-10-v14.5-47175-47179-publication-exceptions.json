@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "classification": "publication authorized with outstanding QA",
+  "published": [
+    47175,
+    47176,
+    47178,
+    47179
+  ],
+  "excluded": 47177,
+  "checks": {
+    "wordpressReadback": [
+      {
+        "id": 47175,
+        "status": "publish",
+        "link": "https://bitcoinversus.tech/2026/12/10/globalfoundries-300-million-chips-silicon-photonics-rd-award-december-2026/",
+        "password_protected": false
+      },
+      {
+        "id": 47176,
+        "status": "publish",
+        "link": "https://bitcoinversus.tech/2026/12/10/scintil-seminex-high-power-dwdm-integrated-lasers-december-2026/",
+        "password_protected": false
+      },
+      {
+        "id": 47178,
+        "status": "publish",
+        "link": "https://bitcoinversus.tech/2026/12/10/curl-8-24-0-tls-ssh-verification-security-fixes-december-2026/",
+        "password_protected": false
+      },
+      {
+        "id": 47179,
+        "status": "publish",
+        "link": "https://bitcoinversus.tech/2026/12/10/oist-protein-engineering-enzyme-loop-cell-signaling-december-2026/",
+        "password_protected": false
+      }
+    ],
+    "externalPublicFetch": "failed for all four URLs; anonymous browser access not verified",
+    "duplicate": {
+      "id": 47177,
+      "status": "draft"
+    },
+    "documentaryPhotos": "original JPEGs retained; WebP and canonical watermark not verified",
+    "videoSocial": "playback and responsive display not verified",
+    "covers": "previously verified canonical WebP covers retained",
+    "newsletter": "existing subscriber-email opt-out preserved"
+  }
+}
