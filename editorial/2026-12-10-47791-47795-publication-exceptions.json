@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "ids": [
+    47791,
+    47792,
+    47793,
+    47794,
+    47795
+  ],
+  "status": "Five published; five independent signed-out HTTP 200 checks, exact canonical URLs, article schema, OG images and no missing alt attributes verified.",
+  "classification": "Published on direct user request with incomplete Super QA",
+  "exceptions": [
+    "5 credited documentary context photos; two WebP and three JPEG; original documentary bytes unavailable for verified watermark application",
+    "5 videos, 5 social blocks, 17 italicized captions, no adjacent media blocks in saved markup; playback and English audio not verified",
+    "Two local horizontal bar charts #47804 and #47805; all 100 catalog format names reviewed; native renderer not certified",
+    "5/5 public mobile screenshot capture links returned ready; actual pixel-level inspection not completed",
+    "Targeted publish and draft searches; rejected previously covered proposals/products; full historical semantic and cross-repository dedup not certified",
+    "Adapted rather than newly generated conceptual cover art; no final hosted pixel equality check."
+  ]
+}
