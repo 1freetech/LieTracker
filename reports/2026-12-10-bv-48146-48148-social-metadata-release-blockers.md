@@ -10,3 +10,7 @@ Open exceptions: actual video playback and rendered social embeds not independen
 
 Archive: https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/48146-48148-stories-v14.7-PUBLISHED.json
 Public verification: https://github.com/1freetech/Bitcoinversus.tech/actions/runs/48679792293
+
+## Additional readback and editorial cleanup
+
+Rechecked WordPress published status and all six WebP media dimensions. Read the public GitHub runner job 149627309830: all three public pages and six images returned HTTP 200; hash comparison explicit for Chandra and remaining four matched the archive's render hashes by comparison. Direct web fetch in this chat failed; no new browser playback test. Removed one redundant/orphaned opening photo credit per article, preserving the actual cover and figure credits, hashtags and publish status; fresh WordPress readback verified all three. Archive writes succeeded to all three repositories; techcert and opencert.tech default-branch exact readbacks confirmed blob f5f4fe3c09d18444bf6e7d1e6772335e7a03cb2c. Bitcoinversus.tech exact commit readback f5f4fe3c09d18444bf6e7d1e6772335e7a03cb2c; default branch readback f5f4fe3c09d18444bf6e7d1e6772335e7a03cb2c. Earlier public HTTP test predates the text-only cleanup. Outstanding browser/mobile/social/playback and full visual SmartChart example QA remain open. No rotation cursor update confirmed.
