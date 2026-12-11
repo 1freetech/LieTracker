@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "batch": [
+    49101,
+    49102,
+    49103,
+    46838,
+    49104
+  ],
+  "status": "Published and independently verified; functional Super QA not yet certified",
+  "evidence": {
+    "publicHttp200": 5,
+    "archiveBlob": "0733ad7a118b15bffa75b12529b55c0759a7b46a",
+    "archivesVerified": 3,
+    "mediaRun": 48822451128,
+    "mediaJob": 150114684031,
+    "placementMap": "editorial/drafts/2026-12-11-46838-49104-v14.9-placement-map.json",
+    "cursorRecord": "editorial/archives/2026/12/2026-12-11-46838-49104-cursor-advance-v14.9.json",
+    "internalLinksVerified": 20,
+    "correctedMalformedUrls": 2,
+    "smartChartFormats": 100,
+    "missingImageAlt": 0,
+    "emptyRenderedLinks": 1,
+    "javaRuntime": "[n1, n2]; false",
+    "cRuntime": "Found 3; missing key rejected",
+    "browserRun": 48823622193,
+    "browserRunLastStatus": "in_progress"
+  },
+  "exceptions": [
+    "Actual playback and English audio unverified",
+    "Browser and hosted asset QA workflow not yet complete at last check",
+    "One empty rendered link on #49104; cause not diagnosed",
+    "All social embeds Reddit; no LinkedIn",
+    "Original photo attribution inherited from prior credited assets; not independently rechecked",
+    "Full v14.9 master and central cursor file not retrieved",
+    "Chef simulation not executed as Chef client unavailable; MOS/BGP exercises paper examples"
+  ],
+  "claimBoundary": "Five live pages verified; all three archives and per-batch cursor record confirmed; no full Super QA claim."
+}
