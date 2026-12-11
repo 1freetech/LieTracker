@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "standard": "v14.9",
+  "posts": [
+    46835,
+    48995,
+    48996,
+    48997,
+    48998
+  ],
+  "status": "Published and publicly verified; full Super QA not certified",
+  "evidence": {
+    "publicHttp200": 5,
+    "internalLinksHttp200": 20,
+    "missingAlt": 0,
+    "emptyRenderedLinks": 0,
+    "canonicalWebP": 15,
+    "videoEmbeds": 10,
+    "socialEmbeds": 5,
+    "smartChartFormatsReviewed": 100,
+    "randomDrawRecorded": true,
+    "placementMap": "editorial/drafts/2026-12-11-46835-48998-v14.9-placement-map.json",
+    "archiveBlob": "b101e89c0205eb4d4f025ef3dc1ee6e9e1821f23",
+    "archivesVerified": 3,
+    "cursorRecord": "editorial/archives/2026/12/2026-12-11-46835-48998-cursor-advance-v14.9.json",
+    "mediaRun": 48817166668,
+    "liveQaRun": 48818230665,
+    "bashAndJavaScriptRuntime": "passed"
+  },
+  "exceptions": [
+    "Live QA workflow still running; playback, English audio, screenshot and hosted asset byte verification not certified",
+    "All five social embeds Reddit; no LinkedIn",
+    "Original source photograph attribution inherited from prior records",
+    "Solidity runtime unavailable; robot and mining paper examples only",
+    "Full v14.9 master and central cursor file not retrieved",
+    "One earlier unpublished draft completed rather than duplicated"
+  ],
+  "claimBoundary": "Five publications, signed-out HTTP 200 and repository synchronization verified; not all GODLAWS or full Super QA certified."
+}
