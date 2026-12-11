@@ -2863,3 +2863,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - All five lessons published and public HTML verified; all twenty contextual internal links returned HTTP 200. Duplicate C++ cover replaced, ten photographic assets and one chart visually inspected, Linux/C++ labs executed. Three final archives matched exactly. Functional multimedia and device-level QA exceptions remain.
 - [Evidence and prevention rule](incidents/2026-12-11-48802-48806-lesson-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Country media repair (#48707–48710, #48750; supplemental prevention reference)
+
+- Five live articles repaired; eleven hosted WebP SHA-256 matches, ten mobile/desktop viewport checks, 22 successful image observations, three identical revised source archives. Actual video playback timed out; social platform diversity, full visual and interactive checks remain uncertified.
+- [Evidence and prevention rule](incidents/2026-12-11-country-48707-48750-media-repair.md). Historical counts unchanged.
