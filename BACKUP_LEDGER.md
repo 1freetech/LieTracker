@@ -2845,3 +2845,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five lessons published and signed-out HTTP 200 verified. Duplicate topic and two cover defects corrected before publication. Preflight confirmed 20 contextual links and 12 hosted media URLs, Rust execution and boundary tests. Three published archives match exactly. Functional media and device-level QA exceptions remain.
 - [Evidence and prevention rule](incidents/2026-12-11-48604-48608-lesson-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five-country publication (#48707–48710, #48750; supplemental prevention reference)
+
+- Five published and signed-out HTTP 200, canonical and H1 verified; 20 internal links; three exact publication archives; coverage 101/195. Covers, photographs, native social/video, SmartChart and functional/device QA absent or incomplete; no FULL certification.
+- [Evidence and prevention rule](incidents/2026-12-11-country-48707-48750-publication.md). Historical counts unchanged.
