@@ -2791,3 +2791,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five lessons published and signed-out HTTP 200 verified. Ten attributed WebP photographic assets recovered and visually inspected, five instructional visuals preserved, and three published source archives exactly synchronized. Functional and device-level QA limitations remain at this checkpoint.
 - [Evidence and prevention rule](incidents/2026-12-10-48252-48256-publication-recovery.md). Historical counts unchanged.
+
+
+## 2026-12-10 — Five-country draft QA checkpoint (#48305–48309; supplemental prevention reference)
+
+- Five draft records retained; ten attributed photographic WebP assets and two charts visually inspected, one canonical mark per asset. Misleading Cyprus historical disaster cover replaced before release. Five video and five social blocks saved; zero LinkedIn embeds; 20 internal links to 15 distinct published destinations. Three exact draft-source archives verified. Live functional and device-level checks, publication and cursor advance incomplete.
+- [Evidence and prevention rule](incidents/2026-12-10-country-48305-48309-qa-checkpoint.md). Historical counts unchanged.
