@@ -2839,3 +2839,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 ## 2026-12-11 — Supplemental SpaceX Colossus 3 publication (#48713)
 
 - Published and signed-out HTTP 200 verified; three canonical WebP visuals inspected, three identical final-source archives, precise land-use approval distinction preserved. Functional playback and device QA not certified. [Evidence](incidents/2026-12-11-48713-spacex-colossus-3-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five lesson publication (#48604–48608; supplemental prevention reference)
+
+- Five lessons published and signed-out HTTP 200 verified. Duplicate topic and two cover defects corrected before publication. Preflight confirmed 20 contextual links and 12 hosted media URLs, Rust execution and boundary tests. Three published archives match exactly. Functional media and device-level QA exceptions remain.
+- [Evidence and prevention rule](incidents/2026-12-11-48604-48608-lesson-publication.md). Historical counts unchanged.
