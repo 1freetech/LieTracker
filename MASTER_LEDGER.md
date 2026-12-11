@@ -2851,3 +2851,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five published and signed-out HTTP 200, canonical and H1 verified; 20 internal links; three exact publication archives; coverage 101/195. Covers, photographs, native social/video, SmartChart and functional/device QA absent or incomplete; no FULL certification.
 - [Evidence and prevention rule](incidents/2026-12-11-country-48707-48750-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five lesson publication (#48749–48754; supplemental prevention reference)
+
+- Five lessons published and public HTML verified. Duplicate MPO topic replaced before publication; ten photographic WebP assets and two instructional charts inspected, Java lab and two numerical/paper examples checked; three final archives matched. Functional and device-level QA exceptions remain.
+- [Evidence and prevention rule](incidents/2026-12-11-48749-48754-lesson-publication.md). Historical counts unchanged.
