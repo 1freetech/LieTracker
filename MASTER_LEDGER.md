@@ -2881,3 +2881,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - WordPress draft retained; two authentic watermarked WebP assets visually inspected and hosted hashes independently matched. Original video failed playback advancement, original X displayed Not found; replacement YouTube remained at time 0 and Reddit returned HTTP 403. Native WordPress provider blocks and readable lesson fallback saved. Three identical draft archives verified; no public publication or FULL certification claimed.
 - [Evidence and prevention rule](incidents/2026-12-11-48865-pei-functional-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five-country draft QA (#49026, #49027, #49029, #49031, #49033; supplemental prevention reference)
+
+- Five drafts with eleven canonical hosted WebP matches, twenty contextual links, five video and five diverse social blocks. Actual playback showed zero progression on both embed endpoints; release gate retained. Three draft archives exact; no publication or cursor advance.
+- [Evidence and prevention rule](incidents/2026-12-11-country-49026-49033-draft-qa.md). Historical counts unchanged.
