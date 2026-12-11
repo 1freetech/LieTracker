@@ -2773,3 +2773,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five drafts preserved unpublished; five attributed documentary source JPEGs uploaded, three clustered embeds removed and verified. Canonical covers, WebP watermarking, full functional QA and publication remained incomplete. Three identical draft-source archives independently verified. No final publication or rotation advancement claimed.
 - [Evidence and prevention rule](incidents/2026-12-10-posts-47831-47837-qa-checkpoint.md). Supplemental factual checkpoint; historical totals unchanged.
+
+
+## 2026-12-10 — Four-story QA checkpoint (#48191–48194; supplemental prevention reference)
+
+- Four drafts retained; attributed contextual photographs added, two existing WebP cover candidates assigned, four social hashtags and four internal links per story verified. Full visual and multimedia QA, publication and final archival incomplete. Identical draft-source checkpoints verified in all three repositories.
+- [Evidence and prevention rule](incidents/2026-12-10-posts-48191-48194-qa-checkpoint.md). Historical counts unchanged.
