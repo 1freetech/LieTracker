@@ -2834,3 +2834,8 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 - [Evidence and prevention rule](incidents/2026-12-11-48610-48616-story-publication.md). Historical counts unchanged.
 
 - Subsequent browser audit: 10/10 viewport checks, all 24 image-load observations passed, no horizontal overflow; corrected missing X social iframe on #48612 and resynchronized all three archives. Playback unverified after timeout. Focused final retest not yet certified. See the same incident for evidence.
+
+
+## 2026-12-11 — Supplemental SpaceX Colossus 3 publication (#48713)
+
+- Published and signed-out HTTP 200 verified; three canonical WebP visuals inspected, three identical final-source archives, precise land-use approval distinction preserved. Functional playback and device QA not certified. [Evidence](incidents/2026-12-11-48713-spacex-colossus-3-publication.md). Historical counts unchanged.
