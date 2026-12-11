@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-10",
+  "standard": "v14.8 FULL",
+  "status": "draft retest; publication not performed by this run",
+  "notes": [
+    "Existing concurrent editor supplied five story-specific covers and contextual photographs; preserved latest readback rather than stale reused media.",
+    "Original watermark SHA-256 2bcd079133f8132731679e12769a855759e117be268fb8e6153f7ee888827248 verified locally; used on two newly composed lossless WebP charts. Local chart images decoded and visually inspected. Upload media IDs 48361, 48364.",
+    "Reviewed all 100 SmartChart definitions (80 embedded catalog and 20 MORE_SPECS); selected lollipop charts for distinct reported battery retention measurements and nominal Ethernet port aggregate rates. No misleading chart for unlike units or absent data on remaining topics; no tables.",
+    "Source verification via arXiv, Edgecore, DOE, Adden syndicated announcement and FOX 9. Video and social block presence is not actual playback verification.",
+    "Concurrent saves temporarily overwrote chart placement; latest version reconciled and read back. External binary downloads and browser playback not available. No final publication or cursor change claimed."
+  ],
+  "qa": [
+    {
+      "id": 48220,
+      "status": "draft",
+      "cover": 48337,
+      "photos": [
+        48343,
+        48361
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=W_gYQQu6oFI"
+      ],
+      "social": [
+        "https://www.reddit.com/r/batteries/comments/1ojk0f5/the_problem_nobody_talks_about_with_solidstate/"
+      ],
+      "linkedin": false,
+      "internal": 4,
+      "hashtags": [
+        "#SolidStateBattery",
+        "#EnergyStorage",
+        "#BatteryEngineering",
+        "#BitcoinVersusTech"
+      ],
+      "allCaptionsItalic": true,
+      "tables": false,
+      "empty": false
+    },
+    {
+      "id": 48221,
+      "status": "draft",
+      "cover": 48338,
+      "photos": [
+        48344,
+        48364
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=pyHKiAMYGss"
+      ],
+      "social": [
+        "https://www.reddit.com/r/networking/comments/1l2ptvo/"
+      ],
+      "linkedin": false,
+      "internal": 4,
+      "hashtags": [
+        "#SONiC",
+        "#800G",
+        "#OpenNetworking",
+        "#BitcoinVersusTech"
+      ],
+      "allCaptionsItalic": true,
+      "tables": false,
+      "empty": false
+    },
+    {
+      "id": 48222,
+      "status": "draft",
+      "cover": 48334,
+      "photos": [
+        48342
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=yoHcvrmEAN4"
+      ],
+      "social": [
+        "https://www.reddit.com/r/LLMDevs/comments/1wl5w8f/i_gave_jev_laya_finetuned_modernce_and_qwen35_the/"
+      ],
+      "linkedin": false,
+      "internal": 4,
+      "hashtags": [
+        "#GameStation",
+        "#AIAgents",
+        "#GamingAI",
+        "#BitcoinVersusTech"
+      ],
+      "allCaptionsItalic": true,
+      "tables": false,
+      "empty": false
+    },
+    {
+      "id": 48223,
+      "status": "draft",
+      "cover": 48339,
+      "photos": [
+        48352
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=7MB5OWR4mTI"
+      ],
+      "social": [
+        "https://www.reddit.com/r/askscience/comments/1wj4cnk/askscience_ama_series_hi_reddit_im_matthew/"
+      ],
+      "linkedin": false,
+      "internal": 4,
+      "hashtags": [
+        "#Superconductivity",
+        "#AIHardware",
+        "#Cryogenics",
+        "#BitcoinVersusTech"
+      ],
+      "allCaptionsItalic": true,
+      "tables": false,
+      "empty": false
+    },
+    {
+      "id": 48225,
+      "status": "draft",
+      "cover": 48331,
+      "photos": [
+        48340
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=ko5dSAkd9_s"
+      ],
+      "social": [],
+      "linkedin": false,
+      "internal": 4,
+      "hashtags": [
+        "#IndustrialEngineering",
+        "#Manufacturing",
+        "#WorkforceDevelopment",
+        "#BitcoinVersusTech"
+      ],
+      "allCaptionsItalic": true,
+      "tables": false,
+      "empty": false
+    }
+  ]
+}
