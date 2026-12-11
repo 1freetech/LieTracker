@@ -2785,3 +2785,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Original watermark recovered; five instructional visuals, five video blocks and four social blocks saved in draft posts. Java lab verified in this follow-up. Five covers, separate genuine marked photos, functional and public QA, publication and cursor advancement incomplete. Updated draft-source archives independently matched in all three repositories.
 - [Evidence and prevention rule](incidents/2026-12-10-48252-48256-lesson-recovery-checkpoint.md). Historical counts unchanged.
+
+
+## 2026-12-10 — Five lesson publication recovery (#48252–48256; supplemental prevention reference)
+
+- Five lessons published and signed-out HTTP 200 verified. Ten attributed WebP photographic assets recovered and visually inspected, five instructional visuals preserved, and three published source archives exactly synchronized. Functional and device-level QA limitations remain at this checkpoint.
+- [Evidence and prevention rule](incidents/2026-12-10-48252-48256-publication-recovery.md). Historical counts unchanged.
