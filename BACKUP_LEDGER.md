@@ -2857,3 +2857,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five lessons published and public HTML verified. Duplicate MPO topic replaced before publication; ten photographic WebP assets and two instructional charts inspected, Java lab and two numerical/paper examples checked; three final archives matched. Functional and device-level QA exceptions remain.
 - [Evidence and prevention rule](incidents/2026-12-11-48749-48754-lesson-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five lesson publication (#48802–48806; supplemental prevention reference)
+
+- All five lessons published and public HTML verified; all twenty contextual internal links returned HTTP 200. Duplicate C++ cover replaced, ten photographic assets and one chart visually inspected, Linux/C++ labs executed. Three final archives matched exactly. Functional multimedia and device-level QA exceptions remain.
+- [Evidence and prevention rule](incidents/2026-12-11-48802-48806-lesson-publication.md). Historical counts unchanged.
