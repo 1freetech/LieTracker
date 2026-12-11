@@ -2797,3 +2797,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five draft records retained; ten attributed photographic WebP assets and two charts visually inspected, one canonical mark per asset. Misleading Cyprus historical disaster cover replaced before release. Five video and five social blocks saved; zero LinkedIn embeds; 20 internal links to 15 distinct published destinations. Three exact draft-source archives verified. Live functional and device-level checks, publication and cursor advance incomplete.
 - [Evidence and prevention rule](incidents/2026-12-10-country-48305-48309-qa-checkpoint.md). Historical counts unchanged.
+
+
+## 2026-12-10 — Country rotation publication (#48305–48309; supplemental prevention reference)
+
+- Five posts published, signed-out HTTP 200 and title metadata verified; H1 and actual functional/visual checks remain open. Three publication archives exact readback; coverage advanced to 85/195.
+- [Evidence and prevention rule](incidents/2026-12-10-country-48305-48309-publication.md). Historical counts unchanged.
