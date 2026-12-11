@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "request": "Build and publish five original lessons under v14.8 FULL",
+  "result": "DRAFTS_ONLY_NOT_PUBLISHED",
+  "postIds": [
+    48927,
+    48928,
+    48929,
+    48930,
+    48931
+  ],
+  "blockers": [
+    "Canonical WebP covers and authentic photo assets missing",
+    "Incomplete video/social embed selection; actual playback and English audio not verified",
+    "Desktop/mobile browser QA and SmartChart catalog review not completed",
+    "No independent public verification; no published cursor advancement",
+    "Exact master v14.8 prompt not retrieved; central cursor file not identified",
+    "Internal links checked structurally, not all independently opened"
+  ],
+  "watermark": {
+    "attachment": 34354,
+    "source": "https://bitcoinversus.tech/wp-content/uploads/2026/11/bitcoinversus-neon-green-black-watermark.png",
+    "bytes": "Local DNS resolution failed; no new covers rendered."
+  },
+  "rotation": {
+    "OSRust": {
+      "lastPublished": 14,
+      "reservedDraft": 15
+    },
+    "OSPowerShell": {
+      "lastPublished": 12,
+      "reservedDraft": 13
+    },
+    "OSSTC": {
+      "lastPublished": 25,
+      "reservedDraft": 26
+    },
+    "OSEEC": {
+      "lastPublished": 36,
+      "reservedDraft": 37
+    },
+    "OSC++": {
+      "lastPublished": 45,
+      "reservedDraft": 46
+    }
+  },
+  "archivePath": "editorial/drafts/2026-12-11-48927-48931-lessons.json",
+  "claim": "Five drafts created; no public release or full Super QA claimed."
+}
