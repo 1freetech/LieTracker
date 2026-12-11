@@ -2779,3 +2779,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Four drafts retained; attributed contextual photographs added, two existing WebP cover candidates assigned, four social hashtags and four internal links per story verified. Full visual and multimedia QA, publication and final archival incomplete. Identical draft-source checkpoints verified in all three repositories.
 - [Evidence and prevention rule](incidents/2026-12-10-posts-48191-48194-qa-checkpoint.md). Historical counts unchanged.
+
+
+## 2026-12-10 — Five lesson recovery checkpoint (#48252–48256; supplemental prevention reference)
+
+- Original watermark recovered; five instructional visuals, five video blocks and four social blocks saved in draft posts. Java lab verified in this follow-up. Five covers, separate genuine marked photos, functional and public QA, publication and cursor advancement incomplete. Updated draft-source archives independently matched in all three repositories.
+- [Evidence and prevention rule](incidents/2026-12-10-48252-48256-lesson-recovery-checkpoint.md). Historical counts unchanged.
