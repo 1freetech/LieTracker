@@ -1,0 +1,3 @@
+# BitcoinVersus.tech release exception — December 10, 2026
+
+Posts 48146 (Chandra), 48147 (Valkey), 48148 (ZenaTech): existing unpublished queue entries reused rather than creating duplicate posts. Primary source URLs accessed successfully. Jetpack social metadata updated with five relevant hashtags each including #BitcoinVersusTech; SEO descriptions remain hashtag-free. Original watermark attachment 34354 located in WordPress; direct retrieval for image compositing failed with DNS resolution error. No verified canonical covers, separate genuine photos, full SmartChart review, embed playback, responsive Super QA, publication, or three-repository final archival completed. Retain draft status; do not advance rotation cursor or claim release. No social shares dispatched.
