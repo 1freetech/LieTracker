@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-11",
+  "batch": [
+    49313,
+    49314,
+    49315,
+    49316,
+    49317
+  ],
+  "requested": "Build and publish five under v14.9 FULL",
+  "actual": "Five original WordPress drafts completed; zero released; zero verified public",
+  "status": "OPEN — RELEASE HOLD",
+  "verified": {
+    "covers": 5,
+    "photos": 10,
+    "watermarkPixelReviews": 15,
+    "hostedHashMatches": 15,
+    "internalLinks200": 20,
+    "videoOembed200": 10,
+    "socialOembed200": 5,
+    "placement": 25,
+    "smartChartFormats": 100,
+    "programmingLabsPassed": 3,
+    "copyProhibitedWords": 0
+  },
+  "blocker": {
+    "iframeRun": 48854286166,
+    "error150": 10,
+    "watchPageRun": 48854632338,
+    "botChallenge": 10,
+    "playbackAdvances": 0,
+    "interpretation": "Runner cannot certify playback; not proof of failure for normal readers."
+  },
+  "corrections": [
+    "Spanish-language metadata video and HTTP403 video replaced; replacements passed metadata check",
+    "Added prerequisites/objectives, expanded answer explanations, clarified code filename, expanded acronym, removed prohibited words; final copy and placement retested"
+  ],
+  "limitations": [
+    "Actual playback/audio and responsive rendering unverified",
+    "Site-level branded header/footer/donation unverified",
+    "Prior photo credits inherited; cross-batch reuse",
+    "All social embeds Reddit",
+    "Exact v14.9 full master and central curriculum/rotation registry unavailable; recovered v14.7 master and v14.9 placement GODLAW",
+    "No exhaustive archive-wide duplicate verification"
+  ],
+  "archive": {
+    "path": "editorial/drafts/2026-12-11-49313-49317-v14.9-release-hold.json",
+    "sha": "8225e290ebaea9913dc737904f628c79e5885e53",
+    "repos": [
+      "1freetech/Bitcoinversus.tech",
+      "1freetech/techcert",
+      "1freetech/opencert.tech"
+    ],
+    "exactReadback": true
+  },
+  "rotation": {
+    "advanced": false,
+    "holdPath": "editorial/drafts/2026-12-11-49313-49317-cursor-hold-v14.9.json",
+    "positions": [
+      {
+        "course": "OSHRE",
+        "lastPublished": 15,
+        "reserved": 16,
+        "post": 49313
+      },
+      {
+        "course": "OSBash",
+        "lastPublished": 14,
+        "reserved": 15,
+        "post": 49314
+      },
+      {
+        "course": "OSRust",
+        "lastPublished": 15,
+        "reserved": 16,
+        "post": 49315
+      },
+      {
+        "course": "OSNEC",
+        "lastPublished": 17,
+        "reserved": 18,
+        "post": 49316
+      },
+      {
+        "course": "OSJavaScript",
+        "lastPublished": 13,
+        "reserved": 14,
+        "post": 49317
+      }
+    ]
+  },
+  "next": "Resume same five drafts; resolve remaining gates before publish, independently verify and archive final releases."
+}
