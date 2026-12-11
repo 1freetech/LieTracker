@@ -1,3 +1,12 @@
 # BitcoinVersus.tech release exception — December 10, 2026
 
 Posts 48146 (Chandra), 48147 (Valkey), 48148 (ZenaTech): existing unpublished queue entries reused rather than creating duplicate posts. Primary source URLs accessed successfully. Jetpack social metadata updated with five relevant hashtags each including #BitcoinVersusTech; SEO descriptions remain hashtag-free. Original watermark attachment 34354 located in WordPress; direct retrieval for image compositing failed with DNS resolution error. No verified canonical covers, separate genuine photos, full SmartChart review, embed playback, responsive Super QA, publication, or three-repository final archival completed. Retain draft status; do not advance rotation cursor or claim release. No social shares dispatched.
+
+## Resolution — December 10, 2026
+
+All three posts now published, independently fetched from unauthenticated GitHub runner (HTTP 200 each; workflow 48679792293). All six images genuine licensed contextual photographs with original #34354 watermark once, visually inspected from workflow bytes; hosted WebP SHA-256 values match all six rendered originals. Three 1200×630 covers and three inline photographs. Social hashtag messages preserved (five per story), SEO descriptions hashtag-free. Saved video/social blocks, public YouTube iframes and search markup confirmed. Four internal links per post at pre-publication screening; italicized captions and no empty paragraphs. SmartChart format/requirements screening 100/100; no quantitative comparison requiring a chart, no table. Concurrent draft edits introduced extra review imagery; reconciled before publishing. Publication archive identical across Bitcoinversus.tech, techcert and opencert.tech (blob 0adfa31a9b7241f176ff1b26001216ff9ebe3981); each read back successfully.
+
+Open exceptions: actual video playback and rendered social embeds not independently tested; desktop/mobile screenshot spacing and responsive rendering not tested; all 100 SmartChart visual examples not individually inspected; actual Jetpack social distribution not confirmed. No full Super QA claim. No rotation cursor update verified. Public HTTP and markup do not establish playback or visual layout.
+
+Archive: https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/48146-48148-stories-v14.7-PUBLISHED.json
+Public verification: https://github.com/1freetech/Bitcoinversus.tech/actions/runs/48679792293
