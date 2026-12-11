@@ -2887,3 +2887,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five drafts with eleven canonical hosted WebP matches, twenty contextual links, five video and five diverse social blocks. Actual playback showed zero progression on both embed endpoints; release gate retained. Three draft archives exact; no publication or cursor advance.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49026-49033-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five-country publication (#49026–49033; supplemental prevention reference)
+
+- Five live articles verified HTTP 200 and matching H1/canonical, 11 hosted asset hash matches, 10 viewport checks, 20/22 initial image observations. Lesotho cover replaced after CDN failure; focused retest not yet certified. Video playback timed out; fallback links provided. Three revised publication archives synchronized; coverage 106/195.
+- [Evidence and prevention rule](incidents/2026-12-11-country-49026-49033-publication.md). Historical counts unchanged.
