@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "prior": "ledger/2026-12-11-48927-48931-incomplete-release.json",
+  "result": "Five original drafts published and signed-out public HTTP 200 confirmed",
+  "ids": [
+    48927,
+    48928,
+    48929,
+    48930,
+    48931
+  ],
+  "media": "10 canonical-watermark WebP assets generated and attached; watermark SHA-256 matched",
+  "archives": [
+    "1freetech/Bitcoinversus.tech",
+    "1freetech/techcert",
+    "1freetech/opencert.tech"
+  ],
+  "archivePath": "editorial/archives/2026/12/2026-12-11-48927-48931-published-lessons.json",
+  "archiveBlob": "b33c1b95f8101baa8fee8b271d0439764ba2b2f9",
+  "cursorDelta": "editorial/archives/2026/12/2026-12-11-48927-48931-cursor-advance.json",
+  "checks": {
+    "internalDestinations": 19,
+    "publicPosts": 5,
+    "missingAlt": 0,
+    "smartChartFormatsReviewed": 100
+  },
+  "exceptions": [
+    "Full browser QA pending workflow 48808742121",
+    "Video playback and English audio not certified",
+    "All five social embeds Reddit, no LinkedIn",
+    "One empty rendered link on PowerShell page; saved article has no empty href",
+    "External original photo attribution not independently rechecked",
+    "Exact v14.8 prompt and central cursor file not identified",
+    "Rust and PowerShell examples not executed"
+  ],
+  "claim": "Published and archived, not full Super QA certified."
+}
