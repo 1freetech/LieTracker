@@ -2875,3 +2875,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - All five lessons published and public HTML verified; all twenty contextual internal links returned HTTP 200. Random draw recorded; two cover candidates replaced before publication. Java, C Q15 and Linux labs executed successfully. All three final archives matched. Functional multimedia and device-level QA exceptions remain.
 - [Evidence and prevention reference](incidents/2026-12-11-48870-48874-lesson-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — PEI #48865 media and functional QA checkpoint (supplemental prevention reference)
+
+- WordPress draft retained; two authentic watermarked WebP assets visually inspected and hosted hashes independently matched. Original video failed playback advancement, original X displayed Not found; replacement YouTube remained at time 0 and Reddit returned HTTP 403. Native WordPress provider blocks and readable lesson fallback saved. Three identical draft archives verified; no public publication or FULL certification claimed.
+- [Evidence and prevention rule](incidents/2026-12-11-48865-pei-functional-qa.md). Historical counts unchanged.
