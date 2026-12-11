@@ -2893,3 +2893,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five live articles verified HTTP 200 and matching H1/canonical, 11 hosted asset hash matches, 10 viewport checks, 20/22 initial image observations. Lesotho cover replaced after CDN failure; focused retest not yet certified. Video playback timed out; fallback links provided. Three revised publication archives synchronized; coverage 106/195.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49026-49033-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Country drafts 49145–49149 (supplemental prevention reference)
+
+- Five drafts built, ten hosted photo assets verified, twenty contextual links and three charts; playback unverified and Albania social embed missing. QA gate retained; three exact draft archives; coverage unchanged.
+- [Evidence and prevention rule](incidents/2026-12-11-country-49145-49149-draft-qa.md). Historical counts unchanged.
