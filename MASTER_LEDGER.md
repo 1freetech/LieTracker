@@ -2820,3 +2820,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five posts published and independently accessible, 13 source images visually inspected, three exact publication archives; coverage advanced to 90/195. H1 and functional/device QA remain open.
 - [Evidence and prevention rule](incidents/2026-12-10-country-48466-48471-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Country rotation publication and H1 repair (#48627–48632; supplemental prevention reference)
+
+- Five new posts publicly verified, fifteen matching H1 headlines retested, thirteen hosted WebP SHA-256 matches, three exact publication archives; coverage 95/195. Actual playback and device-level QA remain open.
+- [Evidence and prevention rule](incidents/2026-12-11-country-48627-48632-publication.md). Historical counts unchanged.
