@@ -2814,3 +2814,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five lessons published; signed-out HTTP 200 and final archives verified. Ten photographic WebP assets and three instructional charts inspected, chart label and legend defects corrected before publication; PHP and JavaScript lab outputs confirmed. Functional multimedia and device-level QA remain unverified.
 - [Evidence and prevention rule](incidents/2026-12-10-48459-48463-lesson-publication.md). Historical counts unchanged.
+
+
+## 2026-12-10 — Country rotation publication (#48466–48471; supplemental prevention reference)
+
+- Five posts published and independently accessible, 13 source images visually inspected, three exact publication archives; coverage advanced to 90/195. H1 and functional/device QA remain open.
+- [Evidence and prevention rule](incidents/2026-12-10-country-48466-48471-publication.md). Historical counts unchanged.
