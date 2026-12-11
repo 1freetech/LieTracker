@@ -2832,3 +2832,5 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five published and independently public HTTP 200; twelve original-watermark WebP assets visually inspected, five video and five social blocks, 20 contextual internal links, no LinkedIn embeds, three identical final-source archives. Actual playback and responsive functional checks remain unverified at this checkpoint; random batch recorded without moving sequential cursors.
 - [Evidence and prevention rule](incidents/2026-12-11-48610-48616-story-publication.md). Historical counts unchanged.
+
+- Subsequent browser audit: 10/10 viewport checks, all 24 image-load observations passed, no horizontal overflow; corrected missing X social iframe on #48612 and resynchronized all three archives. Playback unverified after timeout. Focused final retest not yet certified. See the same incident for evidence.
