@@ -2869,3 +2869,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five live articles repaired; eleven hosted WebP SHA-256 matches, ten mobile/desktop viewport checks, 22 successful image observations, three identical revised source archives. Actual video playback timed out; social platform diversity, full visual and interactive checks remain uncertified.
 - [Evidence and prevention rule](incidents/2026-12-11-country-48707-48750-media-repair.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Five lesson publication (#48870–48874; supplemental prevention reference)
+
+- All five lessons published and public HTML verified; all twenty contextual internal links returned HTTP 200. Random draw recorded; two cover candidates replaced before publication. Java, C Q15 and Linux labs executed successfully. All three final archives matched. Functional multimedia and device-level QA exceptions remain.
+- [Evidence and prevention reference](incidents/2026-12-11-48870-48874-lesson-publication.md). Historical counts unchanged.
