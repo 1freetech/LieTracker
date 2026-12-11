@@ -2899,3 +2899,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five drafts built, ten hosted photo assets verified, twenty contextual links and three charts; playback unverified and Albania social embed missing. QA gate retained; three exact draft archives; coverage unchanged.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49145-49149-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Country publication #49145–49149 (supplemental prevention reference)
+
+- Five live stories, thirteen hosted asset SHA-256 matches, ten viewport checks, 26/26 image observations; Albania social repaired. Actual playback timed out; remaining functional checks not certified. Three final archives exact; coverage 111/195.
+- [Evidence and prevention rule](incidents/2026-12-11-country-49145-49149-publication.md). Historical counts unchanged.
