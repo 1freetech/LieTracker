@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "batch": [
+    47512,
+    46837,
+    46830,
+    48966,
+    48967
+  ],
+  "status": "Published and verified; full Super QA incomplete",
+  "evidence": {
+    "publicHTTP200": 5,
+    "archiveBlob": "461a1c6a94b976302f4827c5e69e49707aa998cf",
+    "archivesVerified": 3,
+    "mediaRun": 48811984068,
+    "mediaJob": 150077490243,
+    "cursorRecord": "editorial/archives/2026/12/2026-12-11-47512-48967-cursor-advance.json",
+    "internalLinksVerified": 20,
+    "correctedInternal404": 1,
+    "missingAlt": 0,
+    "emptyRenderedLinks": 0
+  },
+  "exceptions": [
+    "No functional playback or English audio verification",
+    "No desktop/mobile browser verification",
+    "All five social embeds Reddit",
+    "Original source photo provenance not rechecked independently",
+    "No fresh full 100-format SmartChart review",
+    "No sample runtime tests",
+    "No auditable random draw; three prior drafts reused, two new lessons authored",
+    "Exact v14.8 master and central cursor file not retrieved"
+  ],
+  "claimBoundary": "Five public releases and archive synchronization verified; not claiming full GODLAW or Super QA compliance."
+}
