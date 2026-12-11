@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "batch": [
+    49288,
+    49289,
+    49200,
+    49202,
+    49203
+  ],
+  "status": "Published and independently verified; full functional Super QA not certified",
+  "evidence": {
+    "publicHttp200": 5,
+    "archiveBlob": "c03021376deef5237aa5a6255fae10fe470fe719",
+    "archivesVerified": 3,
+    "newMediaRun": 48845517926,
+    "providerRetestRun": 48846314115,
+    "providerRetestJob": 150199559422,
+    "hostedWebp": 15,
+    "videoOembedHttp200": 10,
+    "socialOembedHttp200": 5,
+    "languageMetadataCandidatesReplaced": 2,
+    "redditEndpointCorrected": true,
+    "placementMap": "editorial/drafts/2026-12-11-49200-49289-v14.9-placement-map.json",
+    "cursorRecord": "editorial/archives/2026/12/2026-12-11-49200-49289-cursor-advance-v14.9.json",
+    "internalLinksVerified": 20,
+    "correctedBrokenLink": 1,
+    "smartChartFormats": 100,
+    "missingImageAlt": 0,
+    "emptyRenderedLinks": 0,
+    "goRuntime": "go1.23.2 race detector, three 42 values, calls:1",
+    "linuxRuntime": "absent.txt, strict resolution exit 1",
+    "browserRun": 48846537170,
+    "browserRunLastStatus": "in_progress"
+  },
+  "exceptions": [
+    "Actual playback and English audio unverified by oEmbed",
+    "Live desktop/mobile QA results not retrieved yet",
+    "Original photo provenance inherited from prior credited assets, not independently rechecked",
+    "Full exact v14.9 master and central cursor file not retrieved",
+    "Electrical, semiconductor and optical exercises are paper scenarios, not field tests"
+  ],
+  "claimBoundary": "Five public releases verified; three synchronized archives and per-batch cursor record confirmed; no full functional Super QA claim."
+}
