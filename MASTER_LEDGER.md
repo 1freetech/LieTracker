@@ -2803,3 +2803,8 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five posts published, signed-out HTTP 200 and title metadata verified; H1 and actual functional/visual checks remain open. Three publication archives exact readback; coverage advanced to 85/195.
 - [Evidence and prevention rule](incidents/2026-12-10-country-48305-48309-publication.md). Historical counts unchanged.
+
+## 2026-12-10 — Four-story QA retest (#48191–48194; supplemental prevention reference)
+
+- Four drafts retained; corrected prohibited LinkedIn embed, updated Bundestag vote source, added two video blocks and replaced Godot social discussion. Four videos, three social blocks, four credited photographs, sixteen internal links and sixteen social hashtags read back. Three draft archives exactly synchronized. Two covers absent, two cover candidates not pixel-verified; chart rendering, actual playback and device QA remain incomplete. No publication or final archival claimed.
+- [Evidence and prevention rule](incidents/2026-12-10-posts-48191-48194-qa-retest.md). Historical counts unchanged.
