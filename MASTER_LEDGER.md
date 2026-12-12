@@ -3096,3 +3096,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Country drafts #50671, #50804, #50805 (supplemental prevention reference)
 
 - [Media QA and release hold](incidents/2026-12-12-country-50671-50804-50805-v151-media-qa.md): three draft readbacks; two third-party videos added, three WebP cover metadata checks, four internal links per draft. Actual playback, watermark pixels, native social embeds and public layout not certified. Three exact draft checkpoints verified; rotation unchanged. Historical counts unchanged.
+
+
+### 2026-12-12 — Bitcoin and grid drafts #50798–50799 (supplemental prevention reference)
+
+- [Source and preflight correction](incidents/2026-12-12-50798-50799-preflight.md): corrected inaccessible technical-source link and first-run indentation failure; corrected drafts checkpointed identically across three repositories. Functional QA not certified; historical totals unchanged.
