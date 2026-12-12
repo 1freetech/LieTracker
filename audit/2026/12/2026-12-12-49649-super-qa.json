@@ -1,0 +1,72 @@
+{
+  "id": 49649,
+  "date": "2026-12-12",
+  "qa": {
+    "id": 49649,
+    "status": "publish",
+    "http": 200,
+    "visibility": "public",
+    "canonical": "https://bitcoinversus.tech/2026/12/12/north-korea-waterplum-fake-interview-cybersecurity-december-2026/",
+    "missingAlt": 0,
+    "words": 525,
+    "featured_media": 49667,
+    "embeds": [
+      "https://www.youtube.com/watch?v=rfKp6_0joDY",
+      "https://www.reddit.com/r/cybersecurity/comments/1yiciad/claude_found_malware_running_on_my_mac_for_3/"
+    ],
+    "internalLinks": [
+      "https://bitcoinversus.tech/2026/12/11/white-house-nspm-19-federal-cybersecurity-ai-defense-december-2026/",
+      "https://bitcoinversus.tech/2026/11/21/bitcoin-core-tor-i2p-privacy-leak-addrme-fix-36757-2026/",
+      "https://bitcoinversus.tech/2026/12/11/microsoft-windows-11-kb5143899-bluetooth-calling-december-2026/",
+      "https://bitcoinversus.tech/2026/12/10/google-summer-of-code-2027/"
+    ],
+    "shots": [
+      {
+        "viewport_width": 390,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F12%2Fnorth-korea-waterplum-fake-interview-cybersecurity-december-2026%2F?vpw=390&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      },
+      {
+        "viewport_width": 1440,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F12%2Fnorth-korea-waterplum-fake-interview-cybersecurity-december-2026%2F?vpw=1440&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      }
+    ],
+    "verified": "Primary Apiiro December 9 and Tom's Hardware report opened; Reddit source opened; four internal links HTTP 200; 1200x630 WebP cover and distinct credited WebP photo; caption and source markup corrected; 100 SmartChart catalog names reviewed, no comparable dataset or table.",
+    "limitations": [
+      "Direct YouTube access failed; language and playback not independently confirmed",
+      "Reddit embed render not independently confirmed",
+      "Screenshot pixels and exact watermark not inspected",
+      "Joint advisory attribution relies on Apiiro citation; advisory endpoint inaccessible"
+    ],
+    "rotation": "Not advanced; full functional QA remains unverified"
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "0808576548aba26729ec5aa5951bff327401e86a",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/49649-north-korea-waterplum-fake-interview-cybersecurity.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "071ecb2f55f74717ba32502e0eca4294280de23e",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/49649-north-korea-waterplum-fake-interview-cybersecurity.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "c1683c9640362d1ef0b7a9d9205501fcd38d2eae",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/49649-north-korea-waterplum-fake-interview-cybersecurity.md"
+    }
+  ]
+}
