@@ -1,0 +1,3 @@
+# Post 52029 — QA checkpoint
+
+Run 49033801581 job 150823757805: exact hosted 1200x630 WebP canonical watermark passed; 3 links HTTP 200, /category/programming/ HTTP 404. Replaced with verified public category /category/computer-programming/. Official Palo Alto Networks LIVEcommunity video qUVHzsFqoiU returned oEmbed HTTP 200; headless mobile and desktop playback remained at 0 seconds, ready state 0. This does not establish that the video is unavailable to normal visitors. No independently verified playable official alternative obtained. Draft held; no final publication or rotation advancement claimed. Checkpoint: archive/2026/12/2026-12-12-v15.2-52029-qa-checkpoint.json.
