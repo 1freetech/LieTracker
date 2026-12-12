@@ -3220,3 +3220,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52225–52227 canonical cover checkpoint
 
 - [Canonical cover recovery and QA evidence](incidents/2026-12-12-v15.3-52225-52226-52227-canonical-cover-checkpoint.md): three licensed source images rendered with canonical watermark at 1200×630 WebP, attached and read back; independent functional QA still in progress at checkpoint. Three matching draft snapshots; no formal cursor advance. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52225–52227 functional QA
+
+- [Hosted QA evidence](incidents/2026-12-12-v15.3-52225-52226-52227-functional-qa.md): hosted canonical WebP hashes and 11/11 distinct links passed; oEmbed metadata 3/3, actual player advancement 0/3. Three matching updated draft checkpoints. No publication or cursor advance. Historical totals unchanged.
