@@ -3145,3 +3145,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Five lessons #51371–51382 Super QA and publication (supplemental prevention reference)
 
 - [Independent verification and recovery evidence](incidents/2026-12-12-51371-51382-lesson-superqa-publication.md): five signed-out HTTP 200, ten actual playback and responsive geometry passes, 25/25 internal links, ten strong canonical bottom-left watermark similarity matches after an inconclusive exact-pixel test. Corrected known YouTube sign-in risk using official TI publisher iframe. Three identical final publication archives; both shared track ledgers reconciled without advancing directional cursors. Bitwise watermark identity, independent audio listening and complete manual pixel inspection not certified. Historical totals unchanged.
+
+
+### 2026-12-12 — Formal programming lessons #50965–50969 partial release
+
+- [QA and prevention evidence](incidents/2026-12-12-50965-50969-formal-lessons-partial.md): SQL and Bash independently verified and published; three held because mobile playback or audio-track QA failed. Five code samples passed; three identical archives; individual SQL/Bash track counters advanced while formal forward cursor preserved. Historical totals unchanged.
