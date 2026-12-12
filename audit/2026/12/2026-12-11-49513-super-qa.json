@@ -1,20 +1,67 @@
 {
   "id": 49513,
-  "status": "draft",
-  "link": "https://bitcoinversus.tech/?p=49513",
-  "verified": [
-    "December 8 announcement and October 21 paper; duplicate screening",
-    "578 words; four internal links all signed-out HTTP 200",
-    "Distinct 1200x630 WebP cover and credited separate WebP photo metadata",
-    "YouTube source metadata and replacement Reddit source verified",
-    "All 100 SmartChart manifest formats reviewed; no table or chart; distinct evaluation tasks retained in prose",
-    "Distributed multimedia; SEO and hashtags saved"
+  "date": "2026-12-11",
+  "qa": {
+    "status": "publish",
+    "public_http": 200,
+    "canonical": "https://bitcoinversus.tech/2026/12/11/michigan-phononic-mechanical-memory-pattern-recognition-december-2026/",
+    "public_visibility": "public",
+    "alt_missing": 0,
+    "empty_links": 0,
+    "internal_links": "four article links previously verified HTTP 200",
+    "media": "1200x630 WebP featured image, distinct credited WebP photo; separate YouTube and Reddit embeds",
+    "screenshots": {
+      "mobile": "ready 390px",
+      "desktop": "ready 1440px",
+      "pixel_inspection": "not independently inspected"
+    },
+    "research": "University announcement reopened; numeric results verified; original paper previously verified",
+    "smartchart": "All 100 manifest entries previously reviewed; distinct experimental tasks described without a table or chart",
+    "unverified": [
+      "YouTube playback and Reddit embed render; direct retrieval failed",
+      "Exact canonical watermark and responsive visual inspection"
+    ],
+    "decision": "Published on explicit user instruction; functional QA exceptions remain open."
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "573f4dbe71f3eac451d62ee26e0eeede3a51bdcf",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/49513-michigan-phononic-mechanical-memory-pattern-recognition.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "509d2c167eb327f42ef1657f5b26e0a051e6c072",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/49513-michigan-phononic-mechanical-memory-pattern-recognition.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "7a4e90b20e562c8b1407f4415e3c467e9d6b3180",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/49513-michigan-phononic-mechanical-memory-pattern-recognition.md"
+    }
   ],
-  "limitations": [
-    "Actual embedded playback and social rendering unverified",
-    "Mobile draft preview screenshot failed; desktop capture ready but not inspected",
-    "Canonical watermark pixel inspection blocked by network"
-  ],
-  "decision": "Held draft to honor QA-before-publication requirement",
-  "rotation": "Not advanced"
+  "rotation": "Not advanced; functional QA gaps remain",
+  "previous_audit": {
+    "id": 49513,
+    "status": "draft",
+    "link": "https://bitcoinversus.tech/?p=49513",
+    "verified": [
+      "December 8 announcement and October 21 paper; duplicate screening",
+      "578 words; four internal links all signed-out HTTP 200",
+      "Distinct 1200x630 WebP cover and credited separate WebP photo metadata",
+      "YouTube source metadata and replacement Reddit source verified",
+      "All 100 SmartChart manifest formats reviewed; no table or chart; distinct evaluation tasks retained in prose",
+      "Distributed multimedia; SEO and hashtags saved"
+    ],
+    "limitations": [
+      "Actual embedded playback and social rendering unverified",
+      "Mobile draft preview screenshot failed; desktop capture ready but not inspected",
+      "Canonical watermark pixel inspection blocked by network"
+    ],
+    "decision": "Held draft to honor QA-before-publication requirement",
+    "rotation": "Not advanced"
+  }
 }
