@@ -2991,3 +2991,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Five published and confirmed via fresh WordPress readback; three byte-identical final archives verified. Signed-out web/REST access unavailable; independent public verification and responsive QA pending. Coverage stays 111/195, target 116/195 pending. Historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-12-country-49649-49657-publication-verification.md).
+
+
+## 2026-12-12 — Country public verification resolved (supplemental prevention reference)
+
+- GitHub Actions run 48965847663 verified five signed-out HTTP 200 permalinks and ten responsive viewport checks; all three publication archives and cursor records identical on readback. Coverage now 116/195. Functional QA exceptions retained; no historical count changes.
+- [Evidence and resolution](incidents/2026-12-12-country-49649-49657-publication-verification.md).
