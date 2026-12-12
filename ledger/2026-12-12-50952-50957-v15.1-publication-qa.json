@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "version": "15.1 FULL",
+  "posts": [
+    50952,
+    50953,
+    50955,
+    50956,
+    50957
+  ],
+  "status": "PUBLISHED — FINAL PUBLIC TEST PENDING",
+  "verified": {
+    "wordpress_publish_and_readback": true,
+    "initial_preflight_run": 48985666640,
+    "internal_links": "20/20 HTTP 200",
+    "canonical_media_run": 48986043270,
+    "hosted_retest": 48986306145,
+    "samba_replacement_retest": 48986598358,
+    "archive_commits": {
+      "Bitcoinversus.tech": "7a16b59b603112d20be2d013da909e734fde3b4c",
+      "techcert": "bfdcce55cab0f4122d46ca70fc44e202c234ac6e",
+      "opencert.tech": "413af1800ca2629995bcc960abce22af70e19bd1"
+    },
+    "archive_exact_readback": true
+  },
+  "defects": [
+    {
+      "original": "Four native video candidates stalled at zero seconds in initial preflight.",
+      "correction": "Retest with identified editorial user agent and HTTP range probe; use direct file URL for IBM; replace Samba candidate with MIT lecture due uncertain spoken-language evidence.",
+      "status": "Preflight resolved; public retest running."
+    },
+    {
+      "original": "Eight of nine initial visual assets failed exact canonical-position/pixel check, and country/vessel cover relevance needed improvement.",
+      "correction": "Ten recovered images uploaded, attached, visually inspected, exact canonical pixel and one-template-match verification passed.",
+      "status": "resolved"
+    },
+    {
+      "original": "Full duplicate and chart review not confirmed.",
+      "correction": "WordPress keyword and three-repository title searches found no matching original story; reviewed 80 accessible chart formats; no quantitative table or chart needed.",
+      "status": "limitations retained"
+    }
+  ],
+  "public_run": 48986765077,
+  "rotation": "Supplemental random; no assigned sequential cursor, preserve existing state.",
+  "limitations": [
+    "Source evidence and decoded audio used; direct language listening not performed.",
+    "Full 100-format SmartChart review not established; full repository semantic duplicate scan not established.",
+    "Final public browser result pending."
+  ],
+  "regression_prevention": "Inspect individual test results rather than relying on a workflow's success conclusion; use source-language evidence, canonical visual recovery, independent live page test and exact archive readback."
+}
