@@ -1,0 +1,8 @@
+# Publisher video recovery — five lessons #50725–50729
+
+2026-12-12. Supplemental prevention reference; historical incident totals unchanged.
+
+- Replaced all five YouTube embeds with original third-party publisher players. Inductive Automation/Wistia, Belimo/3Q, VIAVI/Brightcove and TI/Brightcove passed eight embedded-player playback tests at 390px and 1200px widths, with no horizontal overflow in synthetic fixtures (run 48983627163).
+- PBS/GPB polarization demonstration played on publisher sites in run 48983812818; saved PBS official share iframe, exact iframe retest run 48983942831 in progress at this checkpoint. Demonstrates underlying polarization-dependent transmission, not a calibrated fiber PDL measurement. Keysight measurement reference retained. No internal synthesized narration or slideshow was produced.
+- During intermediate replacement, an overly broad paragraph regex removed cover-credit and foundational sections on three drafts. Detected by comparison with prior archive, restored original text and replaced only the original video block. All five final saved bodies match the prior text byte-for-byte outside the video block, with six headings, four internal links, one body image and one featured image each. Prevention: replace exact block, verify full surrounding content and compare against prior snapshot before release.
+- No prohibited table/chart markup or duplicate featured image IDs detected. The earlier asset/link run verified ten hosted images and twenty internal lesson links. Muted automated playback does not establish English spoken audio; live article display and full v15 master certification remain open. All five remain drafts; no final publication archive or cursor advancement.
