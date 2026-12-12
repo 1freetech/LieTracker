@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-12",
+  "requested": 10,
+  "published": [
+    {
+      "id": 47195,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/ncsc-microsoft-aspnet-cve-2026-142748-active-exploitation-december-2026/",
+      "public_http": 200,
+      "featured_media": 49718
+    },
+    {
+      "id": 47197,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/singapore-lta-autonomous-vehicle-pulse-report-189300-km-december-2026/",
+      "public_http": 200,
+      "featured_media": 49586
+    },
+    {
+      "id": 46867,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/max-planck-free-electron-photon-entanglement-microscope-december-2026/",
+      "public_http": 200,
+      "featured_media": 48195
+    },
+    {
+      "id": 46866,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/fermilab-entangled-photons-50-km-fiber-quantum-networking-december-2026/",
+      "public_http": 200,
+      "featured_media": 48974
+    },
+    {
+      "id": 20200,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/07/nasa-x59-mach-1-53-six-flight-week/",
+      "public_http": 200,
+      "featured_media": 43700
+    },
+    {
+      "id": 47329,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/claude-code-programming-language-token-efficiency-python-sonnet/",
+      "public_http": 200,
+      "featured_media": 49722
+    }
+  ],
+  "drafts": [
+    {
+      "id": 47196,
+      "title": "U.S. Defense Bill Proposals Target Advanced AI Chip Exports and Semiconductor Equipment",
+      "status": "draft",
+      "featured_media": 49584
+    },
+    {
+      "id": 47171,
+      "title": "Michigan's Tree of Eternity Installation Uses Interactive Kiosks and Projection Mapping to Change a Digital Tree",
+      "status": "draft",
+      "featured_media": 46525
+    },
+    {
+      "id": 46647,
+      "title": "Ionic Digital Sells 2,991 BTC for $175 Million as Midland Mining Sites Prepare for Conversion",
+      "status": "draft",
+      "featured_media": 48404
+    },
+    {
+      "id": 39481,
+      "title": "Powerlink Delivers 200-Tonne-Plus Transformer to North Queensland’s Ross Substation",
+      "status": "draft",
+      "featured_media": 49583
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "draft": 47177,
+      "published": 41296
+    },
+    {
+      "draft": 46650,
+      "published": 46656
+    },
+    {
+      "draft": 46649,
+      "published": 46655
+    }
+  ],
+  "limitations": "Six public posts returned HTTP 200, matching canonical URL and no missing alt attributes; three transitioned to publish during concurrent activity, and three were explicitly published in this run. Four internal links per story identified; HTTP targets checked for 47195, 47329, and 20200 only. Sources researched for ten; duplicate drafts 47177, 46650, 46649 excluded. All 100 SmartChart format names reviewed; no new chart produced, existing modeled transformer chart retained. Existing contextual media reused, with metadata-based attribution and cover sizing; exact watermark pixels, video language/playback, social render, responsive visual inspection not independently established. Two concurrently published quantum stories lacked social embeds on final readback. Four drafts remain: 47196 missing confirmed video and social; 47171 missing social and original external photo needs branded local replacement; 46647 missing confirmed social; 39481 video metadata and social missing and existing chart watermark requires inspection. Rotation cursor not advanced. No full Super QA certification.",
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "7dac420eec6d5521ce145abae0d18a57f55cb19b",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/2026-12-12-batch-47195-47329-20200-47197-46867-46866.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "dc63407ca3aaf1f91e2a4899e728fade89401e92",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/2026-12-12-batch-47195-47329-20200-47197-46867-46866.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "61e91cdaa51159438c4cc11e473cc7afcde45cef",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/2026-12-12-batch-47195-47329-20200-47197-46867-46866.md"
+    }
+  ]
+}
