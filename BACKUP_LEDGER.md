@@ -3054,3 +3054,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Country ranks 59 and 137 (supplemental prevention reference)
 
 - [Draft QA #50599 and #50601](incidents/2026-12-12-country-50599-50601-draft-qa.md): two canonical covers verified, eight internal links HTTP 200, zero actual playback verified; release held and coverage remains 116/195. Three identical draft archives. Historical counts unchanged.
+
+
+### 2026-12-12 — Country stories #50599, #50601, #50670 published (supplemental prevention reference)
+
+- [Publication QA](incidents/2026-12-12-50599-50601-50670-publication-qa.md): three WordPress publish readbacks, three identical archives. Independent public HTTP, playback, watermark visual inspection and responsive QA remain unverified; rotation unchanged. Historical counts unchanged.
