@@ -3116,3 +3116,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — #50671, #50720, #50722 Super QA recovery
 
 - [Independent recovery evidence](incidents/2026-12-12-50671-50720-50722-superqa-recovery.md): 3/3 public HTTP 200; 6/6 viewport/playback checks; 6/6 exact watermark checks; 12/12 internal links; all final archives synchronized. IDC official publisher player retest #48984771044 passed. Manual listening/social interaction not certified. Formal rotation and historical counts unchanged.
+
+
+### 2026-12-12 — #50798–50799 canonical media recovery (supplemental prevention reference)
+
+- [Media recovery and functional verification](incidents/2026-12-12-50798-50799-media-recovery.md): rebuilt three images from unbranded licensed originals; four hosted exact watermark matches; both direct players passed viewport playback after replacement; fixed OCEAN social bare-link fallback. Council embedded players blocked; final rendered-body test separate. Historical totals unchanged.
