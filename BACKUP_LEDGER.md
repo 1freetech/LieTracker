@@ -2985,3 +2985,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Five country drafts and twelve visually inspected WebP assets; three identical draft archives verified. Functional and public responsive QA incomplete; original Mali tender inaccessible. No publication or cursor advancement; coverage remains 111/195.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49649-49657-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-12 — Country posts #49649–49657 publication follow-up (supplemental prevention reference)
+
+- Five published and confirmed via fresh WordPress readback; three byte-identical final archives verified. Signed-out web/REST access unavailable; independent public verification and responsive QA pending. Coverage stays 111/195, target 116/195 pending. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-12-country-49649-49657-publication-verification.md).
