@@ -3135,3 +3135,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Sports lead X embeds rendered as raw URLs
 
 - [Verified sports embed regression and prevention rule](incidents/2026-12-12-sports-x-embed-raw-fallback.md): 28 plain X links across seven sports stories were replaced by attributed previews without changing original post identities. The first ranked sections now follow the opening. Preview display is distinct from verified playback. Recorded as a technical defect, not an unsupported false-claim classification. Historical consolidated counts unchanged.
+
+
+### 2026-12-12 — Country publication watermark recovery #50671, #50804, #50805 (supplemental prevention reference)
+
+- [Recovery evidence](incidents/2026-12-12-country-50671-50804-50805-watermark-recovery.md): four exact hosted watermark and SHA256 matches; two public pages and eight internal links HTTP 200; Bosnia playback on both viewports, Malawi inconsistent. Three identical final published snapshots verified with open QA disclosed. Historical counts unchanged.
