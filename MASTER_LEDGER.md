@@ -2934,3 +2934,9 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Four drafts, eight visually inspected canonical WebPs and hosted hash matches, 14 unique internal links HTTP 200, four confirmed video titles. All eight playback tests stayed at zero seconds. Social interaction and device QA uncertified; three identical draft checkpoints saved. No publication or cursor advance.
 - [Evidence and prevention rule](incidents/2026-12-11-49487-49490-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Technology stories #49487–49490 publication (supplemental prevention reference)
+
+- Four live stories, eight hosted asset hashes, eight viewport geometry checks without overflow and sixteen loaded image observations. All four playback retests stayed at zero; mobile EPFL Bluesky frame not observed in sampled load. User authorized publication with exceptions. Three exact publication and browser-QA archives verified; FULL certification withheld.
+- [Evidence and prevention rule](incidents/2026-12-11-49487-49490-publication.md). Historical counts unchanged.
