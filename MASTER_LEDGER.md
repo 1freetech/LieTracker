@@ -3190,3 +3190,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation original cover recovery
 
 - [Recovery and prevention evidence](incidents/2026-12-12-v15.3-51869-51871-51873-cover-recovery.md): three original covers attached, missing battery cover corrected, unconfirmed video replaced; exact hosted WebP, watermark and playback QA remain unverified or failed. Three identical draft snapshots; no publications or formal cursor advancement. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation final publication
+
+- [Final publication and prevention evidence](incidents/2026-12-12-v15.3-51869-51871-51873-final-publication.md): all three posts published with explicit QA exceptions, separate WordPress view readback verified, external web retrieval unsuccessful; three identical final archives. Formal cursors unchanged. Historical totals unchanged.
