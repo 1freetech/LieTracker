@@ -2911,3 +2911,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Four original drafts with separated photo and video blocks, four internal links each and no LinkedIn embeds. All remain drafts without canonical featured covers; social embeds and functional/device QA incomplete. Three identical draft checkpoints verified, no publication or cursor advance.
 - [Evidence and prevention rule](incidents/2026-12-11-49433-49436-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Technology stories #49433–49436 publication (supplemental prevention reference)
+
+- Four live posts, four signed-out HTTP 200 with matching canonical/H1, nine rendered watermarked WebP assets inspected and uploaded. Three exact publication archives confirmed. Browser and playback audit not yet observed; no FULL certification. Social platform diversity not established.
+- [Evidence and prevention rule](incidents/2026-12-11-49433-49436-publication.md). Historical counts unchanged.
