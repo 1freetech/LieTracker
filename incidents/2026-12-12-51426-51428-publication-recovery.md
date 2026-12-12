@@ -12,3 +12,11 @@
 - Remaining limitations: full manual responsive visual and duplicate watermark inspection not certified; public QA for Singapore and India remains pending at time of write. No directional rotation cursor advanced.
 
 Prevention: choose browser-tested lower-bandwidth sources, verify playback advancement rather than workflow success or URL response alone, distinguish public QA evidence from WordPress save results, and disclose reuse of contextual video. Historical totals unchanged.
+
+## Final evidence
+
+Run 49020602980 job 150781059326 completed: both public pages HTTP 200; all four playback tests passed; no horizontal overflow at 390px or 1280px. All three articles independently verified by these checks. Final archives reconciled:
+- 1freetech/Bitcoinversus.tech: 4addf5de03db19d92bd6ca3f79e4a4fb5d12f496; readback identical=true
+- 1freetech/techcert: bbf5b20a8e109979364f05446f665e2772dccb1f; readback identical=true
+- 1freetech/opencert.tech: 11473cf571bae1028a8a4a9f3b1153cfcd337d77; readback identical=true
+Full manual visual inspection, duplicate watermark scan, full-duration playback and audio listening remain uncertified.
