@@ -43,34 +43,37 @@
       "url": "https://bitcoinversus.tech/2026/12/12/claude-code-programming-language-token-efficiency-python-sonnet/",
       "public_http": 200,
       "featured_media": 49722
-    }
-  ],
-  "drafts": [
+    },
     {
       "id": 47196,
-      "title": "U.S. Defense Bill Proposals Target Advanced AI Chip Exports and Semiconductor Equipment",
-      "status": "draft",
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/us-fy2027-defense-bill-ai-chip-export-controls-december-2026/",
+      "public_http": 200,
       "featured_media": 49584
     },
     {
       "id": 47171,
-      "title": "Michigan's Tree of Eternity Installation Uses Interactive Kiosks and Projection Mapping to Change a Digital Tree",
-      "status": "draft",
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/michigan-tree-of-eternity-interactive-projection-mapping-december-2026/",
+      "public_http": 200,
       "featured_media": 46525
     },
     {
       "id": 46647,
-      "title": "Ionic Digital Sells 2,991 BTC for $175 Million as Midland Mining Sites Prepare for Conversion",
-      "status": "draft",
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/ionic-digital-2991-bitcoin-175-million-midland-mining-transition-december-2026/",
+      "public_http": 200,
       "featured_media": 48404
     },
     {
       "id": 39481,
-      "title": "Powerlink Delivers 200-Tonne-Plus Transformer to North Queensland’s Ross Substation",
-      "status": "draft",
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/12/powerlink-ross-substation-200-tonne-transformer-november-2026/",
+      "public_http": 200,
       "featured_media": 49583
     }
   ],
+  "drafts": [],
   "excluded_duplicates": [
     {
       "draft": 47177,
@@ -105,5 +108,45 @@
       "exact": true,
       "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/2026-12-12-batch-47195-47329-20200-47197-46867-46866.md"
     }
-  ]
+  ],
+  "completion": {
+    "date": "2026-12-12",
+    "qa": {
+      "published": 4,
+      "public_http": 200,
+      "canonical_urls_match": true,
+      "missing_alt": 0,
+      "internal_links_http_200": 16,
+      "screenshot_captures": "4 mobile and 4 desktop ready; pixels not inspected",
+      "media": "All four have assigned credited or labeled conceptual 1200×630 WebP cover, separate credited local photograph, YouTube and Reddit embeds, italic captions; structural distribution checked. ASML and Wacom videos indexed; Powerlink exact video linked by its source; Soluna video previously indexed.",
+      "smartchart": "Existing modeled three-phase current chart retained: 100 MVA/(sqrt(3) × 132 kV) = 437.39 A; at 275 kV = 209.95 A; equal-resistance loss ratio (132/275)^2 = 0.2304. Existing chart PNG pixels and watermark not verified. 100 formats reviewed in preceding batch.",
+      "limitations": [
+        "Live YouTube playback, spoken language, actual Reddit rendering and screenshot visual inspection not established",
+        "Exact watermark inspection blocked by image retrieval failure; reused contextual assets",
+        "Powerlink November 25 source is older than normal news freshness window; retained as requested outstanding draft",
+        "Rotation not advanced; full functional Super QA not certified"
+      ]
+    },
+    "archives": [
+      {
+        "repository_full_name": "1freetech/Bitcoinversus.tech",
+        "commit": "e8e15fc7e894373de6ef8023c9b82790cbc059c8",
+        "exact": true,
+        "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/2026-12-12-batch-47196-47171-46647-39481.md"
+      },
+      {
+        "repository_full_name": "1freetech/techcert",
+        "commit": "2d22a3c79716b66cd2c38a2ec46f071075453e65",
+        "exact": true,
+        "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/2026-12-12-batch-47196-47171-46647-39481.md"
+      },
+      {
+        "repository_full_name": "1freetech/opencert.tech",
+        "commit": "8c533b04c5574f86464d08ddf44712f6d1a17f10",
+        "exact": true,
+        "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/2026-12-12-batch-47196-47171-46647-39481.md"
+      }
+    ]
+  },
+  "batch_status": "10/10 published; functional QA exceptions remain open"
 }
