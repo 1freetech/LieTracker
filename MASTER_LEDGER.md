@@ -3106,3 +3106,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Published lessons #50725–50729 (supplemental prevention reference)
 
 - [Authorized publication and live QA](incidents/2026-12-12-50725-50729-publication.md): five explicit exception-authorized releases; five signed-out HTTP 200 with expected publisher iframe, ten live playback passes and ten responsive geometry checks without overflow, ten loaded contextual image observations. Three matching final archives; independent spoken-audio listening, full human pixel review, exact v15.0 master and curriculum registry reconciliation remain exceptions. No canonical cursor advance. Historical counts unchanged.
+
+
+### 2026-12-12 — Country retest #50671, #50804, #50805 (supplemental prevention reference)
+
+- [Retest evidence](incidents/2026-12-12-country-50671-50804-50805-v151-retest.md): QA job logs unavailable; Moldova published status read back, Malawi and Bosnia drafts; three identical retest checkpoints verified. Public and playback verification incomplete; no cursor advance. Historical counts unchanged.
