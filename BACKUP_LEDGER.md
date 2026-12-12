@@ -2917,3 +2917,8 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Four live posts, four signed-out HTTP 200 with matching canonical/H1, nine rendered watermarked WebP assets inspected and uploaded. Three exact publication archives confirmed. Browser and playback audit not yet observed; no FULL certification. Social platform diversity not established.
 - [Evidence and prevention rule](incidents/2026-12-11-49433-49436-publication.md). Historical counts unchanged.
+
+
+### Retest: #49433–49436
+
+Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewport checks with no overflow, eighteen loaded image observations; four YouTube playback tests stayed at zero seconds. Three matching browser-QA archives saved. Full certification remains withheld; historical counts unchanged.
