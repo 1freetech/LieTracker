@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "standard": "Content Engineer v14.9 FULL",
+  "status": "Seven upgraded reserved drafts; release held, no cursor advance",
+  "posts": [
+    49201,
+    49204,
+    49313,
+    49314,
+    49315,
+    49316,
+    49317
+  ],
+  "featuredMedia": [
+    49821,
+    49826,
+    49828,
+    49830,
+    49832,
+    49834,
+    49838
+  ],
+  "newCoverQA": {
+    "run": 48971536794,
+    "visualInspection": 7,
+    "canonicalWatermarkSourceVerified": true,
+    "hostedHashMatches": 7,
+    "hostedHTTP200": 7,
+    "caption": "All seven explicitly labeled as editorial illustrations; existing authentic body photography retained."
+  },
+  "retest": {
+    "run": 48971819066,
+    "internalHTTP200": 28,
+    "redditHTTP403": 7,
+    "videoPlaybackAdvanced": 0,
+    "videoError153": 14,
+    "alternateReferrerRun": 48971927547,
+    "alternateStatus": "in progress at check; result not certified"
+  },
+  "runtime": "PHP, SQLite, Bash and JS retested locally; Rust passed prior archive but local compiler unavailable",
+  "archive": {
+    "path": "editorial/drafts/2026-12-12-49201-49317-seven-lessons-topic-cover-v14.9.json",
+    "blob": "34bffaa2ebba32585cddb9c149f6770b0075dc71",
+    "exactReadbackAcrossThree": true
+  },
+  "remaining": [
+    "Playback/audio/social rendering not certified; errors do not prove visitor-facing failure",
+    "Public mobile/desktop rendering not tested because drafts not published",
+    "Full master and canonical rotation registry not recovered; seven reserved draft positions preserved",
+    "Prior photo attribution and diversity limitations"
+  ],
+  "authorization": "Prior batch-specific waiver for posts 49648–49656 does not authorize these seven."
+}
