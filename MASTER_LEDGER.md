@@ -2979,3 +2979,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Five distinct draft recaps, 110 reconciled player rows, 25 visually inspected canonical WebPs and matching hosted hashes, 15 charts, 20 internal link HTTP 200 checks. Ten video playback attempts stayed at zero; five Reddit HTTP 403 responses. Social diversity, language and published-page responsive QA uncertified. Publication withheld; no cursor advancement. Three exact draft archives verified. Historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-11-49602-49606-sports-qa.md).
+
+
+## 2026-12-11 — Country drafts #49649–49657 (supplemental prevention reference)
+
+- Five country drafts and twelve visually inspected WebP assets; three identical draft archives verified. Functional and public responsive QA incomplete; original Mali tender inaccessible. No publication or cursor advancement; coverage remains 111/195.
+- [Evidence and prevention rule](incidents/2026-12-11-country-49649-49657-draft-qa.md). Historical counts unchanged.
