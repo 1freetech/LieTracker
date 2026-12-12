@@ -3126,3 +3126,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — #50798–50799 final recovery (supplemental prevention reference)
 
 - [Final two-story recovery evidence](incidents/2026-12-12-50798-50799-final-recovery.md): signed-out QA run 48986087611 verified four page responses, four advancing playback tests, four exact hosted watermark matches, current covers and body photos, italicized captions and native social iframes. Identical final archives across three repositories. Muted audio and subjective visual inspection remain uncertified; historical totals unchanged.
+
+
+### 2026-12-12 — programming lessons 50965–50969 preflight
+- Five runtime checks passed; ten images and twenty links returned HTTP 200. Four of ten fixture playback checks passed. Three player failures and a C# mobile overflow block publication; C# caption corrected, retest required. No cursor advance. See [incident](incidents/2026-12-12-50965-50969-programming-preflight.md).
