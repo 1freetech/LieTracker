@@ -2946,3 +2946,8 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Five new draft posts, five cover/photo pairs, five indexed videos, four social embeds, twenty internal links and three exact draft checkpoints. Actual playback, visual QA, chart rendering and UCLA social embed incomplete; publication withheld, no cursor advance. Historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-11-49511-49515-draft-qa.md).
+
+## 2026-12-11 — Sports drafts #49535–49539 (supplemental prevention reference)
+
+- Five updated drafts, 50 player entries, 20 visually inspected and hosted-hash-matched WebPs, ten charts, 20 successful internal-link checks, five YouTube and five Reddit blocks. All ten playback attempts stayed at zero; five Reddit HTTP 403 checks, published-page responsive QA and social diversity unresolved. Three exact draft archives verified; release withheld and historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-11-49535-49539-sports-qa.md).
