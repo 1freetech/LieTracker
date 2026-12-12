@@ -1,0 +1,20 @@
+{
+  "id": 49513,
+  "status": "draft",
+  "link": "https://bitcoinversus.tech/?p=49513",
+  "verified": [
+    "December 8 announcement and October 21 paper; duplicate screening",
+    "578 words; four internal links all signed-out HTTP 200",
+    "Distinct 1200x630 WebP cover and credited separate WebP photo metadata",
+    "YouTube source metadata and replacement Reddit source verified",
+    "All 100 SmartChart manifest formats reviewed; no table or chart; distinct evaluation tasks retained in prose",
+    "Distributed multimedia; SEO and hashtags saved"
+  ],
+  "limitations": [
+    "Actual embedded playback and social rendering unverified",
+    "Mobile draft preview screenshot failed; desktop capture ready but not inspected",
+    "Canonical watermark pixel inspection blocked by network"
+  ],
+  "decision": "Held draft to honor QA-before-publication requirement",
+  "rotation": "Not advanced"
+}
