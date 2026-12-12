@@ -1,0 +1,60 @@
+{
+  "id": 47198,
+  "date": "2026-12-12",
+  "qa": {
+    "id": 47198,
+    "status": "publish",
+    "http": 200,
+    "visibility": "public",
+    "canonical": "https://bitcoinversus.tech/2026/12/12/preseem-2027-isp-network-report-throughput-latency-churn-december-2026/",
+    "missingAlt": 0,
+    "shots": [
+      {
+        "viewport_width": 390,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F12%2Fpreseem-2027-isp-network-report-throughput-latency-churn-december-2026%2F?vpw=390&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      },
+      {
+        "viewport_width": 1440,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F12%2Fpreseem-2027-isp-network-report-throughput-latency-churn-december-2026%2F?vpw=1440&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      }
+    ],
+    "verified": "December 8 Preseem company release and Fiber Broadband Association republication; no duplicate search matches; 545 words; four internal links returned HTTP 200; distinct credited WebP images; cover 1200x630; three italicized media captions; indexed Preseem webinar and Reddit thread; all 100 SmartChart catalog formats reviewed, no table and no new chart; SEO and four hashtags.",
+    "limitations": [
+      "Reused contextual photo assets",
+      "YouTube live playback and spoken language not independently verified; Reddit embed rendering not inspected",
+      "Exact watermark and screenshot pixels not inspected",
+      "Full underlying report dataset not inspected; figures attributed to vendor announcement"
+    ],
+    "rotation": "Not advanced; functional QA remains outstanding"
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "c5f8eb094cc6fd90ae98cb1c2d1d24f29216da11",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/47198-preseem-2027-isp-network-report.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "e327123c8d7fa43437494d2c30d8ff7ce1955036",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/47198-preseem-2027-isp-network-report.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "5b65cc7f6b5e41bf0b4cfd3ccbe83b7ce01fe9e0",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/47198-preseem-2027-isp-network-report.md"
+    }
+  ]
+}
