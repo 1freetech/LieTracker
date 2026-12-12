@@ -3083,3 +3083,6 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Five lesson drafts #50725–50729 corrected referrer retest (supplemental prevention reference)
 
 - [Referrer playback QA](incidents/2026-12-12-50725-50729-referrer-retest.md): ten hosted images and twenty internal links verified; valid referrer removed error 153, four sign-in challenges and one unavailable video remained. Replaced unavailable #50729 video with official TI tutorial and publisher link. Zero playback passes; release held. Corrected draft checkpoints written; historical counts unchanged.
+
+
+- Supplemental #50729 TI retest: run 48983093868 confirmed official Texas Instruments YouTube metadata HTTP 200 but automated sign-in challenge persisted. Publisher-hosted TI clock-stretching video HTTP 200 and playback clock advanced 0.016696 to 3.002451 seconds. Embedded article playback and audio remain uncertified; publication still held. Historical counts unchanged.
