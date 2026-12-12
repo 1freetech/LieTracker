@@ -2997,3 +2997,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - GitHub Actions run 48965847663 verified five signed-out HTTP 200 permalinks and ten responsive viewport checks; all three publication archives and cursor records identical on readback. Coverage now 116/195. Functional QA exceptions retained; no historical count changes.
 - [Evidence and resolution](incidents/2026-12-12-country-49649-49657-publication-verification.md).
+
+
+## 2026-12-12 — Lesson drafts #49648–49656 (supplemental prevention reference)
+
+- Five exact upgraded draft readbacks, fifteen visually inspected single-watermark WebPs and hosted hash matches, ten YouTube metadata successes, no playback advancement (error 150 on all ten), four Reddit 403 and one Bluesky 200. Three identical updated draft checkpoints verified. Native Chef and physical OTDR, actual playback/audio, public responsive QA and full v14.9 certification outstanding; publication and cursor advancement withheld. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-12-49648-49656-lessons-qa.md).
