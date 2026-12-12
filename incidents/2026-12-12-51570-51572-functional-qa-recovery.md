@@ -1,0 +1,3 @@
+# Functional QA recovery — 2026-12-12
+
+Posts 51570, 51571, 51572 remain drafts. Sources rechecked, duplicate cover captions and Maserati video removed; canonical locally pixel-matched covers uploaded and assigned (51660, 51661, 51662). Official oEmbed returned HTTP 200 for five videos, but independent playback run 49023060774 job 150789035283 reported zero seconds for all five. Hosted cover verification run 49023614664 job 150790833493 reported byte match true but canonical_exact false for first cover, stopping remaining checks. Full Super QA not certified. No public verification, publication, or advancement claimed. Next rotation remains #22. Current draft snapshots: archive/2026/12/2026-12-12-v15.2-51570-51571-51572-functional-qa-recovery.json.
