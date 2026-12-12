@@ -3160,3 +3160,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Formal lessons #50965–50969 final recovery
 
 - [Final video recovery and prevention evidence](incidents/2026-12-12-50965-50969-formal-lessons-final-video-recovery.md): all five published, three recovered videos with six live audio/video decoding passes; identical final archives; both forward cursors advanced to OSCSS.012, reverse unchanged. Independent listening and full manual pixel review not certified. Historical totals unchanged.
+
+
+### 2026-12-12 — Descending category #24–23 final publication
+
+- [Final verification and prevention evidence](incidents/2026-12-12-51237-51529-final-publication.md): both stories independently verified public HTTP 200 and matching canonical URLs; exact final snapshots across all three publication repositories. Editor explicitly authorized remaining playback, hosted watermark and visual QA exceptions. Historical totals unchanged.
