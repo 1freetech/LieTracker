@@ -3086,3 +3086,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 
 - Supplemental #50729 TI retest: run 48983093868 confirmed official Texas Instruments YouTube metadata HTTP 200 but automated sign-in challenge persisted. Publisher-hosted TI clock-stretching video HTTP 200 and playback clock advanced 0.016696 to 3.002451 seconds. Embedded article playback and audio remain uncertified; publication still held. Historical counts unchanged.
+
+
+### 2026-12-12 — Five lesson drafts #50725–50729 publisher-video recovery (supplemental prevention reference)
+
+- [Publisher video recovery and final retest](incidents/2026-12-12-50725-50729-publisher-video-recovery.md): replaced five restricted YouTube embeds with authentic publisher players; 10/10 responsive fixture playback tests passed, five rendered WordPress body iframe readbacks passed, ten hosted images and twenty internal links previously verified. Intermediate overly broad replacement removed surrounding lesson text in three drafts; exact text restored and compared against prior archive. Language evidence reviewed but independent listening, complete curriculum registry reconciliation, exact v15.0 master and signed-out full-page QA remain unverified. Five drafts held; matching draft checkpoints, no final archives or cursor advance. Historical incident totals unchanged.
