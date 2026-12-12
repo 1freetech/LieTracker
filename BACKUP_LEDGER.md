@@ -3039,3 +3039,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Explicitly authorized release; seven public HTTP 200, 14 geometry checks without overflow, 42 loaded image observations, 37 iframe observations, three identical final archives. Playback/audio, native social rendering and full visual certification remain exceptions. Historical incident counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-12-50037-50045-publication-qa.md).
+
+
+### 2026-12-12 — Drafts #50291, #50293, #50296, #50298, #50300 (supplemental prevention reference)
+
+- [Five-story recovery QA](incidents/2026-12-12-50291-50300-recovery-qa.md): canonical covers and hosted hashes verified; 0/5 actual playback verified despite 5/5 video oEmbed HTTP 200; Reddit 403. Release held; three identical draft archives verified. Historical counts unchanged.
