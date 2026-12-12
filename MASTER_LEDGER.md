@@ -3121,3 +3121,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — #50798–50799 canonical media recovery (supplemental prevention reference)
 
 - [Media recovery and functional verification](incidents/2026-12-12-50798-50799-media-recovery.md): rebuilt three images from unbranded licensed originals; four hosted exact watermark matches; both direct players passed viewport playback after replacement; fixed OCEAN social bare-link fallback. Council embedded players blocked; final rendered-body test separate. Historical totals unchanged.
+
+
+### 2026-12-12 — #50798–50799 final recovery (supplemental prevention reference)
+
+- [Final two-story recovery evidence](incidents/2026-12-12-50798-50799-final-recovery.md): signed-out QA run 48986087611 verified four page responses, four advancing playback tests, four exact hosted watermark matches, current covers and body photos, italicized captions and native social iframes. Identical final archives across three repositories. Muted audio and subjective visual inspection remain uncertified; historical totals unchanged.
