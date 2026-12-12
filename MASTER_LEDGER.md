@@ -2985,3 +2985,21 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Five country drafts and twelve visually inspected WebP assets; three identical draft archives verified. Functional and public responsive QA incomplete; original Mali tender inaccessible. No publication or cursor advancement; coverage remains 111/195.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49649-49657-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-12 — Country posts #49649–49657 publication follow-up (supplemental prevention reference)
+
+- Five published and confirmed via fresh WordPress readback; three byte-identical final archives verified. Signed-out web/REST access unavailable; independent public verification and responsive QA pending. Coverage stays 111/195, target 116/195 pending. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-12-country-49649-49657-publication-verification.md).
+
+
+## 2026-12-12 — Country public verification resolved (supplemental prevention reference)
+
+- GitHub Actions run 48965847663 verified five signed-out HTTP 200 permalinks and ten responsive viewport checks; all three publication archives and cursor records identical on readback. Coverage now 116/195. Functional QA exceptions retained; no historical count changes.
+- [Evidence and resolution](incidents/2026-12-12-country-49649-49657-publication-verification.md).
+
+
+## 2026-12-12 — Lesson drafts #49648–49656 (supplemental prevention reference)
+
+- Five exact upgraded draft readbacks, fifteen visually inspected single-watermark WebPs and hosted hash matches, ten YouTube metadata successes, no playback advancement (error 150 on all ten), four Reddit 403 and one Bluesky 200. Three identical updated draft checkpoints verified. Native Chef and physical OTDR, actual playback/audio, public responsive QA and full v14.9 certification outstanding; publication and cursor advancement withheld. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-12-49648-49656-lessons-qa.md).
