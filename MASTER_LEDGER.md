@@ -2973,3 +2973,9 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 ### Retest: #49579–49582
 
 Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight responsive geometry checks with no overflow, eighteen loaded image observations, eight YouTube and eight Reddit frame observations. Four playback retests stayed at zero. Three exact publication and three browser-QA archives verified; FULL functional certification withheld. Historical counts unchanged.
+
+
+## 2026-12-11 — Sports drafts #49602–49606 (supplemental prevention reference)
+
+- Five distinct draft recaps, 110 reconciled player rows, 25 visually inspected canonical WebPs and matching hosted hashes, 15 charts, 20 internal link HTTP 200 checks. Ten video playback attempts stayed at zero; five Reddit HTTP 403 responses. Social diversity, language and published-page responsive QA uncertified. Publication withheld; no cursor advancement. Three exact draft archives verified. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-11-49602-49606-sports-qa.md).
