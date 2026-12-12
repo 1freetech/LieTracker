@@ -1,33 +1,32 @@
 {
   "id": 49487,
-  "status": "publish",
-  "featured": 49494,
-  "words": 536,
-  "internalLinks": 4,
-  "images": [
-    49498
+  "qa": {
+    "status": "publish",
+    "public_http": 200,
+    "canonical": "https://bitcoinversus.tech/2026/12/11/mit-meridian-robot-localization-aerial-imagery-december-2026/",
+    "verified": "Duplicate screening, MIT source and Popular Science, official video link, Reddit source, two separate WebP assets, all 100 SmartChart formats considered; no table.",
+    "unverified": "Actual playback and embedded Reddit rendering; exact watermark pixel inspection; mobile and desktop visual inspection.",
+    "note": "Post changed to publish between draft update and subsequent readback; no second publication request sent."
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "7d559fbdfb11bb02570b234a72368ff0872800cc",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/49487-mit-meridian-robot-localization.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "614a900b4aea86677a5407f900aaeec2758927ef",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/49487-mit-meridian-robot-localization.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "f526df43512ea0416a73371fe26520f57702fb93",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/49487-mit-meridian-robot-localization.md"
+    }
   ],
-  "embeds": [
-    "https://www.youtube.com/watch?v=phVyQYyAzfQ",
-    "https://www.reddit.com/r/robotics/comments/1cedqgp/localization_for_mobile_outdoor_robots/"
-  ],
-  "linkedinEmbed": false,
-  "table": false,
-  "verified": [
-    "MIT primary and independent Popular Science source",
-    "Duplicate search",
-    "Official project page links to exact video embed ID",
-    "Reddit source retrieved",
-    "Two distinct WebP photos with NASA credits",
-    "All 100 SmartChart catalog entries reviewed; no comparable data series in article; no table",
-    "Mobile screenshot capture returned ready, image not visually inspected"
-  ],
-  "unverified": [
-    "Live YouTube playback",
-    "Actual embedded Reddit rendering",
-    "Exact watermark pixel inspection",
-    "Mobile/desktop visual inspection"
-  ],
-  "publication": "Hold for explicit QA-before-publication gate",
-  "rotation": "Not advanced"
+  "rotation": "Not advanced; QA gaps remain"
 }
