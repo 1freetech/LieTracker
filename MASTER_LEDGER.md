@@ -3180,3 +3180,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Five formal lessons #51643–51648 completed
 
 - [Original covers and final QA evidence](incidents/2026-12-12-51643-51648-formal-lessons-original-covers-final.md): all five published, original covers and native tests verified, 10 live playback checks, 40 content-link checks, three matching publication archives, both formal registries advanced to OSLTC.011. Reddit share HTTP 403 and no manual listening/pixel inspection disclosed. Historical totals unchanged.
+
+
+### 2026-12-12 — Formal lesson batch #51784–51790 partial publication
+
+- [Cover generation blockers and verified leadership lesson](incidents/2026-12-12-51784-51790-formal-lessons-cover-blockers.md): one published verified, four drafts held, native samples 4/4, fixture playback 10/10, partial archives identical across three repositories; both registries next OSNTC.060. Historical totals unchanged.
