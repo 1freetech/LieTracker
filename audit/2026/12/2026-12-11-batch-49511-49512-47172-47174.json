@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "id": 49512,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/11/mit-algopilot-llm-solver-strategy-selection-december-2026/",
+      "public_http": 200,
+      "featured_media": 49222
+    },
+    {
+      "id": 49511,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/11/soluna-applied-digital-dorothy-3-chronoscale-52-8mw-lease-december-2026/",
+      "public_http": 200,
+      "featured_media": 48670
+    },
+    {
+      "id": 47174,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/11/trumpf-trulaser-tube-7000-12kw-cutting-threading-december-2026/",
+      "public_http": 200,
+      "featured_media": 48331
+    },
+    {
+      "id": 47172,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/11/spain-dgt-97-robotaxi-test-slots-waymo-avomo-december-2026/",
+      "public_http": 200,
+      "featured_media": 47321
+    },
+    {
+      "id": 47173,
+      "status": "publish",
+      "url": "https://bitcoinversus.tech/2026/12/11/hillcrest-zvs-inverter-motor-voltage-overshoot-reflected-wave-study-december-2026/",
+      "public_http": 200,
+      "featured_media": 49290
+    }
+  ],
+  "limitations": "All five signed-out pages returned HTTP 200 with canonical URLs and no missing image alt attributes. Sources checked against MIT, SEC filing, TRUMPF, DGT and Hillcrest announcement. All five have four internal article links; target HTTP tests outstanding. Reused credited contextual covers; Spain cover 1100x674 rather than 1200x630. Hillcrest social embed removed due to LinkedIn prohibition; replacement pending. Actual multimedia playback, screenshot inspection and exact watermark inspection not established. Reviewed 100 SmartChart format names; no chart produced. Rotation not advanced. Full Super QA not certified.",
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "52ab5737873e6fc8a38e4599d6e604b707a4016f",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/2026-12-11-batch-49511-49512-47172-47174.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "066653eb19cacbc2f7fb32c4268195661a3003f4",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/2026-12-11-batch-49511-49512-47172-47174.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "2062265c472be0c47fbc055b2c593d7e87c43d4f",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/2026-12-11-batch-49511-49512-47172-47174.md"
+    }
+  ]
+}
