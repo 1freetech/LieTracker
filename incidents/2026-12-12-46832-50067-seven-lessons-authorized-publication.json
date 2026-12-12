@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    46832,
+    50060,
+    50062,
+    50063,
+    50065,
+    50066,
+    50067
+  ],
+  "status": "Published with explicitly authorized functional QA exceptions; signed-out HTTP 200 and canonical checks passed for all seven",
+  "archive": "editorial/archives/2026/12/2026-12-12-46832-50067-seven-published-lessons-v14.9.json",
+  "archiveBlob": "9b87acdca7823739e69e8ff7314bf07ef7d4479a",
+  "archiveExactAcrossThree": true,
+  "cursorRecord": "editorial/archives/2026/12/2026-12-12-46832-50067-seven-cursor-advance-v14.9.json",
+  "registryCommits": {
+    "TechCert": "1ed39dd9f3da1f56f7333f69790a39e1bb53ba2a",
+    "OpenCert": "e800b041946322d7a91cc449177aaa4d3a803fd4"
+  },
+  "cursorDelta": {
+    "OSHTML": 12,
+    "OSJava": 20,
+    "OSGo": 16,
+    "OSBash": 17,
+    "Linux": 81,
+    "OSSQL": 17,
+    "OSRust": 18
+  },
+  "open": [
+    "Actual playback, English audio, social rendering, live responsive browser inspection and assistive technology testing remain unverified",
+    "One empty link reported on public Java post 50060; cause not diagnosed",
+    "Exact v14.9 master unavailable and overall rotation pointers preserved",
+    "Existing instructional graphic covers conflict with newer lesson-cover prohibition; replacement sweep required; this is not a claimed waiver of that rule"
+  ]
+}
