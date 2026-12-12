@@ -2968,3 +2968,8 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Four published with explicit functional exceptions; all four signed-out HTTP 200, matching canonical/H1, zero missing image alt attributes. Three exact publication archives verified. Independent browser run 48929124477 pending at checkpoint; no FULL certification.
 - [Evidence and prevention rule](incidents/2026-12-11-49579-49582-publication.md). Historical counts unchanged.
+
+
+### Retest: #49579–49582
+
+Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight responsive geometry checks with no overflow, eighteen loaded image observations, eight YouTube and eight Reddit frame observations. Four playback retests stayed at zero. Three exact publication and three browser-QA archives verified; FULL functional certification withheld. Historical counts unchanged.
