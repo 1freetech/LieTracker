@@ -3150,3 +3150,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Formal programming lessons #50965–50969 partial release
 
 - [QA and prevention evidence](incidents/2026-12-12-50965-50969-formal-lessons-partial.md): SQL and Bash independently verified and published; three held because mobile playback or audio-track QA failed. Five code samples passed; three identical archives; individual SQL/Bash track counters advanced while formal forward cursor preserved. Historical totals unchanged.
+
+
+### 2026-12-12 — Descending category drafts #51237 and #51529 Super QA recovery
+
+- [QA evidence and prevention reference](incidents/2026-12-12-51237-51529-superqa-recovery.md): two exact local canonical cover rebuilds assigned; four video metadata passes but zero advancing playback tests. Seven unique internal destinations HTTP 200; three identical draft QA snapshots. No publication or cursor advancement; final hosted media and responsive checks remain open. Historical totals unchanged.
