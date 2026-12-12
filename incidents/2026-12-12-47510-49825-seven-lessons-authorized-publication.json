@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    47514,
+    49822,
+    49823,
+    47518,
+    49825,
+    47510,
+    47516
+  ],
+  "status": "Published with explicitly authorized functional QA exceptions",
+  "verification": "Seven separate signed-out server HTTP 200; all canonical URLs match; zero missing image alt attributes; all seven replacement cover OG metadata verified",
+  "archives": {
+    "publicationBlob": "156bdc681d5a3613d8a8a8836ef0712d3a10620b",
+    "publicationExactAcrossThree": true,
+    "cursorRecords": [
+      {
+        "repo": "1freetech/Bitcoinversus.tech",
+        "commit": "e6e6cd5ad05a3855609711e755f6cfab74f78afd",
+        "exact": true,
+        "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/archives/2026/12/2026-12-12-47510-49825-seven-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/techcert",
+        "commit": "14b8cbef60765f2c67c94a442abae050bd9f330f",
+        "exact": true,
+        "url": "https://github.com/1freetech/techcert/blob/main/editorial/archives/2026/12/2026-12-12-47510-49825-seven-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/opencert.tech",
+        "commit": "c24457eb639c85a9ac04cee33dcfa75b391392ab",
+        "exact": true,
+        "url": "https://github.com/1freetech/opencert.tech/blob/main/editorial/archives/2026/12/2026-12-12-47510-49825-seven-cursor-advance-v14.9.json"
+      }
+    ]
+  },
+  "cursorDelta": {
+    "OSDCTC": {
+      "lastPublished": 26,
+      "next": 27,
+      "post": 47514
+    },
+    "OSDCEC": {
+      "lastPublished": 25,
+      "next": 26,
+      "post": 49822
+    },
+    "OSFOTC": {
+      "lastPublished": 27,
+      "next": 28,
+      "post": 49823
+    },
+    "OSFOEC": {
+      "lastPublished": 22,
+      "next": 23,
+      "post": 47518
+    },
+    "OSFTC": {
+      "lastPublished": 26,
+      "next": 27,
+      "post": 49825
+    },
+    "OSREC": {
+      "lastPublished": 23,
+      "next": 24,
+      "post": 47510
+    },
+    "OSCSS": {
+      "lastPublished": 12,
+      "next": 13,
+      "post": 47516
+    }
+  },
+  "open": [
+    "Actual video playback, English audio and social rendering not certified; prior test error 153 and Reddit 403",
+    "Public responsive device-level browser rendering not verified",
+    "Full v14.9 master and central registry not recovered; batch delta recorded, not central ledger overwrite",
+    "Inherited body photos/charts not all freshly visually inspected for watermark count",
+    "Targeted identifier deduplication rather than exhaustive historical semantic audit"
+  ]
+}
