@@ -3170,3 +3170,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Rubin Observatory #51585 media recovery
 
 - [Independent media evidence](incidents/2026-12-12-51585-rubin-media-recovery.md): exact hosted canonical cover and SHA-256 pass; publisher MP4 playback advances on desktop and mobile fixtures; both original YouTube players stalled, ceremony/audio and full article QA open. Three identical draft snapshots. No publication or cursor advance. Historical totals unchanged.
+
+
+### 2026-12-12 — Rubin Observatory #51585 final publication
+
+- [Final publication verification](incidents/2026-12-12-51585-rubin-final-publication.md): independently verified public HTTP 200, matching canonical URL, exact hosted cover watermark and advancing direct publisher video on desktop/mobile fixtures. Identical final archives in all three publication repositories. Editor authorized remaining ceremony playback/audio and full article visual QA exceptions. Historical consolidated counts unchanged.
