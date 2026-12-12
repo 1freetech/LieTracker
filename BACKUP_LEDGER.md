@@ -3155,3 +3155,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Descending category drafts #51237 and #51529 Super QA recovery
 
 - [QA evidence and prevention reference](incidents/2026-12-12-51237-51529-superqa-recovery.md): two exact local canonical cover rebuilds assigned; four video metadata passes but zero advancing playback tests. Seven unique internal destinations HTTP 200; three identical draft QA snapshots. No publication or cursor advancement; final hosted media and responsive checks remain open. Historical totals unchanged.
+
+
+### 2026-12-12 — Formal lessons #50965–50969 final recovery
+
+- [Final video recovery and prevention evidence](incidents/2026-12-12-50965-50969-formal-lessons-final-video-recovery.md): all five published, three recovered videos with six live audio/video decoding passes; identical final archives; both forward cursors advanced to OSCSS.012, reverse unchanged. Independent listening and full manual pixel review not certified. Historical totals unchanged.
