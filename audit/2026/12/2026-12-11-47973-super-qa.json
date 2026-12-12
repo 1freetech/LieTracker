@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "id": 47973,
+  "status": "draft",
+  "featured": 48334,
+  "words": 634,
+  "internalLinks": 4,
+  "images": [
+    49325
+  ],
+  "embeds": [
+    "https://www.youtube.com/watch?v=CSa5O6knuwI",
+    "https://twitter.com/SakanaAILabs/status/2129364448033001488"
+  ],
+  "noTable": true,
+  "linkedinEmbed": false,
+  "publication": "Held in draft because requested QA-before-publication gate was not satisfied.",
+  "verified": [
+    "Primary research, secondary report, original social announcement via indexed mirror, replacement YouTube metadata, duplicate search, cover and separate photo metadata, structural readback."
+  ],
+  "unverified": [
+    "Live embedded playback and X render; mobile and desktop preview inspection; exact visual watermark; review of full 100-format SmartChart catalogue."
+  ],
+  "rotation": "Not advanced"
+}
