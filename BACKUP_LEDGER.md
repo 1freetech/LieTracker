@@ -2962,3 +2962,9 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Documented random draw; four drafts, nine visually inspected canonical WebP assets with matching hosted hashes, fourteen unique internal links HTTP 200, four confirmed video titles. All eight playback tests remained at zero seconds; social interaction, diversity and public responsive QA not certified. Three identical draft checkpoints saved. No publication or cursor advancement.
 - [Evidence and prevention rule](incidents/2026-12-11-49579-49582-draft-qa.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Technology stories #49579–49582 publication (supplemental prevention reference)
+
+- Four published with explicit functional exceptions; all four signed-out HTTP 200, matching canonical/H1, zero missing image alt attributes. Three exact publication archives verified. Independent browser run 48929124477 pending at checkpoint; no FULL certification.
+- [Evidence and prevention rule](incidents/2026-12-11-49579-49582-publication.md). Historical counts unchanged.
