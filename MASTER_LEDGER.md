@@ -2928,3 +2928,9 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Five published posts; signed-out HTTP 200, matching canonical URLs and no missing image alt attributes. #47973 briefly returned draft during archive preparation and was republished and verified. Three identical final-source archives read back. Playback, spoken language, watermark pixels, device layout and Ciena chart remain unverified or incomplete; full QA certification withheld. Prior unsupported citations corrected in evidence record.
 - [Evidence and prevention rule](incidents/2026-12-11-47970-47974-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Technology drafts #49487–49490 (supplemental prevention reference)
+
+- Four drafts, eight visually inspected canonical WebPs and hosted hash matches, 14 unique internal links HTTP 200, four confirmed video titles. All eight playback tests stayed at zero seconds. Social interaction and device QA uncertified; three identical draft checkpoints saved. No publication or cursor advance.
+- [Evidence and prevention rule](incidents/2026-12-11-49487-49490-draft-qa.md). Historical counts unchanged.
