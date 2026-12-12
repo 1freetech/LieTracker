@@ -3069,3 +3069,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Mixed rotation #50718, #50719, #50723 publication (supplemental prevention reference)
 
 - [Publication QA](incidents/2026-12-12-50718-50719-50723-publication-qa.md): three WordPress publication readbacks; three identical final archives. Public HTTP, playback/audio, native social, internal link endpoints, watermark pixels, responsive layout and SmartChart catalog checks not certified. Formal rotation unchanged; historical counts unchanged.
+
+
+### 2026-12-12 — Lesson drafts #50725–50729 (supplemental prevention reference)
+
+- [QA retest](incidents/2026-12-12-50725-50729-lessons-qa-retest.md): five draft readbacks, directly relevant Keysight PDL video replacement, five third-party video identities matched, historical canonical cover evidence recovered. Fresh visual/playback/audio and responsive QA unverified; release held. Corrected draft checkpoints written. Historical counts unchanged.
