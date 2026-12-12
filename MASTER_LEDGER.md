@@ -3064,3 +3064,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Technology stories #50672, #50673, #50674 published (supplemental prevention reference)
 
 - [Publication QA](incidents/2026-12-12-50672-50674-publication-qa.md): three WordPress publish readbacks and three identical final archive payloads; independent public HTTP, playback/audio, visual watermark inspection and responsive QA remain unverified. Rotation unchanged. Historical counts unchanged.
+
+
+### 2026-12-12 — Mixed rotation #50718, #50719, #50723 publication (supplemental prevention reference)
+
+- [Publication QA](incidents/2026-12-12-50718-50719-50723-publication-qa.md): three WordPress publication readbacks; three identical final archives. Public HTTP, playback/audio, native social, internal link endpoints, watermark pixels, responsive layout and SmartChart catalog checks not certified. Formal rotation unchanged; historical counts unchanged.
