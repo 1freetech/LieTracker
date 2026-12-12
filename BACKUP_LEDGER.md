@@ -3009,3 +3009,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Seven published and fresh signed-out server HTTP 200 verified. Three byte-identical publication archives read back. Actual visual inspection, watermark count, playback/audio, native social rendering and full v14.9 certification outstanding; publication proceeded without explicit QA exception authorization. Canonical rotation cursor not advanced. Historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-12-41954-42054-46866-46867-47197-47336-47957-publication-qa.md).
+
+
+## 2026-12-12 — Published lessons #49648–49656 (supplemental prevention reference)
+
+- Five already-published lessons verified with explicit editor exception authorization. Five signed-out HTTP 200, ten viewport geometry passes, 30 loaded image observations, 36 wrapped-code observations, no page or code overflow. Three exact final archives and cursor deltas verified; five shared track positions advanced, independent directional cursors unchanged. Playback/audio, Reddit interaction, physical-device/pixel review, native Chef and physical OTDR remain uncertified. Historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-12-49648-49656-lessons-publication.md).
