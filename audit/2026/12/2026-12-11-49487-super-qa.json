@@ -1,0 +1,33 @@
+{
+  "id": 49487,
+  "status": "publish",
+  "featured": 49494,
+  "words": 536,
+  "internalLinks": 4,
+  "images": [
+    49498
+  ],
+  "embeds": [
+    "https://www.youtube.com/watch?v=phVyQYyAzfQ",
+    "https://www.reddit.com/r/robotics/comments/1cedqgp/localization_for_mobile_outdoor_robots/"
+  ],
+  "linkedinEmbed": false,
+  "table": false,
+  "verified": [
+    "MIT primary and independent Popular Science source",
+    "Duplicate search",
+    "Official project page links to exact video embed ID",
+    "Reddit source retrieved",
+    "Two distinct WebP photos with NASA credits",
+    "All 100 SmartChart catalog entries reviewed; no comparable data series in article; no table",
+    "Mobile screenshot capture returned ready, image not visually inspected"
+  ],
+  "unverified": [
+    "Live YouTube playback",
+    "Actual embedded Reddit rendering",
+    "Exact watermark pixel inspection",
+    "Mobile/desktop visual inspection"
+  ],
+  "publication": "Hold for explicit QA-before-publication gate",
+  "rotation": "Not advanced"
+}
