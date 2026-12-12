@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "standard": "Content Engineer v14.9 FULL",
+  "posts": [
+    47514,
+    49822,
+    49823,
+    47518,
+    49825,
+    47510,
+    47516
+  ],
+  "status": "Seven upgraded drafts; release held; no publication or course cursor advance",
+  "coverQA": {
+    "run": 48973923486,
+    "sourceVisualInspections": 7,
+    "hostedHashMatches": 7,
+    "canonicalWatermarkSourceVerified": true
+  },
+  "mediaQA": {
+    "run": 48974291967,
+    "internalHTTP200": 28,
+    "bodyMediaHTTP200": 11,
+    "videoError153": 8,
+    "redditHTTP403": 9,
+    "retainedSocials": 7,
+    "finalCaptionCheck": "All figure captions present and italicized; no cover repetition."
+  },
+  "labs": "Six Python exercises passed; CSS light and dark computed colors passed Chromium test.",
+  "archives": {
+    "blob": "80320e7b44a89ab4793a1a7522a7e71edf29e819",
+    "exactAcrossThree": true,
+    "path": "editorial/drafts/2026-12-12-47510-49825-seven-lessons-topic-covers-v14.9.json"
+  },
+  "exceptions": [
+    "Playback/audio and social functionality uncertified",
+    "Public responsive rendering untested",
+    "Central ledger/full exact master unrecovered; no canonical rotation draw claim",
+    "Inherited images/charts not all freshly inspected for watermark count"
+  ],
+  "authorization": "Prior waivers were batch-specific; no new waiver claimed."
+}
