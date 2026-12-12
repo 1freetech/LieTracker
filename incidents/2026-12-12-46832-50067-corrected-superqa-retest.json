@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    46832,
+    50060,
+    50062,
+    50063,
+    50065,
+    50066,
+    50067
+  ],
+  "status": "DRAFT — RELEASE HOLD; no publication or cursor advance",
+  "correctedSource": "editorial/drafts/2026-12-12-46832-50067-superqa-corrected-v14.9.json",
+  "sourceBlob": "eb803ca5411e8370fc1ff1b952ebcf282b38e52c",
+  "finalQA": {
+    "run": 48976775297,
+    "job": 150639948195,
+    "completed": true,
+    "hostedVisualsInspected": 14,
+    "distinctPhotos": 7,
+    "topicCovers": 7,
+    "visibleWatermarksPerAsset": 1,
+    "simulatedDraftViewportChecks": 14,
+    "viewportOverflow": 0,
+    "codeOverflow": 0,
+    "allImagesLoaded": true,
+    "htmlValidity": {
+      "rack-12": true,
+      "rack-99": true,
+      "": false,
+      "bad": false
+    },
+    "htmlNamedCombobox": 1,
+    "htmlFocus": true,
+    "actualScreenReaderNotTested": true,
+    "youtubeBotChallenge": 7,
+    "playbackVerified": 0
+  },
+  "priorChecks": {
+    "runtimePasses": 7,
+    "internalHTTP200": 28,
+    "originalCoverHashMatches": 7,
+    "priorSocialHTTP403": 6,
+    "priorSocialHTTP200": 1
+  },
+  "remaining": [
+    "Actual video playback and English audio not certified; all seven origin-aware embeds returned sign-in challenge.",
+    "Final replacement social content located in public sources, provider embed rendering not certified.",
+    "Simulated viewport passes do not establish live WordPress theme rendering or block-editor validity.",
+    "Actual assistive-technology announcements not tested.",
+    "Exact v14.9 master not recovered; 43-track registry found, but global pointer and some per-track states stale. No central ledger overwritten."
+  ],
+  "authorization": "Prior user waivers were specific to other batches; current instruction requests completion of QA before publication; no new waiver assumed.",
+  "qaArchives": [
+    {
+      "repo": "1freetech/Bitcoinversus.tech",
+      "commit": "1212b0d0ca1578914aaed7e705e85bf6753a89ec",
+      "exact": true
+    },
+    {
+      "repo": "1freetech/techcert",
+      "commit": "90042cccb673bc76f98f652e30893e4e10e2f03a",
+      "exact": true
+    },
+    {
+      "repo": "1freetech/opencert.tech",
+      "commit": "5c3f65aea506fa93602f5118fa4dc920063b11b1",
+      "exact": true
+    }
+  ]
+}
