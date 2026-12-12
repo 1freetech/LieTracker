@@ -3044,3 +3044,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Drafts #50291, #50293, #50296, #50298, #50300 (supplemental prevention reference)
 
 - [Five-story recovery QA](incidents/2026-12-12-50291-50300-recovery-qa.md): canonical covers and hosted hashes verified; 0/5 actual playback verified despite 5/5 video oEmbed HTTP 200; Reddit 403. Release held; three identical draft archives verified. Historical counts unchanged.
+
+
+### 2026-12-12 — Posts #50291, #50293, #50296, #50298, #50300 published (supplemental prevention reference)
+
+- [Five-story publication QA](incidents/2026-12-12-50291-50300-publication-qa.md): five authorized releases; five signed-out HTTP 200 and ten responsive geometry checks; five hosted cover hash matches and one featured image per page. Three exact final archives verified. Playback/audio, four additional social embeds, native interaction and full visual QA remain exceptions. Supplemental country coverage unchanged at 116/195. Historical counts unchanged.
