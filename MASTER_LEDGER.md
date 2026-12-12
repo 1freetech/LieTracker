@@ -2951,3 +2951,8 @@ Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewpor
 
 - Five updated drafts, 50 player entries, 20 visually inspected and hosted-hash-matched WebPs, ten charts, 20 successful internal-link checks, five YouTube and five Reddit blocks. All ten playback attempts stayed at zero; five Reddit HTTP 403 checks, published-page responsive QA and social diversity unresolved. Three exact draft archives verified; release withheld and historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-11-49535-49539-sports-qa.md).
+
+## 2026-12-11 — Sports stories #49535–49539 publication (supplemental prevention reference)
+
+- Five published with explicit multimedia exceptions; five signed-out HTTP 200, ten responsive geometry checks passed, 40 loaded image observations, 20 observed embed frames. Four NBA tables scroll within containers. Playback, social interaction, spoken language and platform diversity uncertified. Three identical final archives verified; historical counts unchanged.
+- [Evidence and prevention rule](incidents/2026-12-11-49535-49539-sports-publication.md).
