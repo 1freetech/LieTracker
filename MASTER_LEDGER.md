@@ -3021,3 +3021,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - Seven user-authorized publications, seven fresh public HTTP 200 checks, seven visually inspected relevant single-mark WebP covers, three byte-identical final archives. Playback and other functional exceptions retained; additional browser QA not yet verified. Canonical rotation unchanged. Historical counts unchanged.
 - [Evidence and prevention rule](incidents/2026-12-12-49850-49856-publication-qa.md).
+
+
+## 2026-12-12 — Technology posts #49850–49856 public browser verification resolved (supplemental prevention reference)
+
+- Independent Chromium run 48974471600: seven public HTTP 200, 14 responsive geometry checks with zero horizontal overflow, 28 loaded image and 22 iframe observations. Three final archives updated; playback/audio and full visual inspection remain uncertified. Historical counts unchanged.
+- [Evidence and limitations](incidents/2026-12-12-49850-49856-publication-qa.md).
