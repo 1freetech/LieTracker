@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-12",
+  "scope": "WordPress published search Lawrence Systems; 46 search hits, 23 matching decommissioned tour captions; separate potential variant #50804 requires media identity check",
+  "errors": [
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51925",
+      "post_id": 51925,
+      "subject": "Digital Realty Jakarta",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51924",
+      "post_id": 51924,
+      "subject": "Reech Vietnam",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51923",
+      "post_id": 51923,
+      "subject": "Z Squared Arkansas",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51892",
+      "post_id": 51892,
+      "subject": "Digital Realty Neuss",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51891",
+      "post_id": 51891,
+      "subject": "Meta El Paso gas plant",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "replacement_saved_readback_verified_playback_pending",
+      "replacement": "https://www.youtube.com/watch?v=-q9TkS3jxyM"
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51805",
+      "post_id": 51805,
+      "subject": "AIIM Vantage Johannesburg",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51804",
+      "post_id": 51804,
+      "subject": "Power Upp Texas",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51803",
+      "post_id": 51803,
+      "subject": "Fortitude Zcash",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51763",
+      "post_id": 51763,
+      "subject": "Numerios Lambda Kansas City",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51761",
+      "post_id": 51761,
+      "subject": "Amazon Comanche Peak",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51759",
+      "post_id": 51759,
+      "subject": "Dynasty Digital Ethiopia",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51723",
+      "post_id": 51723,
+      "subject": "DayOne Portugal",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51722",
+      "post_id": 51722,
+      "subject": "Rowan Texas",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51721",
+      "post_id": 51721,
+      "subject": "Salomon Brothers mining conversion",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51674",
+      "post_id": 51674,
+      "subject": "Nscale Norway",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51673",
+      "post_id": 51673,
+      "subject": "CapitaLand Osaka",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51626",
+      "post_id": 51626,
+      "subject": "EverWind Hypertec Canada",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51625",
+      "post_id": 51625,
+      "subject": "Applied Digital Louisiana",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "replacement_saved_readback_verified_playback_pending",
+      "replacement": "https://www.youtube.com/watch?v=ZyGVM1eSbyA"
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51555",
+      "post_id": 51555,
+      "subject": "Digital Realty Malaysia",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51554",
+      "post_id": 51554,
+      "subject": "CoreWeave Florida",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51553",
+      "post_id": 51553,
+      "subject": "TeraWulf Kentucky",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51428",
+      "post_id": 51428,
+      "subject": "Resolven Telangana",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    },
+    {
+      "error_id": "BV-DUPVIDEO-20261212-51427",
+      "post_id": 51427,
+      "subject": "Sea Singapore",
+      "error": "Repeated Lawrence Systems decommissioned data center tour used as unrelated generic news footage",
+      "severity": "editorial_qa_failure",
+      "status": "open",
+      "replacement": null
+    }
+  ],
+  "notes": "Two replacements confirmed by WordPress edit-context readback; independent public browser and actual playback not verified. Other entries open; no claim of full sitewide sweep."
+}
