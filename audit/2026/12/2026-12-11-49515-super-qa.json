@@ -1,0 +1,58 @@
+{
+  "id": 49515,
+  "date": "2026-12-11",
+  "qa": {
+    "status": "publish",
+    "http": 200,
+    "visibility": "public",
+    "canonical": "https://bitcoinversus.tech/2026/12/11/neo-battery-agricultural-drone-pack-offtake-december-2026/",
+    "missingAlt": 0,
+    "shots": [
+      {
+        "viewport_width": 390,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F11%2Fneo-battery-agricultural-drone-pack-offtake-december-2026%2F?vpw=390&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      },
+      {
+        "viewport_width": 1440,
+        "result": {
+          "mshots_url": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fbitcoinversus.tech%2F2026%2F12%2F11%2Fneo-battery-agricultural-drone-pack-offtake-december-2026%2F?vpw=1440&vph=4500&w=1200&requeue=true",
+          "capture_shows": "site",
+          "site_visibility": "public",
+          "status": "ready"
+        }
+      }
+    ],
+    "verified": "Original company release, no duplicates found, 594 words, four internal links HTTP 200, distinct credited WebP images with cover 1200x630, DJI video indexed, replacement Reddit discussion indexed, all 100 SmartChart format names reviewed; no table; comparison retained in prose.",
+    "limitations": [
+      "Actual playback and embedded social render not verified",
+      "Screenshot pixels and exact watermark not inspected",
+      "Reused contextual image assets"
+    ],
+    "rotation": "Not advanced; full functional QA remains unverified"
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "02b5f273c69b4dcd63caf74f2171faeb369c130b",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/49515-neo-battery-agricultural-drone-pack-offtake.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "347788cef6e48a52777da727424db1f785f34629",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/49515-neo-battery-agricultural-drone-pack-offtake.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "f22923bc754afc60eaeda29e3055eded3be973a8",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/49515-neo-battery-agricultural-drone-pack-offtake.md"
+    }
+  ]
+}
