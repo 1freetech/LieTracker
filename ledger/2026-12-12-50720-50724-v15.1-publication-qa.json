@@ -5,7 +5,7 @@
     50720,
     50724
   ],
-  "status": "PUBLISHED — EXCEPTIONS OPEN",
+  "status": "PUBLISHED — PUBLIC ACCESS AND PLAYBACK VERIFIED; RESIDUAL VISUAL AND LANGUAGE CHECKS OPEN",
   "authorization": "Explicit authorization to publish with previously disclosed functional QA exceptions.",
   "verified": {
     "wordpress_publish_readback": true,
@@ -32,19 +32,22 @@
       "claim": "Featured images attached with canonical asset metadata.",
       "observed": "Single-watermark count not independently visually inspected.",
       "status": "partially resolved",
-      "correction": "Inspect rendered image pixels and count watermarks."
+      "correction": "Inspect rendered image pixels and count watermarks.",
+      "resolution": "Exact canonical watermark and one same-size template match per retained image; differently scaled duplicates not independently ruled out."
     },
     {
       "claim": "Video blocks present.",
       "observed": "Embedded playback and English audio not independently confirmed.",
       "status": "partially resolved",
-      "correction": "Test actual playback and audio."
+      "correction": "Test actual playback and audio.",
+      "resolution": "Both native video players advanced with decoded audio on both viewport sizes; NASA spoken language not independently listened to."
     },
     {
       "claim": "Saved multimedia formatting corrected.",
       "observed": "Desktop and mobile rendering not independently inspected.",
       "status": "partially resolved",
-      "correction": "Test both viewport sizes."
+      "correction": "Test both viewport sizes.",
+      "resolution": "Both viewports passed width and image loading checks; detailed visual inspection not performed."
     }
   ],
   "rotation": "No sequential cursor assigned; preserve existing cursors.",
@@ -62,14 +65,30 @@
     "watermark": "Full-frame same-size template scan: one exact match on each retained cover and contextual photo; differently scaled duplicates or visual inspection not confirmed.",
     "video": {
       "50720": "Native NASA player advanced on both viewports in 48983729287; audio decoded, spoken language not independently listened to.",
-      "50724": "Original YouTube player failed at zero seconds. Replaced with native DOE public-domain video; English transcript sourced; retest 48984455760 pending."
+      "50724": "Replacement native DOE video passed real playback and audio decoding on both viewports; English transcript available."
     },
     "rotation": "Random supplemental; no eligible sequential cursor assigned.",
     "archives": {
-      "Bitcoinversus.tech": "0f2bf330a8e8cf28c4660beac36cda8bbc56190f",
-      "techcert": "8f618140413b7ed4a9f8ae05c5000c623d2165da",
-      "opencert.tech": "1a5609f05cce671edddec5d7f454bcd50756f66d"
+      "Bitcoinversus.tech": "0354726c3d2c1fd4603e3049e5414cada6789063",
+      "techcert": "c7fdfd4a4ff45587fc3edfdb4ebbbd3e2939abb1",
+      "opencert.tech": "908ad4bbe72244801049e9f22fcdd474f8fd87e3"
     },
-    "archive_exact_readback": true
+    "archive_exact_readback": true,
+    "final": {
+      "run": 48984455760,
+      "job": 150664598696,
+      "both_posts_http": 200,
+      "viewports": [
+        390,
+        1280
+      ],
+      "native_video_playback": true,
+      "audio_decoding": true,
+      "retained_images_loaded": true,
+      "internal_links_each": 4,
+      "canonical_exact": true,
+      "template_matches_per_asset": 1,
+      "no_horizontal_overflow": true
+    }
   }
 }
