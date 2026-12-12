@@ -1,25 +1,63 @@
 {
   "date": "2026-12-11",
-  "id": 47973,
-  "status": "draft",
-  "featured": 48334,
-  "words": 634,
-  "internalLinks": 4,
-  "images": [
-    49325
+  "post": 47973,
+  "status": "publish",
+  "qa": {
+    "public_http": 200,
+    "public_access": "signed-out WordPress rendered page",
+    "canonical": "https://bitcoinversus.tech/2026/12/11/dream-cubed-minecraft-block-resolution-generation-neurips-december-2026/",
+    "desktop_and_mobile_capture": "ready, actual pixels not inspected",
+    "smartchart": "100 entries reviewed from atlas/data-rendered/manifest.json; no table; qualitative article retained",
+    "unverified": [
+      "Actual YouTube playback and X embed render; oEmbed endpoints inaccessible",
+      "Exact watermark visual inspection and screenshot pixel inspection"
+    ],
+    "structural": "one designated featured cover, separate photo, distributed YouTube and X embeds, four internal links"
+  },
+  "archives": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "54d77dcf54cb05c449b64ee043be5e0650c031e3",
+      "exact": true,
+      "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/47973-dream-cubed-minecraft-block-resolution-generation.md"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "b83f2a53299359ca580e17270fc6daea8ebe3962",
+      "exact": true,
+      "url": "https://github.com/1freetech/techcert/blob/main/archive/2026/12/47973-dream-cubed-minecraft-block-resolution-generation.md"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "cf46e6af7400fc3e735b44e7f717954b869da517",
+      "exact": true,
+      "url": "https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/47973-dream-cubed-minecraft-block-resolution-generation.md"
+    }
   ],
-  "embeds": [
-    "https://www.youtube.com/watch?v=CSa5O6knuwI",
-    "https://twitter.com/SakanaAILabs/status/2129364448033001488"
-  ],
-  "noTable": true,
-  "linkedinEmbed": false,
-  "publication": "Held in draft because requested QA-before-publication gate was not satisfied.",
-  "verified": [
-    "Primary research, secondary report, original social announcement via indexed mirror, replacement YouTube metadata, duplicate search, cover and separate photo metadata, structural readback."
-  ],
-  "unverified": [
-    "Live embedded playback and X render; mobile and desktop preview inspection; exact visual watermark; review of full 100-format SmartChart catalogue."
-  ],
-  "rotation": "Not advanced"
+  "rotation": "Not advanced; functional verification remains incomplete",
+  "previous_audit": {
+    "date": "2026-12-11",
+    "id": 47973,
+    "status": "draft",
+    "featured": 48334,
+    "words": 634,
+    "internalLinks": 4,
+    "images": [
+      49325
+    ],
+    "embeds": [
+      "https://www.youtube.com/watch?v=CSa5O6knuwI",
+      "https://twitter.com/SakanaAILabs/status/2129364448033001488"
+    ],
+    "noTable": true,
+    "linkedinEmbed": false,
+    "publication": "Held in draft because requested QA-before-publication gate was not satisfied.",
+    "verified": [
+      "Primary research, secondary report, original social announcement via indexed mirror, replacement YouTube metadata, duplicate search, cover and separate photo metadata, structural readback."
+    ],
+    "unverified": [
+      "Live embedded playback and X render; mobile and desktop preview inspection; exact visual watermark; review of full 100-format SmartChart catalogue."
+    ],
+    "rotation": "Not advanced"
+  }
 }
