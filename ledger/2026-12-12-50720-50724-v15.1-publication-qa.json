@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "version": "15.1 FULL",
+  "post_ids": [
+    50720,
+    50724
+  ],
+  "status": "PUBLISHED — EXCEPTIONS OPEN",
+  "authorization": "Explicit authorization to publish with previously disclosed functional QA exceptions.",
+  "verified": {
+    "wordpress_publish_readback": true,
+    "featured_media": {
+      "50720": 50749,
+      "50724": 50753
+    },
+    "archive_commits": {
+      "Bitcoinversus.tech": "410c9426f1ba8c7586a0f21b5c11803d66288fc0",
+      "techcert": "2e06b4be03717b19b8a93fdf903826c61ce03e16",
+      "opencert.tech": "9d119b5a8e2c41ce389fa6afc4ad3f542b0d79a2"
+    },
+    "archive_exact_readback": true
+  },
+  "discrepancies": [
+    {
+      "claim": "No full Super QA or independent public access claim made.",
+      "observed": "Independent retrieval failed: web tool inaccessible; direct curl DNS resolution failure. WordPress readback succeeded.",
+      "status": "open",
+      "correction": "Retry independent HTTP and browser rendering checks; do not infer site outage."
+    },
+    {
+      "claim": "Featured images attached with canonical asset metadata.",
+      "observed": "Single-watermark count not independently visually inspected.",
+      "status": "open",
+      "correction": "Inspect rendered image pixels and count watermarks."
+    },
+    {
+      "claim": "Video blocks present.",
+      "observed": "Embedded playback and English audio not independently confirmed.",
+      "status": "open",
+      "correction": "Test actual playback and audio."
+    },
+    {
+      "claim": "Saved multimedia formatting corrected.",
+      "observed": "Desktop and mobile rendering not independently inspected.",
+      "status": "open",
+      "correction": "Test both viewport sizes."
+    }
+  ],
+  "rotation": "Not advanced pending independent public accessibility verification.",
+  "regression_prevention": "Distinguish publish response, authenticated readback, unauthenticated public retrieval and interactive visual/playback tests; never mark a disclosed exception resolved without evidence."
+}
