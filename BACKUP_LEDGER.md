@@ -2922,3 +2922,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 ### Retest: #49433–49436
 
 Run 48912401324 completed: nine hosted SHA-256 matches, eight responsive viewport checks with no overflow, eighteen loaded image observations; four YouTube playback tests stayed at zero seconds. Three matching browser-QA archives saved. Full certification remains withheld; historical counts unchanged.
+
+
+## 2026-12-11 — Technology publication #47970–47974 (supplemental prevention reference)
+
+- Five published posts; signed-out HTTP 200, matching canonical URLs and no missing image alt attributes. #47973 briefly returned draft during archive preparation and was republished and verified. Three identical final-source archives read back. Playback, spoken language, watermark pixels, device layout and Ciena chart remain unverified or incomplete; full QA certification withheld. Prior unsupported citations corrected in evidence record.
+- [Evidence and prevention rule](incidents/2026-12-11-47970-47974-publication.md). Historical counts unchanged.
