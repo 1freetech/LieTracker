@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    49201,
+    49204,
+    49313,
+    49314,
+    49315,
+    49316,
+    49317
+  ],
+  "status": "Published with explicitly authorized functional QA exceptions",
+  "verification": "Seven separate signed-out server HTTP 200; all canonical URLs match; zero missing alt attributes; all seven replacement topic-cover OG metadata verified",
+  "archives": {
+    "publicationBlob": "c741bd0099530eaa2acab0de575d5a5401405245",
+    "publicationExactAcrossThree": true,
+    "cursorRecords": [
+      {
+        "repo": "1freetech/Bitcoinversus.tech",
+        "commit": "4ad0694695c8fec3decf50edff04d4b5182b0eba",
+        "exact": true,
+        "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/archives/2026/12/2026-12-12-49201-49317-seven-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/techcert",
+        "commit": "5e1dcf6b30dd4646bf711edcc78755b24bb7caae",
+        "exact": true,
+        "url": "https://github.com/1freetech/techcert/blob/main/editorial/archives/2026/12/2026-12-12-49201-49317-seven-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/opencert.tech",
+        "commit": "14e137b85dce56b85b5da99566d41a3c38db4417",
+        "exact": true,
+        "url": "https://github.com/1freetech/opencert.tech/blob/main/editorial/archives/2026/12/2026-12-12-49201-49317-seven-cursor-advance-v14.9.json"
+      }
+    ]
+  },
+  "cursorDelta": {
+    "OSPHP": {
+      "lastPublished": 15,
+      "next": 16,
+      "post": 49201
+    },
+    "OSSQL": {
+      "lastPublished": 15,
+      "next": 16,
+      "post": 49204
+    },
+    "OSHRE": {
+      "lastPublished": 16,
+      "next": 17,
+      "post": 49313
+    },
+    "OSBash": {
+      "lastPublished": 15,
+      "next": 16,
+      "post": 49314
+    },
+    "OSRust": {
+      "lastPublished": 16,
+      "next": 17,
+      "post": 49315
+    },
+    "OSNEC": {
+      "lastPublished": 18,
+      "next": 19,
+      "post": 49316
+    },
+    "OSJavaScript": {
+      "lastPublished": 14,
+      "next": 15,
+      "post": 49317
+    }
+  },
+  "open": [
+    "Actual video playback, English audio and social rendering not certified; prior test error 153 and Reddit 403",
+    "Public responsive device-level browser rendering not verified",
+    "Full v14.9 master and central registry not recovered; batch delta recorded, not central ledger overwrite",
+    "Prior contextual photo credits inherited; Rust prior archived runtime only"
+  ]
+}
