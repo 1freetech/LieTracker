@@ -3175,3 +3175,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Rubin Observatory #51585 final publication
 
 - [Final publication verification](incidents/2026-12-12-51585-rubin-final-publication.md): independently verified public HTTP 200, matching canonical URL, exact hosted cover watermark and advancing direct publisher video on desktop/mobile fixtures. Identical final archives in all three publication repositories. Editor authorized remaining ceremony playback/audio and full article visual QA exceptions. Historical consolidated counts unchanged.
+
+
+### 2026-12-12 — Five formal lessons #51643–51648 completed
+
+- [Original covers and final QA evidence](incidents/2026-12-12-51643-51648-formal-lessons-original-covers-final.md): all five published, original covers and native tests verified, 10 live playback checks, 40 content-link checks, three matching publication archives, both formal registries advanced to OSLTC.011. Reddit share HTTP 403 and no manual listening/pixel inspection disclosed. Historical totals unchanged.
