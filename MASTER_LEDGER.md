@@ -2905,3 +2905,9 @@ See [dated audit](incidents/2026-12-03-seven-hour-0958.md).
 
 - Five live stories, thirteen hosted asset SHA-256 matches, ten viewport checks, 26/26 image observations; Albania social repaired. Actual playback timed out; remaining functional checks not certified. Three final archives exact; coverage 111/195.
 - [Evidence and prevention rule](incidents/2026-12-11-country-49145-49149-publication.md). Historical counts unchanged.
+
+
+## 2026-12-11 — Technology drafts #49433–49436 (supplemental prevention reference)
+
+- Four original drafts with separated photo and video blocks, four internal links each and no LinkedIn embeds. All remain drafts without canonical featured covers; social embeds and functional/device QA incomplete. Three identical draft checkpoints verified, no publication or cursor advance.
+- [Evidence and prevention rule](incidents/2026-12-11-49433-49436-draft-qa.md). Historical counts unchanged.
