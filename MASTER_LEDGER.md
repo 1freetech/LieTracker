@@ -3130,3 +3130,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ### 2026-12-12 — programming lessons 50965–50969 preflight
 - Five runtime checks passed; ten images and twenty links returned HTTP 200. Four of ten fixture playback checks passed. Three player failures and a C# mobile overflow block publication; C# caption corrected, retest required. No cursor advance. See [incident](incidents/2026-12-12-50965-50969-programming-preflight.md).
+
+
+### 2026-12-12 — Sports lead X embeds rendered as raw URLs
+
+- [Verified sports embed regression and prevention rule](incidents/2026-12-12-sports-x-embed-raw-fallback.md): 28 plain X links across seven sports stories were replaced by attributed previews without changing original post identities. The first ranked sections now follow the opening. Preview display is distinct from verified playback. Recorded as a technical defect, not an unsupported false-claim classification. Historical consolidated counts unchanged.
