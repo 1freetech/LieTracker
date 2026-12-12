@@ -3205,3 +3205,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52024–52026 final publication
 
 - [Final publication and prevention evidence](incidents/2026-12-12-v15.3-52024-52025-52026-final-publication.md): three posts published with explicit QA exceptions; separate WordPress view readback passed, external web retrieval unsuccessful; identical final archives in three repositories. Formal cursors unchanged. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52090–52092 draft checkpoint
+
+- [Draft checkpoint and prevention evidence](incidents/2026-12-12-v15.3-52090-52091-52092-draft-checkpoint.md): unrelated cover outputs rejected, previously used drone photo excluded, three distinct licensed fallback covers attached; canonical formatting and functional QA outstanding. Three identical draft snapshots; no publication or formal cursor advance. Historical totals unchanged.
