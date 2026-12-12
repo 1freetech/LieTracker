@@ -3215,3 +3215,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52090–52092 final publication
 
 - [Final publication and prevention evidence](incidents/2026-12-12-v15.3-52090-52091-52092-final-publication.md): three posts published with explicit QA exceptions; separate WordPress view readback passed, external URL retrieval unsuccessful; identical final archives verified across three repositories. Formal cursors unchanged. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52225–52227 canonical cover checkpoint
+
+- [Canonical cover recovery and QA evidence](incidents/2026-12-12-v15.3-52225-52226-52227-canonical-cover-checkpoint.md): three licensed source images rendered with canonical watermark at 1200×630 WebP, attached and read back; independent functional QA still in progress at checkpoint. Three matching draft snapshots; no formal cursor advance. Historical totals unchanged.
