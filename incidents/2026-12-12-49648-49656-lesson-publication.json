@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    49648,
+    49650,
+    49652,
+    49654,
+    49656
+  ],
+  "status": "Published with explicit user-authorized functional QA exceptions",
+  "verification": "Five signed-out server HTTP 200, canonical URLs matched, zero missing image alt; separate WordPress published readback",
+  "archive": {
+    "path": "editorial/archives/2026/12/2026-12-12-49648-49656-cursor-advance-v14.9.json",
+    "publicationArchive": "editorial/archives/2026/12/2026-12-12-49648-49656-published-lessons-v14.9.json",
+    "identicalBlob": "11b790815d8a505cd556f132726da4b60ededec6",
+    "repos": [
+      {
+        "repo": "1freetech/Bitcoinversus.tech",
+        "commit": "540fab6d55f7096437379f3a81d59fecd6d5a436",
+        "exact": true,
+        "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/archives/2026/12/2026-12-12-49648-49656-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/techcert",
+        "commit": "d874d5c2362d528bea4fc8493a160e9a40856521",
+        "exact": true,
+        "url": "https://github.com/1freetech/techcert/blob/main/editorial/archives/2026/12/2026-12-12-49648-49656-cursor-advance-v14.9.json"
+      },
+      {
+        "repo": "1freetech/opencert.tech",
+        "commit": "d49f681e714d5ce147acad7eb3c9749420642a2d",
+        "exact": true,
+        "url": "https://github.com/1freetech/opencert.tech/blob/main/editorial/archives/2026/12/2026-12-12-49648-49656-cursor-advance-v14.9.json"
+      }
+    ]
+  },
+  "cursorDelta": {
+    "OSJava": {
+      "lastPublished": 18,
+      "next": 19,
+      "post": 49648
+    },
+    "OSGo": {
+      "lastPublished": 14,
+      "next": 15,
+      "post": 49650
+    },
+    "OSChefInfra": {
+      "lastPublished": 10,
+      "next": 11,
+      "post": 49652
+    },
+    "OSFOTC": {
+      "lastPublished": 26,
+      "next": 27,
+      "post": 49654
+    },
+    "Linux": {
+      "lastPublished": 79,
+      "next": 80,
+      "post": 49656
+    }
+  },
+  "open": [
+    "Actual video playback, English audio and social embed rendering",
+    "Native Chef convergence and physical OTDR not tested",
+    "Device-level responsive visual QA",
+    "Exact v14.9 master not recovered; contextual photos reused",
+    "Central master/backup ledger reconciliation; delta archived without overwriting conflicting ledgers",
+    "Public server summary shows one empty link for 49648 and generic gallery/share links on all five; origin not diagnosed"
+  ]
+}
