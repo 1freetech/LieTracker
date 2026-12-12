@@ -3185,3 +3185,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Formal lesson batch #51784–51790 partial publication
 
 - [Cover generation blockers and verified leadership lesson](incidents/2026-12-12-51784-51790-formal-lessons-cover-blockers.md): one published verified, four drafts held, native samples 4/4, fixture playback 10/10, partial archives identical across three repositories; both registries next OSNTC.060. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation original cover recovery
+
+- [Recovery and prevention evidence](incidents/2026-12-12-v15.3-51869-51871-51873-cover-recovery.md): three original covers attached, missing battery cover corrected, unconfirmed video replaced; exact hosted WebP, watermark and playback QA remain unverified or failed. Three identical draft snapshots; no publications or formal cursor advancement. Historical totals unchanged.
