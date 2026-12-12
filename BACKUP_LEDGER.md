@@ -3111,3 +3111,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — Country retest #50671, #50804, #50805 (supplemental prevention reference)
 
 - [Retest evidence](incidents/2026-12-12-country-50671-50804-50805-v151-retest.md): QA job logs unavailable; Moldova published status read back, Malawi and Bosnia drafts; three identical retest checkpoints verified. Public and playback verification incomplete; no cursor advance. Historical counts unchanged.
+
+
+### 2026-12-12 — #50671, #50720, #50722 Super QA recovery
+
+- [Independent recovery evidence](incidents/2026-12-12-50671-50720-50722-superqa-recovery.md): 3/3 public HTTP 200; 6/6 viewport/playback checks; 6/6 exact watermark checks; 12/12 internal links; all final archives synchronized. IDC official publisher player retest #48984771044 passed. Manual listening/social interaction not certified. Formal rotation and historical counts unchanged.
