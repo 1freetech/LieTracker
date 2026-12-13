@@ -3300,3 +3300,6 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.4 #52564 functional QA
 
 - [QA evidence](incidents/2026-12-13-v15.4-52564-functional-qa.md): 0/4 advancing video tests; hosted cover exact byte and watermark equality; three matching draft checkpoints; alternate official source retest not yet verified. No publication or cursor advancement. Historical totals unchanged.
+
+
+- 2026-12-13 primary five recovery: [independent live QA and outstanding video exceptions](incidents/2026-12-13-primary-five-superqa-recovery.md). Five published; three native playback verified; SOAR and vLLM video exceptions remain; primary publication cursor #6.
