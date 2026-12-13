@@ -3653,3 +3653,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.7 primary descending reconciliation
 
 - [Evidence](incidents/2026-12-13-v15.7-primary-descending-reconciliation.md): eleven intervening existing publications independently verified HTTP 200 and canonical matches, three identical reconciliation archives; canonical ledger restored 32 categories and corrected next cursor to #27. Historical exceptions and incident totals unchanged; no new publication or full Super QA inferred.
+
+
+### 2026-12-13 — v15.7 draft #53579 FPGA Super QA
+
+- [Evidence](incidents/2026-12-13-v15.7-53579-super-qa.md): 2/2 hosted photographic WebP hashes and 4/4 internal links verified; eight player tests returned zero advancement, remaining functional/visual QA not certified. Three identical draft checkpoints. Publication and #27 cursor held; historical totals unchanged. Apply LT-0150.
