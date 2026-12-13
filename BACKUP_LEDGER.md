@@ -3624,3 +3624,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five sports rankings #53468–53472 final publication
 
 - [Final publication audit](incidents/2026-12-13-53468-53472-sports-ranking-final-publication.md): all five published with explicit playback and watermark exceptions; signed-out HTTP 200 and canonical URLs 5/5, sixteen distinct player-specific X embeds saved; actual playback and full visual QA not certified. Fifteen final article archive copies read back with matching per-article Git blob hashes across all three repositories. Historical counts unchanged; central rotation cursor unchanged/unverified. Apply LT-0150.
+
+
+### 2026-12-13 — No-cost multimedia retest #53486, #53487, #53489
+
+- [Retest audit](incidents/2026-12-13-v15.6-53486-53487-53489-no-cost-multimedia-retest.md): corrected initial workflow iteration error; canonical watermark retrieved, 0/6 photographs downloaded (HTTP 429), 0/12 functional video tests verified. Three exact draft QA checkpoints synchronized; no publication or rotation change. Historical totals unchanged; apply LT-0150.
