@@ -3437,3 +3437,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52868 and #52869 scientific biographies draft QA
 
 - [Draft checkpoint](incidents/2026-12-13-v15.5-52868-52869-turing-von-neumann-checkpoint.md): Turing and von Neumann drafted, four authentic photographs generated and uploaded with canonical watermark checks, no redundant body social rows, three exact draft archive readbacks. Functional QA outstanding; no publication or cursor advancement. Historical totals unchanged.
+
+### 2026-12-13 — v15.4 five infrastructure drafts #52833–52838
+
+- [Batch QA evidence](incidents/2026-12-13-v15.4-52833-52838-infrastructure-batch-qa.md): five hosted cover hashes and watermark patches verified; 0/10 advancing video tests; five drafts and three synchronized checkpoint archives. No publication or formal cursor advancement. Historical totals unchanged.
