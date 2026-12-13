@@ -3291,3 +3291,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.3 random rotation #52433–52434 final publication
 
 - [Publication and link-repair evidence](incidents/2026-12-13-v15.3-52433-52434-final-publication.md): both published at editor direction, independent HTTP 200/canonical URL/hosted cover hashes verified 2/2, one broken link corrected and retested HTTP 200; three identical final archives. Playback and responsive QA outstanding. Formal cursors unchanged. Historical totals unchanged.
+
+
+### 2026-12-13 — Primary rotation #11–#7 final publication
+
+- [Final evidence and exceptions](incidents/2026-12-13-primary-five-final-publication.md): five published, independent HTTP/canonical and exact unique covers confirmed; three exact archives; cursor #6; outstanding media limitations explicitly disclosed. Historical totals unchanged.
