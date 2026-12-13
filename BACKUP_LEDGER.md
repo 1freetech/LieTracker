@@ -3428,3 +3428,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Seven news drafts #52781–52789 Super QA checkpoint
 
 - [QA evidence and release hold](incidents/2026-12-13-v15.5-52781-52789-super-qa.md): 7/7 hosted covers match, 17/17 distinct internal URLs HTTP 200, 1/7 advancing video players, seven prohibited-word occurrences corrected, three identical draft checkpoints. Mandatory multimedia, visual and full duplicate QA remain open; no publication, no final archive, cursor unchanged. Historical totals unchanged.
+
+### 2026-12-13 — v15.5 Bitcoin and cryptocurrency #52857/#52860 draft checkpoint
+
+- [QA and deduplication evidence](incidents/2026-12-13-v15.5-bitcoin-crypto-52857-52860-checkpoint.md): two original drafts, 0/4 video fixtures advancing, duplicate Bitcoin cover rejected, XRP cover assigned, three exact draft checkpoints. Publication held; historical totals unchanged.
