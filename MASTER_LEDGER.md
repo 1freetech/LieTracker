@@ -3749,3 +3749,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - Render run [49173704420](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49173704420): 1200×630 WebP, one exact canonical watermark at (16,554), distinct from old collision and body image; SHA-256 04938d3da481bc160e5eb0ad5e294738990a8942a0aacddf5467db7e843af0ab.
 - Published #53849. Independent public run [49173804888](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49173804888) confirmed article and new cover HTTP 200, correct title and OG cover, new hosted image hash matches, correct contextual caption, old cover absent, four internal links present and HTTP 200. All five university posts now published. Earlier four public readbacks and authorized playback/audio, social multimedia and responsive visual QA exceptions remain outstanding; social sharing not confirmed.
 - All three archive blobs synchronized: b2b2b3843d2098b99bb058d0c57d85249299d63e. Primary #14 preserved; no cursor mutation. Status: MIT cover collision closed; publication independently verified.
+
+
+### 2026-12-13 — v15.9 five-lesson Super QA retest
+
+- [Evidence](incidents/2026-12-13-v15.9-five-lesson-super-qa-retest.md): 5/5 exact draft readback and cover metadata, 15 distinct video URLs, three fresh local programming labs passed; DNS blocked browser access, actual video/audio and social interaction, responsive rendering and exhaustive cover uniqueness not certified. All five held, no final archive or cursor write; historical incident totals unchanged. Apply LT-0150.
