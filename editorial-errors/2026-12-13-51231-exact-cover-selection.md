@@ -1,0 +1,3 @@
+# Editorial error: incorrect cover selection (repeat)
+Post 51231 — Top 7 Greatest Point Guards of All Time. 2026-12-13.
+User rejected media 52619 and supplied the exact desired photograph of LeBron James dribbling in white Lakers #23. Previous replacement failed to match the user's intended image. Corrective action: use exact supplied file, not a substitute or generated rendition. Verify attribution independently; never invent photographer or license. Verify final featured media ID and visually compare against user's reference. Preserve article content. Wikimedia Commons remains primary for future sports photo discovery.
