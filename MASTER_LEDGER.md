@@ -3474,3 +3474,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Proof of Work #52853 final publication
 
 - [Final publication evidence](incidents/2026-12-13-v15.5-52853-proof-of-work-final-publication.md): editor-authorized exceptions; signed-out HTTP 200 and matching canonical, both hosted image hashes match, four internal links HTTP 200, public HTML social rows 1+1. Playback/social interaction blocked and responsive visual inspection not certified. Six matching final archive files verified across three repositories. No rotation advancement; historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 seven news drafts #52963–52969
+
+- [Draft checkpoint and QA limits](incidents/2026-12-13-v15.5-52963-52969-seven-news-checkpoint.md): seven original written drafts, targeted duplicate screening, four contextual links each, three exact draft checkpoints. Missing covers and multimedia hard gates prevent publication; no final archives or formal cursor changes. Historical totals unchanged.
