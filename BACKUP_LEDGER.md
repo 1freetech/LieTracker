@@ -3260,3 +3260,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — PDF rotation #52368–52369 draft preflight
 
 - [PDF compression recovery and QA evidence](incidents/2026-12-12-pdf-slots-20-21-52368-52369-preflight.md): two drafts, mobile PDF fixture scrolling and native video fixture playback passed; actual Reddit rendering blocked. Three identical draft archives. Formal cursor held at slot 20. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52341–52342 final publication
+
+- [Final publication and independent HTTP evidence](incidents/2026-12-12-v15.3-52341-52342-final-publication.md): both published with explicit QA exceptions; independent public HTTP 200, canonical URLs and hosted cover hashes verified 2/2; three identical final archives. Functional playback remains an authorized exception. Formal cursors unchanged. Historical totals unchanged.
