@@ -8,7 +8,7 @@
       "post": 51460,
       "defect": "Missing featured cover, scoring progression and native X video in original draft",
       "actual": "Uploaded 52466 cover and 52467 scoring chart; inserted CBS Sports Luter and Army Football Bousum X embeds",
-      "status": "repaired in draft; hosted pixel and X playback retest pending",
+      "status": "repaired; hosted assets exact pixel and both native X standalone playback tests passed",
       "evidence": "Official Army box score; DVIDS 10154767; X 2131846876219502999 and 2131886224553959545",
       "preventive_rule": "47C and 47E; hold sports recaps until verified"
     },
@@ -16,14 +16,14 @@
       "post": 51460,
       "defect": "Supplemental video playback not established",
       "actual": "CBS and Navy YouTube oEmbed 200, playback time 0 and readyState 0",
-      "status": "blocked, not proof that public users cannot play",
+      "status": "resolved by removing unverified supplemental embeds (Navy video retained only as source hyperlink)",
       "preventive_rule": "47H; actual time progression required"
     },
     {
       "post": 52289,
       "defect": "Hosted cover canonical watermark exact-pixel test false",
       "actual": "Media 52287, 1200x630 WebP; replacement public-domain still workflow initiated",
-      "status": "open",
+      "status": "open; alternate image HTTP 429; further repair initiated",
       "preventive_rule": "47C/47D; inspect pixel placement, never overlay blindly"
     },
     {
@@ -37,17 +37,38 @@
       "post": 52289,
       "defect": "BFI YouTube playback not established",
       "actual": "Qei4I0Vun-I oEmbed 200, currentTime 0, readyState 0",
-      "status": "blocked; retest initiated",
+      "status": "blocked after targeted retest",
       "preventive_rule": "47H"
     },
     {
       "post": 50787,
       "defect": "Xbox official trailer playback not established",
       "actual": "1pM1-WsXtVs oEmbed 200, currentTime 0, readyState 0; cover canonical exact pixel passed",
-      "status": "blocked; retest initiated",
+      "status": "blocked after targeted retest; official HLS candidates identified but not mapped to exact trailer",
       "preventive_rule": "47A and 47H"
     }
   ],
   "retest_commit": "aec22b2645147e0669c8d1caf3dc4b4e46834fc1",
-  "publication": "none; no rotation movement"
+  "publication": {
+    "sports": "WordPress published #51460; independent public verification pending",
+    "culture": "draft",
+    "gaming": "draft",
+    "rotation": "held",
+    "next_run": 49099318651,
+    "job": 151033556650
+  },
+  "retest": {
+    "run": 49099094618,
+    "job": 151032852823,
+    "conclusion": "success at job level",
+    "evidence": {
+      "sports_cover": "exact canonical pixels and hash passed",
+      "sports_chart": "exact canonical pixels and hash passed",
+      "X_Luter": "0.021866 to 4.001083, readyState 4",
+      "X_Bousum": "0.017908 to 3.994421, readyState 4",
+      "culture": "Wikimedia asset HTTP 429",
+      "BFI": "play control timeout",
+      "Xbox": "play control timeout"
+    }
+  }
 }
