@@ -3424,3 +3424,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52764 final NFL running backs publication
 
 - [Final publication evidence](incidents/2026-12-13-52764-final-publication.md): editor-authorized playback and responsive QA exceptions; signed-out HTTP 200, canonical URL, seven rank headings and X references, exact hosted cover hash and watermark confirmed. Three identical final archives; outstanding playback for three players, responsive inspection and exhaustive cover uniqueness comparison not certified. Rotation and historical totals unchanged.
+
+### 2026-12-13 — Seven news drafts #52781–52789 Super QA checkpoint
+
+- [QA evidence and release hold](incidents/2026-12-13-v15.5-52781-52789-super-qa.md): 7/7 hosted covers match, 17/17 distinct internal URLs HTTP 200, 1/7 advancing video players, seven prohibited-word occurrences corrected, three identical draft checkpoints. Mandatory multimedia, visual and full duplicate QA remain open; no publication, no final archive, cursor unchanged. Historical totals unchanged.
