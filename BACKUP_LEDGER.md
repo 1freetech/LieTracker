@@ -3332,3 +3332,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.4 #52711 live multimedia repair
 
 - [Repair evidence](incidents/2026-12-13-v15.4-52711-multimedia-repair.md): old YouTube embeds removed; official NVIDIA native video advanced and decoded audio/video, Bluesky and contextual photograph rendered at mobile and desktop sizes. Public HTTP 200; corrected responsive geometry and no old embeds verified at both widths; three identical archives. Embedded English speech and detailed theme visual inspection not certified. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 primary drafts #52628–52632
+
+- [Draft QA and prevention checkpoint](incidents/2026-12-13-v15.5-primary-52628-52632-checkpoint.md): five drafts recovered, four video embeds saved, ETF SmartChart attached; two fixture players advanced, two covers absent, live functional QA outstanding. Three identical draft archives verified. No publication or cursor advancement. Historical totals unchanged.
