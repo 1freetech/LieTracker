@@ -3240,3 +3240,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52262–52263 final publication
 
 - [Final publication and independent HTTP evidence](incidents/2026-12-12-v15.3-52262-52263-final-publication.md): both published with explicit QA exceptions; independent public HTTP 200, canonical URLs and hosted cover hashes verified 2/2; three identical final archives. Functional playback remains an authorized exception. Formal cursors unchanged. Historical totals unchanged.
+
+
+### 2026-12-12 — PDF rotation #52283–52284 live touch-scroll verification
+
+- [Published QA and prevention evidence](incidents/2026-12-12-pdf-rotation-52283-52284-live-qa.md): both live PDFs touch-scrolled 1,140 px, hosted canonical cover hashes 2/2, links 8/8 and public canonical URLs verified; YouTube playback 0/2 advancing. Three identical final archives. Formal cursor held; no duplicate slots. Historical totals unchanged.
