@@ -3585,3 +3585,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 lessons #53242–53246 final publication
 
 - [Final publication audit](incidents/2026-12-13-v15.6-53242-53246-five-lesson-final-publication.md): all five published with named exceptions; public HTTP 200 and canonical 5/5, 15 video references, five social fallback links, ten exact hosted image hashes. Prior fixture playback 30/30; native social rendering and live functional/visual QA remain uncertified. Three identical final source and QA archives. Historical counts unchanged.
+
+### 2026-12-13 — Five v15.6 country drafts #53367–53374 source and media preflight
+
+- [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-source-media-preflight.md): five primary reports confirmed, four source revisions verified, five exact draft readbacks. Eight photo candidates machine-rendered with canonical crop; two cover sources rejected for prior reuse, transfer blocked, zero uploads or qualified playback. Three identical draft checkpoints; no publication or cursor advancement. Historical counts unchanged.
