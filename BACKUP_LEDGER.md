@@ -3668,3 +3668,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five country articles #53367–53374 video fallback repair
 
 - [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-video-fallback-repair.md): five direct watch links and contextual source links saved inside italic captions; three exact repaired source checkpoints. Live playback, English audio and visual verification not yet certified; job 151194509355 in progress at checkpoint. No publication or rotation change. Historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — #53673–53679 final publication
+
+- [Evidence](incidents/2026-12-13-53673-53679-final-publication.md): all seven published under explicit video/functional QA exceptions after 7/7 hosted cover hash and exact single canonical template checks. Independent unauthenticated API and page verification 7/7 HTTP 200. Three final archives byte-identical. Playback/English audio, missing videos and full responsive visual/functional QA not certified. Rotation and historical totals unchanged.
