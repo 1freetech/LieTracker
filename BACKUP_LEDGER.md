@@ -3367,3 +3367,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52764 running backs recovery
 
 - [Draft recovery QA evidence](incidents/2026-12-13-52764-nfl-running-backs-recovery.md): NFL/PFR rank and rushing yardage matched 7/7; six X blocks saved; original cover download DNS blocked; playback and responsive QA not certified. Three identical draft checkpoints; no publication or cursor advancement. Historical totals unchanged.
+
+### 2026-12-13 — v15.5 primary five social and factual recovery
+
+- [Draft QA recovery evidence](incidents/2026-12-13-v15.5-primary-52628-52632-social-recovery.md): four social blocks saved/read back; Nexus measurement distinction clarified; prior fixture logs recovered. Three exact draft checkpoints verified; required cover, authentic body imagery and functional checks outstanding. No publication or cursor advancement; historical totals unchanged.
