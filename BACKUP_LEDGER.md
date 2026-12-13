@@ -3402,3 +3402,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 university countdown #52780 final publication
 
 - [Final publication evidence](incidents/2026-12-13-v15.5-52780-university-countdown-final-publication.md): editor-authorized playback and responsive exceptions; independent signed-out HTTP 200, canonical URL, seven rank sections and seven iframe IDs; hosted cover hash and canonical watermark verified. Three exact final archives verified; playback/audio, responsive visual inspection and exhaustive cover comparison uncertified. No rotation advancement. Historical totals unchanged.
+
+### 2026-12-13 — Nexus #52630 final publication
+
+- [Final publication and cover QA](incidents/2026-12-13-v15.5-52630-nexus-final-publication.md): editor-directed publication, independent HTTP 200 and canonical hosted watermark/hash verified, three exact final archives. Functional multimedia limitations remain; cursor #6 held. Historical totals unchanged.
