@@ -3551,3 +3551,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Sitewide body photograph inventory and first repair batch
 
 - [Evidence](incidents/2026-12-13-body-photo-duplicate-sweep-batch-01.md): 7,906 published posts inventoried, 353 raw repeated URL groups; 29 published posts and one draft repaired, 32 duplicate image placements removed, seven known photo families reduced to one each. Public checks 36/36; three matching repair archives and inventory across all repositories. Remaining 344 raw groups unclassified; perceptual matching, actual playback/audio and responsive QA not certified. No media deletions, rotation or historical totals change.
+
+### 2026-12-13 — Second body photograph duplicate repair batch
+
+- [Evidence](incidents/2026-12-13-body-photo-duplicate-sweep-batch-02.md): 50 published posts repaired, 50/50 independent public HTTP and body-reference checks passed; 22 URL groups addressed, 16 single-reference, six partial. Five exact archive batches and verification manifest synchronized across all three repositories. Actual playback/audio, responsive visual and perceptual matching not certified. No deletions, rotation or historical totals change.
