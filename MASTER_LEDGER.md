@@ -3658,3 +3658,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.7 draft #53579 FPGA Super QA
 
 - [Evidence](incidents/2026-12-13-v15.7-53579-super-qa.md): 2/2 hosted photographic WebP hashes and 4/4 internal links verified; eight player tests returned zero advancement, remaining functional/visual QA not certified. Three identical draft checkpoints. Publication and #27 cursor held; historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.7 #53579 final publication
+
+- [Evidence](incidents/2026-12-13-v15.7-53579-final-publication.md): published with explicit playback, multimedia and responsive functional QA exceptions. Independent signed-out HTTP 200 and matching canonical/headline; both hosted WebP hashes exact, video reference present. Three final archives byte-identical. Actual playback and complete functional QA not certified. Descending cursor advanced from #27 to #26 Culture & Technology with readback. Historical totals unchanged. Apply LT-0150.
