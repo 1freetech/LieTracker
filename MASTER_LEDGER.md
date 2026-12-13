@@ -3604,3 +3604,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Three v15.6 primary drafts #53486, #53487, #53489
 
 - [Release-hold audit](incidents/2026-12-13-v15.6-53486-53487-53489-primary-release-hold.md): three saved and independently read back; targeted duplicate screening and exact draft checkpoint synchronization across three repositories. AI image allowance exhausted, covers and multimedia/functional/visual QA outstanding. No publication or rotation advancement; historical counts unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.7 draft #53456 media Super QA
+
+- [Evidence](incidents/2026-12-13-v15.7-53456-media-super-qa.md): two visually inspected, singly branded Wikimedia Commons photographs assigned; hosted WebP exact hashes and four internal HTTP checks pass. Zero advancing video tests out of 12; ten non-advancing, two timeouts. Full functional/visual QA not certified. Three identical draft checkpoints verified; publication and cursor held. Historical counts unchanged. Apply LT-0150.
