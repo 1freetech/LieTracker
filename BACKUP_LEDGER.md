@@ -3648,3 +3648,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Seven v15.6 forward lesson drafts #53393–53402 Super QA retest
 
 - [Evidence](incidents/2026-12-13-v15.6-53393-53402-seven-lesson-super-qa-retest.md): 14/14 hosted WebP hashes and 28/28 internal links verified; six programming labs passed, isolated native Windows WER test produced a 6,073,230-byte synthetic dump and debugger analysis matched. Seven social embeds and seventh body photograph saved. YouTube metadata 20/20, first and alternate fixture playback 0/40 each, Microsoft 0/2, Reddit security blocks 14/14. Three matching draft checkpoints. Publication, final archives, live functional/visual QA and cursor advancement held; historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.7 primary descending reconciliation
+
+- [Evidence](incidents/2026-12-13-v15.7-primary-descending-reconciliation.md): eleven intervening existing publications independently verified HTTP 200 and canonical matches, three identical reconciliation archives; canonical ledger restored 32 categories and corrected next cursor to #27. Historical exceptions and incident totals unchanged; no new publication or full Super QA inferred.
