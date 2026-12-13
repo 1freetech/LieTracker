@@ -23,28 +23,28 @@
       "post": 52289,
       "defect": "Hosted cover canonical watermark exact-pixel test false",
       "actual": "Media 52287, 1200x630 WebP; replacement public-domain still workflow initiated",
-      "status": "replacement media 52479 uploaded and assigned; hosted exact pixel and duplicate mark inspection pending",
+      "status": "corrected media 52479 assigned; hosted hash and exact canonical watermark passed",
       "preventive_rule": "47C/47D; inspect pixel placement, never overlay blindly"
     },
     {
       "post": 52289,
       "defect": "Body photograph canonical coordinate test false",
       "actual": "Media 52288 is 1200x674; fixed-size cover crop comparison cannot establish whether mark is absent or incorrect",
-      "status": "replacement media 52480 uploaded and assigned; hosted exact pixel and duplicate mark inspection pending",
+      "status": "corrected media 52480 assigned; hosted hash and exact canonical watermark passed",
       "preventive_rule": "47D; test actual dimensions and inspect full image"
     },
     {
       "post": 52289,
       "defect": "BFI YouTube playback not established",
       "actual": "Qei4I0Vun-I oEmbed 200, currentTime 0, readyState 0",
-      "status": "BFI YouTube blocked; BFI-commissioned Vimeo alternative testing",
+      "status": "blocked; BFI partner Vimeo errors; LOC alternative HTTP 403",
       "preventive_rule": "47H"
     },
     {
       "post": 50787,
       "defect": "Xbox official trailer playback not established",
       "actual": "1pM1-WsXtVs oEmbed 200, currentTime 0, readyState 0; cover canonical exact pixel passed",
-      "status": "Xbox YouTube blocked; official Forza channel exact trailer 1faXShmiQ8w alternative testing",
+      "status": "blocked; alternate Forza YouTube time 0; official Xbox HLS matched, publisher store no video element",
       "preventive_rule": "47A and 47H"
     },
     {
@@ -61,12 +61,15 @@
   ],
   "retest_commit": "aec22b2645147e0669c8d1caf3dc4b4e46834fc1",
   "publication": {
-    "sports": "published and independently public accessible; in-page X playback unverified",
-    "culture": "draft, replacement visual media assigned",
+    "sports": "published and independently publicly accessible; in-page X playback unverified",
+    "culture": "draft",
     "gaming": "draft",
     "rotation": "held",
-    "next_run": 49099554892,
-    "job": 151034300995
+    "completed_runs": [
+      49099318651,
+      49099554892,
+      49099658441
+    ]
   },
   "retest": {
     "run": 49099094618,
