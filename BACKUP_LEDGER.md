@@ -3663,3 +3663,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.7 #53579 final publication
 
 - [Evidence](incidents/2026-12-13-v15.7-53579-final-publication.md): published with explicit playback, multimedia and responsive functional QA exceptions. Independent signed-out HTTP 200 and matching canonical/headline; both hosted WebP hashes exact, video reference present. Three final archives byte-identical. Actual playback and complete functional QA not certified. Descending cursor advanced from #27 to #26 Culture & Technology with readback. Historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Five country articles #53367–53374 video fallback repair
+
+- [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-video-fallback-repair.md): five direct watch links and contextual source links saved inside italic captions; three exact repaired source checkpoints. Live playback, English audio and visual verification not yet certified; job 151194509355 in progress at checkpoint. No publication or rotation change. Historical totals unchanged. Apply LT-0150.
