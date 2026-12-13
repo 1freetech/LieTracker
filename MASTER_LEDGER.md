@@ -3560,3 +3560,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five-lesson v15.6 Super QA verification audit
 
 [Checkpoint and evidence](incidents/2026-12-13-v15.6-52404-53123-five-lesson-super-qa-checkpoint.md). Five covers and ten replacement video assets verified at the stated test scope; live social playback and remaining multimedia requirements not verified. Five posts remain drafts; three exact draft checkpoint copies, no final-publication archives or cursor advance. No change to historical incident counts. Apply LT-0150.
+
+
+### 2026-12-13 — Five v15.6 lessons #52404–53123 final publication
+
+- [Final publication audit](incidents/2026-12-13-v15.6-52404-53123-five-lesson-final-publication.md): all five published with explicit named QA exceptions; signed-out HTTP 200 and canonical match 5/5, 15 video references, five social fallback links and ten exact hosted image hashes. Prior fixture playback 30/30; native social rendering and live functional/visual verification remain uncertified. Three identical final source archives and three identical QA archives. Historical counts unchanged.
