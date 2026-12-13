@@ -3385,3 +3385,5 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 primary five Actions media recovery
 
 - [Workflow results and recovery record](incidents/2026-12-13-v15.5-primary-52628-52632-actions-media-recovery.md): six candidate video fixtures returned zero playback; #52630 authentic contextual body photo uploaded and saved; unsuitable historical cover rejected. Three exact draft checkpoints verified. No publication or cursor movement; historical totals unchanged.
+
+- Subsequent public QA: signed-out HTTP 200 and matching canonical URLs 2/2, two iframes per page, workflow run 49123596539/job 151110221408. Three updated final archives exact. Playback/audio/responsive and exhaustive deduplication still not certified.
