@@ -3420,3 +3420,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52804 and #52806 scientific biographies published
 
 - [Final publication QA](incidents/2026-12-13-v15.5-52804-52806-scientific-biographies-final.md): editor-authorized exceptions; 2/2 signed-out HTTP 200, 4/4 hosted image integrity/watermarks, 0/4 advancing video fixtures, Reddit blocked; no body social-row duplicates; six exact final archive readbacks. No full Super QA claim or unrelated rotation advancement. Historical totals unchanged.
+
+### 2026-12-13 — #52764 final NFL running backs publication
+
+- [Final publication evidence](incidents/2026-12-13-52764-final-publication.md): editor-authorized playback and responsive QA exceptions; signed-out HTTP 200, canonical URL, seven rank headings and X references, exact hosted cover hash and watermark confirmed. Three identical final archives; outstanding playback for three players, responsive inspection and exhaustive cover uniqueness comparison not certified. Rotation and historical totals unchanged.
