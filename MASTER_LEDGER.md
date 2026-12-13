@@ -3525,3 +3525,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - [Recovered QA evidence](incidents/2026-12-13-v15.5-52628-52632-recovered-functional-qa.md): five hosted canonical cover crops and distinct hashes verified, three signed-out HTTP 200/canonicals and six responsive widths verified; Cloudflare fixture and ETF live playback advanced with decoded audio. Silvaco and Cardano playback remained zero, Nexus lacked video. Three exact QA checkpoints; no new publications, final archives, cursor advancement or historical totals change. A successful workflow exit is not a passing individual test.
 
 - Subsequent repair: candidate run 49131464583 verified official Silvaco MP4 at 9.19s at both widths with decoded audio; #52629 replacement saved and exact readback confirmed. Nexus source pages no video; Cardano sources HTTP 429. Three updated matching checkpoints, no full certification or publication.
+
+
+### 2026-12-13 — Xbox 360 countdown #53076 publication checkpoint
+
+- [Publication evidence](incidents/2026-12-13-53076-xbox-360-countdown-publication.md): published, exact body preserved, seven distinct ranked game iframe IDs and seven matching oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49131654977 not yet certified. No rotation advancement; historical totals unchanged.
