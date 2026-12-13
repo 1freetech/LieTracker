@@ -62,11 +62,12 @@
   "retest_commit": "aec22b2645147e0669c8d1caf3dc4b4e46834fc1",
   "publication": {
     "sports": "published and independently publicly accessible; in-page X playback unverified",
-    "culture": "WordPress published; public QA in progress",
-    "gaming": "WordPress published; public QA in progress",
+    "culture": "Published and independently verified public HTTP 200, loaded images, no overflow, video iframe present; playback excepted",
+    "gaming": "Published and independently verified public HTTP 200, loaded images, no overflow, video iframe present; playback excepted",
     "exception": "Actual playback only, posts 52289 and 50787, explicitly authorized",
     "public_run": 49100836420,
-    "job": 151038337233
+    "job": 151038337233,
+    "public_qa": "Completed successfully; run 49100836420 job 151038337233"
   },
   "retest": {
     "run": 49099094618,
