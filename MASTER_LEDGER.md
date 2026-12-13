@@ -3708,3 +3708,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.9 #53813 Bakole–Wilder draft hold
 
 - [Evidence](incidents/2026-12-13-53813-bakole-wilder-super-qa-hold.md): original CompuBox and official result verified; 528-word draft saved with Netflix YouTube block, four internal links, automatic sharing disabled. Photo and canonical watermark downloads failed DNS; no compliant cover, hosted chart, playback or responsive certification. Three identical draft checkpoints verified. No publication or rotation write; historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.8 rotation #19–15 watermark repair
+
+- [Evidence](incidents/2026-12-13-v15.8-rotation19-15-watermark-repair.md): #51928 body media replaced by #53816; 10/10 hosted canonical watermark template checks passed, 20/20 links verified; native Yaber and solar fixtures advance 2/2 each. Other multimedia and responsive QA remain open; all five held, three exact repaired draft archives, #19 unchanged. Apply LT-0150; historical totals unchanged.
