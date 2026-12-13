@@ -3387,3 +3387,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - [Workflow results and recovery record](incidents/2026-12-13-v15.5-primary-52628-52632-actions-media-recovery.md): six candidate video fixtures returned zero playback; #52630 authentic contextual body photo uploaded and saved; unsuitable historical cover rejected. Three exact draft checkpoints verified. No publication or cursor movement; historical totals unchanged.
 
 - Subsequent public QA: signed-out HTTP 200 and matching canonical URLs 2/2, two iframes per page, workflow run 49123596539/job 151110221408. Three updated final archives exact. Playback/audio/responsive and exhaustive deduplication still not certified.
+
+
+### 2026-12-13 — v15.5 seven supplemental news drafts #52781–52789
+
+- [Draft QA checkpoint](incidents/2026-12-13-v15.5-seven-news-52781-52789-draft-checkpoint.md): seven new written drafts, 435–462 words and four internal links each; featured media and functional Super QA outstanding. Three exact draft checkpoints verified; no publication or primary rotation advancement. Historical totals unchanged.
