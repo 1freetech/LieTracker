@@ -3342,3 +3342,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 Rolf Landauer draft #52752
 
 - [Draft QA checkpoint](incidents/2026-12-13-v15.5-52752-landauer-draft-checkpoint.md): biography saved; archival portrait download blocked; featured cover and functional multimedia QA outstanding. Three identical draft checkpoints verified; no publication or cursor advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — #52752 archival cover recovery
+
+- [Recovery QA](incidents/2026-12-13-v15.5-52752-landauer-cover-recovery.md): authentic portrait recovered, canonical 1200×630 WebP generated and attached; four internal links passed. Multimedia workflow still in progress; actual playback/social and hosted QA outstanding. Three matching draft checkpoints; no publication or cursor advancement. Historical totals unchanged.
