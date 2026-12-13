@@ -3703,3 +3703,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.8 rotation 19–15 draft hold
 
 - [Evidence](incidents/2026-12-13-v15.8-rotation19-15-super-qa-hold.md): five prepared drafts #53786, #53787, #52965, #53788, #51928; six new licensed photo renders passed pixel checks; 0/10 actual YouTube playback tests advanced. Hosted/link retest and other Super QA gates remain open at checkpoint. Three identical draft archives verified. No release or cursor advance; #19 preserved. Apply LT-0150; historical totals unchanged.
+
+
+### 2026-12-13 — v15.9 #53813 Bakole–Wilder draft hold
+
+- [Evidence](incidents/2026-12-13-53813-bakole-wilder-super-qa-hold.md): original CompuBox and official result verified; 528-word draft saved with Netflix YouTube block, four internal links, automatic sharing disabled. Photo and canonical watermark downloads failed DNS; no compliant cover, hosted chart, playback or responsive certification. Three identical draft checkpoints verified. No publication or rotation write; historical totals unchanged. Apply LT-0150.
