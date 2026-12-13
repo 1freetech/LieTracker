@@ -3765,3 +3765,9 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.9 five-lesson final publication
 
 - [Evidence](incidents/2026-12-13-v15.9-five-lesson-final-publication.md): five published, 5/5 signed-out API/page HTTP 200 and canonical/headline match; five distinct hosted cover hashes exactly match canonical-watermarked source renders. Three identical published-source and verification archives; both forward ledgers advanced to OSJavaScript.016, reverse preserved. Playback/audio, social and responsive functional QA explicitly excepted; exhaustive historical cover comparison and fresh manual pixel inspection not completed. Historical counts unchanged; apply LT-0150.
+
+
+## 2026-12-13 — Primary #12 cybersecurity retest (v15.8 FULL)
+- Recovered existing #53899, updated joint agentic AI guidance of December 11 confirmed from ASD ACSC and Canadian Cyber Centre. No duplicate announcement found. Replaced body photo #53933 (same underlying source as prior lesson #51788 cover) with #53955, ProjectManhattan CC BY-SA 3.0; replaced unverified video with Stanford Online svGRZtwuUs4. Four internal links HTTP 200, oEmbed 200; direct player error 153, no playback or English audio certified. No story-specific social embed located; full responsive QA outstanding.
+- Final hosted cover and replacement body pixel checks each found exactly one canonical mark, HTTP 200 and matching SHA-256. [Final asset QA](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49178704862). Cover unique within recent 100 featured assignments; exhaustive historical comparison incomplete.
+- Draft held, previous scoped exception does not carry forward. Primary cursor remains #12. Three identical draft QA checkpoints read back, blob ae5df4ecf6945cbddd99acbac2548d9e586ffa40. No publication or cursor advance claimed.
