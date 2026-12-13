@@ -1,0 +1,11 @@
+# 2026-12-13 — Game Boy Advance countdown #52962 final publication
+
+**Published with explicitly authorized outstanding QA exceptions.** Public article: https://bitcoinversus.tech/2026/12/13/top-7-best-game-boy-advance-games-of-all-time/
+
+- WordPress publication readback: status publish, exact body preserved, seven ranked gameplay embeds and cover #52994.
+- Independent signed-out public verification: [run 49130796171](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49130796171), job 151133155692, HTTP 200, exact canonical URL, seven headings and seven video IDs, cover referenced, one social row in each of the two template positions.
+- Hosted cover HTTP 200, 1200 × 630 WebP, exact SHA-256 `9f816fb3be8e307c54ac4dbbf613112fd66bfbca75ecd85170a366e65bd96087`. Prepared image visually inspected; single canonical bottom-left watermark.
+- Seven matching video oEmbed HTTP 200 responses. Fixture run 49129570455: 0/14 advancing player checks verified, no horizontal overflow at 1280 and 390 px. Alternate direct player run 49130545366/job 151132355954: 0/7 playback verified; matching titles but interaction timeouts. These tests do not establish ordinary visitor failure. Actual live-page responsive visual checks and exhaustive cover comparison not certified.
+- Explicit editor authorization: publish #52962 now with outstanding playback, responsive and exhaustive cover comparison QA exceptions. No waiver extends to other articles. Full SmartChart review and social interaction not certified; no chart/table in article.
+- Final exact archives, verified identical blob `e0d654e7aa5c1f5774a4c11a9265788f92474e19`: [Bitcoinversus.tech](https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/52962-top-7-best-game-boy-advance-games-of-all-time.json), [techcert](https://github.com/1freetech/techcert/blob/main/archive/2026/12/52962-top-7-best-game-boy-advance-games-of-all-time.json), [opencert.tech](https://github.com/1freetech/opencert.tech/blob/main/archive/2026/12/52962-top-7-best-game-boy-advance-games-of-all-time.json).
+- Targeted countdown; no rotation advancement. Preserve earlier draft checkpoint and historical incident totals. Do not classify authorized exceptions as passed functional checks.
