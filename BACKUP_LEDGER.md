@@ -3225,3 +3225,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52225–52227 functional QA
 
 - [Hosted QA evidence](incidents/2026-12-12-v15.3-52225-52226-52227-functional-qa.md): hosted canonical WebP hashes and 11/11 distinct links passed; oEmbed metadata 3/3, actual player advancement 0/3. Three matching updated draft checkpoints. No publication or cursor advance. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52225–52227 final publication
+
+- [Final publication and independent HTTP evidence](incidents/2026-12-12-v15.3-52225-52226-52227-final-publication.md): all three published with explicit QA exceptions; independent public HTTP 200, canonical URLs and hosted cover hashes verified 3/3; three identical final archives. Functional playback remains an authorized exception. Formal cursors unchanged. Historical totals unchanged.
