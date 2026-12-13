@@ -3464,3 +3464,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52898 tight ends countdown QA
 
 - [Recovery evidence](incidents/2026-12-13-52898-tight-ends-countdown-qa.md): seven direct X players demonstrated advancement, countdown and hosted canonical cover verified, internal links 4/4; responsive visual and in-page QA remain uncertified. Three identical draft archives; held without waiver. No rotation or historical totals change.
+
+
+### 2026-12-13 — PS2 countdown #52955 publication checkpoint
+
+- [Publication evidence](incidents/2026-12-13-52955-ps2-countdown-publication.md): published, exact body preserved, seven distinct ranked game iframe IDs and seven matching oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49128781188 not yet certified. No rotation advancement; historical totals unchanged.
