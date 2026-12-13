@@ -3638,3 +3638,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five country articles #53367–53374 public verification
 
 - [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-public-verification.md): all five already published on reread; independent signed-out HTTP 200 and canonical, headline, video and cover references 5/5; eight hosted WebP decodes, five distinct cover hashes; prior fixture playback 0/4, later Namibia clip untested. Full visual and English audio QA unverified. Three matching source and three matching verification archives; no repeat publication or rotation write. Historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Three primary stories #53486, #53487, #53489 final publication
+
+- [Final publication audit](incidents/2026-12-13-v15.6-53486-53487-53489-final-publication.md): recovered three licensed 1200×630 WebP covers; 3/3 independent public HTTP/canonical checks and exact hosted cover SHA-256/watermark pixel matches. Three matching final archives. Playback and visual exceptions authorized; remaining multimedia gaps disclosed. No rotation advancement or historical count change. Apply LT-0150.
