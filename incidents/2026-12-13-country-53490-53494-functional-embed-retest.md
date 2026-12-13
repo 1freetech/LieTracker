@@ -1,0 +1,3 @@
+# Country batch functional embed retest
+
+Run 49148943766, job 151191108305. Five YouTube attempts: bot sign-in challenge; clock zero before and after. No playback pass. Two X widgets instantiated Tweet.html frames, but the harness detector matched lowercase `tweet` case-sensitively; content and interaction unverified, not definitive failure. Correct detector and retest exact rendered post text. Native draft X blocks saved for Uruguay 53490 and Somalia 53491; Mongolia 53492 retains YouTube block. Other video and social candidates not qualified. No publication or rotation advancement. Archive: editorial/drafts/2026-12-13-country-53490-53494-functional-embed-retest.json
