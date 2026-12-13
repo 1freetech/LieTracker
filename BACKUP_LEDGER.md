@@ -3312,3 +3312,11 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.4 #52564 final publication
 
 - [Publication and QA evidence](incidents/2026-12-13-v15.4-52564-final-publication.md): published with editor-authorized outstanding functional QA exceptions; independently confirmed HTTP 200, canonical URL, hosted cover SHA-256 integrity and two rendered iframe references. Three exact final archives; actual playback remains unverified. Historical totals unchanged.
+
+### 2026-12-13 — v15.4 #52673 functional QA
+
+- [QA evidence](incidents/2026-12-13-v15.4-52673-functional-qa.md): 0/4 advancing video tests; hosted cover exact byte and watermark equality; three matching draft checkpoints. Seven of eight tested links returned 200. Historical totals unchanged.
+
+### 2026-12-13 — v15.4 #52673 final publication
+
+- [QA evidence](incidents/2026-12-13-v15.4-52673-final-publication.md): Published with editor-authorized outstanding QA exceptions; independent HTTP 200, canonical URL, hosted cover hash and two rendered iframe references verified. Three exact final archives. Actual playback remains unverified. Historical totals unchanged.
