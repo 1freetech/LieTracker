@@ -3633,3 +3633,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 culture, gaming, technology and programming drafts #53520–53526 multimedia hold
 
 - [Evidence](incidents/2026-12-13-v15.6-53520-53526-five-story-multimedia-hold.md): five relevant video candidates saved/read back; five covers absent, WordPress AI allowance exhausted and canonical watermark local retrieval failed DNS. No actual playback, hosted pixels or responsive certification. Three identical draft checkpoints verified; no publication or rotation advancement. Historical counts unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Five country articles #53367–53374 public verification
+
+- [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-public-verification.md): all five already published on reread; independent signed-out HTTP 200 and canonical, headline, video and cover references 5/5; eight hosted WebP decodes, five distinct cover hashes; prior fixture playback 0/4, later Namibia clip untested. Full visual and English audio QA unverified. Three matching source and three matching verification archives; no repeat publication or rotation write. Historical totals unchanged. Apply LT-0150.
