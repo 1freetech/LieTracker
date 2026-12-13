@@ -3570,3 +3570,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 lesson drafts #53242–53246 multimedia QA
 
 - [Evidence](incidents/2026-12-13-v15.6-53242-53246-multimedia-qa.md): five new distinct cover hashes, 10/10 hosted photo hashes, 20/20 internal HTTP checks and 30/30 educational video fixture playback tests. Native social rendering blocked; all five remain drafts. Three matching draft checkpoints, no publication or rotation advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — Black Mamba theory #53273 Super QA corrections
+
+- [Evidence](incidents/2026-12-13-53273-black-mamba-super-qa.md): authentic 1200×630 WebP #53333 visually inspected and assigned; first crop rejected; both video oEmbed checks and public browser HTTP checks passed, 0/4 actual playback attempts verified; final live cover and chart pixels not certified. Three matching updated archives. Historical counts unchanged; apply LT-0150.
