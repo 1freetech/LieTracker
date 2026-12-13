@@ -3575,3 +3575,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Black Mamba theory #53273 Super QA corrections
 
 - [Evidence](incidents/2026-12-13-53273-black-mamba-super-qa.md): authentic 1200×630 WebP #53333 visually inspected and assigned; first crop rejected; both video oEmbed checks and public browser HTTP checks passed, 0/4 actual playback attempts verified; final live cover exact hash and page reference verified; original column-chart label overlap corrected (#53340) and saved, final hosted replacement hash not certified. Second playback run also timed out (0/8 verified). Three matching updated archives. Historical counts unchanged; apply LT-0150.
+
+
+### 2026-12-13 — Five v15.6 lessons #53242–53246 social widget retest
+
+- [Native social retest](incidents/2026-12-13-v15.6-53242-53246-native-social-retest.md): five authentic WordPress Reddit embed blocks generated, 10/10 client iframe tests blocked with HTTP 403; fallback links remain. All 15 educational assets, ten photos and five exact draft sources retained; both checkpoint and retest archives identical across all three repositories. Publication and rotation held; historical counts unchanged.
