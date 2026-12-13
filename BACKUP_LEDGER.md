@@ -3614,3 +3614,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 country drafts #53367–53374 second multimedia recheck
 
 - [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-multimedia-recheck-02.md): four video candidates saved, two cover credits and three alt descriptions corrected; functional playback and English audio unverified, Oryx video still absent. Browser job 151187178822 in progress at checkpoint, logs unavailable. Three exact draft checkpoints; publication and rotation held. Historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.7 #53456 final publication
+
+- [Evidence](incidents/2026-12-13-v15.7-53456-final-publication.md): published with explicitly authorized playback and responsive functional QA exceptions. Independent signed-out HTTP 200, matching canonical and headline, both photo references and video reference present; two exact hosted WebP hashes. Three identical final archives verified. Actual playback and full responsive QA not certified. Historical counts and stale rotation cursor unchanged. Apply LT-0150.
