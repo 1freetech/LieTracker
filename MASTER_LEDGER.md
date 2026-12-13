@@ -3456,3 +3456,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 seven news publications #52781–52789
 
 - [Publication evidence and QA limitations](incidents/2026-12-13-v15.5-52781-52789-seven-news-publication.md): seven published and read back in WordPress edit/view, three exact final archives; independent public fetch unavailable, playback/audio and responsive visual QA uncertified. LT-0150 applied; no new incident count or rotation advancement.
+
+### 2026-12-13 — v15.4 five infrastructure stories #52833–52838 final publication
+
+- [Final publication and QA evidence](incidents/2026-12-13-v15.4-52833-52838-infrastructure-final-publication.md): all five published with editor-authorized exceptions; independent public verification passed 5/5, exact cover hashes and iframe/photo markup verified; three identical final archives. Actual playback not verified. Historical totals unchanged.
