@@ -3451,3 +3451,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52853 Proof of Work draft media recovery
 
 - [Draft checkpoint and correction](incidents/2026-12-13-v15.5-52853-proof-of-work-media-checkpoint.md): cover and separate photograph created from licensed historical photographs, canonical watermark pixels inspected, author/uploader attribution corrected before release, three exact draft checkpoints verified. Original generated cover unavailable; functional preflight and public rendering not certified. No publication or cursor advancement; historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 seven news publications #52781–52789
+
+- [Publication evidence and QA limitations](incidents/2026-12-13-v15.5-52781-52789-seven-news-publication.md): seven published and read back in WordPress edit/view, three exact final archives; independent public fetch unavailable, playback/audio and responsive visual QA uncertified. LT-0150 applied; no new incident count or rotation advancement.
