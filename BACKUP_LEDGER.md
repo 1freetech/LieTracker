@@ -3683,3 +3683,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Primary descending #26–#20 reconciliation
 
 - [Evidence](incidents/2026-12-13-primary-descending-53673-53679-reconciliation.md): seven existing publications #53673–53679 and three exact final archives confirmed; prior public HTTP 200 and cover checks retained, multimedia/functional exceptions unchanged. Canonical cursor reconciled from #26 to #19 with exact readback; no duplicate publication or other rotation changes. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.8 five-story Super QA recheck #50358–53698
+
+- [Evidence](incidents/2026-12-13-v15.8-50358-53698-super-qa-recheck.md): #50358 already published on edit/view readback, four drafts held; 5/5 hosted cover checks, 20/20 internal links, five body photos and 100 chart formats screened. Alternate playback 0/2; renewed public/functional retest in progress at checkpoint. LinkedIn auto-sharing disabled for culture and sports; actual delivery unverified. Three exact mixed-status QA checkpoints; no new publication or cursor write (#19 preserved). Historical totals unchanged. Apply LT-0150.
