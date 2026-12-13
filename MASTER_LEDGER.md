@@ -3514,3 +3514,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — PS3 countdown #53059 publication checkpoint
 
 - [Publication evidence](incidents/2026-12-13-53059-ps3-countdown-publication.md): published, exact body preserved, seven distinct ranked game iframe IDs and seven matching oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49131103991 not yet certified. No rotation advancement; historical totals unchanged.
+
+### 2026-12-13 — Wikideas1 substation photograph duplicate sweep
+
+- [Sweep evidence](incidents/2026-12-13-wikideas1-transformer-photo-duplicate-sweep.md): 26 published articles repaired (13 new video embeds, 13 repositioned); one known placement retained in #52209. Public HTTP and body checks 27/27 passed. Three batches synchronized across all three repositories. Exhaustive perceptual comparison, playback/audio and responsive visual checks not certified. No media deletions or rotation changes; historical totals unchanged.
