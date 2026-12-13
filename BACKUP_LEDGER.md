@@ -3543,3 +3543,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Xbox One countdown #53084 publication checkpoint
 
 - [Publication evidence](incidents/2026-12-13-53084-xbox-one-countdown-publication.md): published, exact body preserved, two restricted videos replaced, seven distinct matching iframe IDs and seven final oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49132156556 not yet certified. No rotation advancement; historical totals unchanged.
+
+### 2026-12-13 — #53078 Nintendo 64 countdown final publication
+
+- [Final publication evidence](incidents/2026-12-13-53078-n64-countdown-final-publication.md): editor-authorized disclosed QA exceptions; public HTTP 200, exact canonical, seven ranked headings and gameplay IDs, hosted cover hash and dimensions match, social rows 1+1, four internal destinations HTTP 200. Direct playback 0/7 and API advancement 0/14 verified; all API players initialized but buffered, no fixture horizontal overflow. Three exact final archives verified. Rotation and historical totals unchanged.
