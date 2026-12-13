@@ -3492,3 +3492,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — PDF slots 23–27 draft checkpoint
 
 - [Evidence](incidents/2026-12-13-v15.5-pdf-slots-23-27-52436-53012-checkpoint.md): existing #52436 reused, four new drafts #53009–53012; four internal links each. Media workflow reported eight HTTP 429 photo failures; four covers and required multimedia remain outstanding. Three exact draft checkpoints verified; no publication, final archive or cursor advancement. Historical totals unchanged.
+
+### 2026-12-13 — #53013 cornerbacks countdown draft QA
+
+- [Checkpoint](incidents/2026-12-13-53013-cornerbacks-countdown-qa.md): 511-word countdown drafted; archival photo imported; 100 chart format names reviewed; cover and X QA job running. Three identical draft records verified; publication held, no rotation or historical totals change.
