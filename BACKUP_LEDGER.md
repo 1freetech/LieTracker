@@ -3609,3 +3609,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.7 draft #53456 media Super QA
 
 - [Evidence](incidents/2026-12-13-v15.7-53456-media-super-qa.md): two visually inspected, singly branded Wikimedia Commons photographs assigned; hosted WebP exact hashes and four internal HTTP checks pass. Zero advancing video tests out of 12; ten non-advancing, two timeouts. Full functional/visual QA not certified. Three identical draft checkpoints verified; publication and cursor held. Historical counts unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Five v15.6 country drafts #53367–53374 second multimedia recheck
+
+- [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-multimedia-recheck-02.md): four video candidates saved, two cover credits and three alt descriptions corrected; functional playback and English audio unverified, Oryx video still absent. Browser job 151187178822 in progress at checkpoint, logs unavailable. Three exact draft checkpoints; publication and rotation held. Historical totals unchanged. Apply LT-0150.
