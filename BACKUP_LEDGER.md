@@ -3250,3 +3250,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — PDF rotation #52283–52284 video repair completed
 
 - [Final repair and regression evidence](incidents/2026-12-12-pdf-rotation-52283-52284-video-repair.md): native videos and PDF scrolling passed on both live articles at mobile and desktop sizes, 4/4 browser checks; synchronized three exact final archives; PDF rotation advanced to #20 Gaming. Historical totals unchanged.
+
+
+### 2026-12-12 — v15.3 random rotation #52341–52342 functional QA
+
+- [Hosted QA evidence](incidents/2026-12-12-v15.3-52341-52342-functional-qa.md): canonical hosted cover hashes 2/2, six distinct internal links and both oEmbed requests passed; playback 0/2 advancing. Three matching updated draft checkpoints; no publication or formal cursor advancement. Historical totals unchanged.
