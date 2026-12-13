@@ -3547,3 +3547,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53078 Nintendo 64 countdown final publication
 
 - [Final publication evidence](incidents/2026-12-13-53078-n64-countdown-final-publication.md): editor-authorized disclosed QA exceptions; public HTTP 200, exact canonical, seven ranked headings and gameplay IDs, hosted cover hash and dimensions match, social rows 1+1, four internal destinations HTTP 200. Direct playback 0/7 and API advancement 0/14 verified; all API players initialized but buffered, no fixture horizontal overflow. Three exact final archives verified. Rotation and historical totals unchanged.
+
+### 2026-12-13 — Sitewide body photograph inventory and first repair batch
+
+- [Evidence](incidents/2026-12-13-body-photo-duplicate-sweep-batch-01.md): 7,906 published posts inventoried, 353 raw repeated URL groups; 29 published posts and one draft repaired, 32 duplicate image placements removed, seven known photo families reduced to one each. Public checks 36/36; three matching repair archives and inventory across all repositories. Remaining 344 raw groups unclassified; perceptual matching, actual playback/audio and responsive QA not certified. No media deletions, rotation or historical totals change.
