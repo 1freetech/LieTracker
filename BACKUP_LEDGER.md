@@ -3269,3 +3269,5 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — PDF rotation #52368–52369 final publication
 
 - [Live QA and archive evidence](incidents/2026-12-12-pdf-slots-20-21-52368-52369-final.md): two public HTTP 200 pages; four passing browser tests; touch and wheel scrolling, native video playback with decoded audio/video, actual X and Bluesky rendering, six canonical watermark pixel matches; three exact synchronized archives. PDF cursor advanced to #22 Space & Science. Scope limitations documented; historical totals unchanged.
+
+- 2026-12-13: [PDF slots 22–23 incident](incidents/2026-12-13-pdf-slots-22-23-52435-52436.md): #52435 verified published, #52436 held for functional video QA; three archives synchronized; cursor 23.
