@@ -3673,3 +3673,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53673–53679 final publication
 
 - [Evidence](incidents/2026-12-13-53673-53679-final-publication.md): all seven published under explicit video/functional QA exceptions after 7/7 hosted cover hash and exact single canonical template checks. Independent unauthenticated API and page verification 7/7 HTTP 200. Three final archives byte-identical. Playback/English audio, missing videos and full responsive visual/functional QA not certified. Rotation and historical totals unchanged.
+
+
+### 2026-12-13 — Story #53673 public verification
+
+- [Evidence](incidents/2026-12-13-53673-public-verification.md): already published on readback; signed-out HTTP 200, matching canonical/headline and cover/video/dataset references. Cover canonical crop exact; announcement and dataset HTTP 200; transcript HTTP 403 in runner, fixture playback 0/2. Three exact source and three verification archives. Full functional QA and rotation unverified; historical totals unchanged. Apply LT-0150.
