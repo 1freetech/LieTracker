@@ -3530,3 +3530,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Xbox 360 countdown #53076 publication checkpoint
 
 - [Publication evidence](incidents/2026-12-13-53076-xbox-360-countdown-publication.md): published, exact body preserved, seven distinct ranked game iframe IDs and seven matching oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49131654977 not yet certified. No rotation advancement; historical totals unchanged.
+
+### 2026-12-13 — #53078 Nintendo 64 countdown QA checkpoint
+
+- [Draft QA evidence](incidents/2026-12-13-53078-n64-countdown-qa-checkpoint.md): seven ranked game embeds and matching oEmbed metadata, canonical branded cover #53082 prepared and visually inspected; hosted cover and playback tests pending, responsive and exhaustive cover comparison uncertified. Three exact draft checkpoints verified. No publication, final archives or cursor advancement. Historical totals unchanged.
