@@ -3500,3 +3500,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52962 Game Boy Advance recovered playback QA
 
 - [Updated checkpoint](incidents/2026-12-13-52962-gba-countdown-qa-checkpoint.md): hosted cover SHA-256 and dimensions match; responsive fixture no horizontal overflow at both widths; 0/14 player interactions verified due to timeouts. Alternate site-referrer player test initiated. Three exact updated draft checkpoints verified. Publication held; final archives and cursor unchanged; historical totals unchanged.
+
+
+### 2026-12-13 — #52963–52969 seven-news media Super QA checkpoint
+
+- [Media recovery and verification limits](incidents/2026-12-13-v15.5-52963-52969-media-super-qa-checkpoint.md): seven covers and seven separate photographs attached; 7/7 independent hosted cover hash/watermark checks and oEmbed responses, 0/7 actual player advancement. Licensed covers substituted after AI quota exhaustion. Three exact updated draft checkpoints; publication held, no final archives or cursor advancement. Historical totals unchanged.
