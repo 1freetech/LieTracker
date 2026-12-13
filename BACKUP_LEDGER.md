@@ -3555,3 +3555,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Second body photograph duplicate repair batch
 
 - [Evidence](incidents/2026-12-13-body-photo-duplicate-sweep-batch-02.md): 50 published posts repaired, 50/50 independent public HTTP and body-reference checks passed; 22 URL groups addressed, 16 single-reference, six partial. Five exact archive batches and verification manifest synchronized across all three repositories. Actual playback/audio, responsive visual and perceptual matching not certified. No deletions, rotation or historical totals change.
+
+
+### 2026-12-13 — Five-lesson v15.6 Super QA verification audit
+
+[Checkpoint and evidence](incidents/2026-12-13-v15.6-52404-53123-five-lesson-super-qa-checkpoint.md). Five covers and ten replacement video assets verified at the stated test scope; live social playback and remaining multimedia requirements not verified. Five posts remain drafts; three exact draft checkpoint copies, no final-publication archives or cursor advance. No change to historical incident counts. Apply LT-0150.
