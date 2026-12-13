@@ -3688,3 +3688,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.8 five-story Super QA recheck #50358–53698
 
 - [Evidence](incidents/2026-12-13-v15.8-50358-53698-super-qa-recheck.md): #50358 already published on edit/view readback, four drafts held; 5/5 hosted cover checks, 20/20 internal links, five body photos and 100 chart formats screened. Alternate playback 0/2; renewed public/functional retest in progress at checkpoint. LinkedIn auto-sharing disabled for culture and sports; actual delivery unverified. Three exact mixed-status QA checkpoints; no new publication or cursor write (#19 preserved). Historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — v15.8 #53694–53698 final publication
+
+- [Evidence](incidents/2026-12-13-v15.8-53694-53698-final-publication.md): four published under explicit playback/responsive QA exceptions; 4/4 independent public HTTP 200, canonical/headline and hosted 1200×630 WebP hash checks; three matching final source and verification archives. Sports automatic social sharing disabled; other three eligible; actual network delivery unverified. Prior player retest 0/8 advancing. No cursor write or historical count change. Apply LT-0150.
