@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "project": "BitcoinVersus.tech",
+  "status": "PUBLISHED_WITH_AUTHORIZED_OPEN_QA",
+  "ids": [
+    53367,
+    53369,
+    53371,
+    53372,
+    53374
+  ],
+  "signedOutHttp200": 5,
+  "canonicalMatches": 5,
+  "workflow": 49148873967,
+  "finalArchivesVerified": 3,
+  "rotationWorkingCoverage": 127,
+  "rotationCoverageQualification": "116 formal prior + six intervening WordPress readbacks + five signed-out verified publications; earlier six not all independently re-archived",
+  "cursorNextRank": 132,
+  "cursorArchiveMain": {
+    "commit": "0eb6ef126f29cceaa06651df417c408f3ee59358",
+    "exact": true,
+    "url": "https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/archives/global-population-news/2026-12-13-country-53367-53374-cursor-advance.json"
+  },
+  "cursorArchiveTechcert": "eae01ad3430dbca159ee91e5096b13387009f008",
+  "cursorArchiveOpencert": "9f555342a1e47a10444ad19ab78168692c1249ff",
+  "openQA": [
+    "Actual video playback and responsive rendering unverified",
+    "Hosted watermark visual inspection and exhaustive duplicate audit outstanding",
+    "Oryx company video unverified",
+    "Zambia and Chad additional body media outstanding"
+  ],
+  "authorization": "Explicit publication with disclosed multimedia exceptions"
+}
