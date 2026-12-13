@@ -3728,3 +3728,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53813 rights and social recovery hold
 
 - [Evidence](incidents/2026-12-13-53813-rights-social-hold.md): actual-event photo rights not secured; Netflix Sports native social block and YouTube iframe verified in WordPress rendered draft. No actual playback or responsive certification. Three identical recovery checkpoints; draft held, no publication or rotation change. Apply LT-0150, historical totals unchanged.
+
+
+### 2026-12-13 — #53813 final publication
+
+- [Evidence](incidents/2026-12-13-53813-final-publication.md): published under explicit archival/photography, playback and responsive QA exceptions. Independent public API/page HTTP 200; matching canonical, headline and media references; 2/2 hosted assets exact hashes and canonical watermark pixels. Three identical final archives. LinkedIn automatic sharing disabled; actual network delivery and functional playback/responsive QA not certified. No rotation write; historical totals unchanged. Apply LT-0150.
