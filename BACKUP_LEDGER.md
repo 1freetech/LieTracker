@@ -3733,3 +3733,12 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53813 final publication
 
 - [Evidence](incidents/2026-12-13-53813-final-publication.md): published under explicit archival/photography, playback and responsive QA exceptions. Independent public API/page HTTP 200; matching canonical, headline and media references; 2/2 hosted assets exact hashes and canonical watermark pixels. Three identical final archives. LinkedIn automatic sharing disabled; actual network delivery and functional playback/responsive QA not certified. No rotation write; historical totals unchanged. Apply LT-0150.
+
+
+## 2026-12-13 — University batch #53849–#53853 partial release (v15.8 FULL)
+- Claim under review: five university drafts eligible for publication with only playback, social multimedia and responsive QA exceptions.
+- Observed: MIT #53849 cover #53854 uses the same original Wikimedia Commons photograph as Eindhoven draft #52969 cover #53028 (Datacenter_Server_Racks_(22370909788).jpg); exact cross-draft file equality not tested. Nonwaivable cover-reuse risk: held as draft. Other four source filename media searches returned only their assigned covers; exhaustive historical image hash audit not completed.
+- Correction: released #53850–#53853 only; WordPress publish acknowledgement and separate view readback confirmed all four. External public web retrieval failed; do not claim signed-out HTTP or full rendering verification. Playback/English audio, story-specific social embeds, and responsive visual QA exceptions explicitly authorized; social delivery itself not verified.
+- Evidence: [release archive](https://github.com/1freetech/Bitcoinversus.tech/blob/main/archive/2026/12/2026-12-13-v15.8-top-five-universities-53849-53853-release-qa.json), [prior watermark retest](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49165553551). All three release archive blobs read back identically: 0cd5243e570bfeb52dd25d83b51387551b636bbc.
+- Status: PARTIAL RELEASE; MIT cover replacement and independent public verification open. Primary rotation #14 Energy & Power preserved; no cursor change made.
+- Regression rule: check source-photo reuse in media library and archives before release; do not equate unique attachment IDs with distinct covers, or authenticated readback with independent public access.
