@@ -3469,3 +3469,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — PS2 countdown #52955 publication checkpoint
 
 - [Publication evidence](incidents/2026-12-13-52955-ps2-countdown-publication.md): published, exact body preserved, seven distinct ranked game iframe IDs and seven matching oEmbed HTTP 200 responses, canonical 1200×630 WebP composed, three identical archives. Independent public-page playback run 49128781188 not yet certified. No rotation advancement; historical totals unchanged.
+
+
+### 2026-12-13 — Proof of Work #52853 final publication
+
+- [Final publication evidence](incidents/2026-12-13-v15.5-52853-proof-of-work-final-publication.md): editor-authorized exceptions; signed-out HTTP 200 and matching canonical, both hosted image hashes match, four internal links HTTP 200, public HTML social rows 1+1. Playback/social interaction blocked and responsive visual inspection not certified. Six matching final archive files verified across three repositories. No rotation advancement; historical totals unchanged.
