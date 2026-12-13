@@ -3589,3 +3589,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 country drafts #53367–53374 source and media preflight
 
 - [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-source-media-preflight.md): five primary reports confirmed, four source revisions verified, five exact draft readbacks. Eight photo candidates machine-rendered with canonical crop; two cover sources rejected for prior reuse, transfer blocked, zero uploads or qualified playback. Three identical draft checkpoints; no publication or cursor advancement. Historical counts unchanged.
+
+
+### 2026-12-13 — v15.6 stories #53363–53365 final publication
+
+- [Final publication audit](incidents/2026-12-13-v15.6-53363-53365-final-publication.md): three published with explicitly authorized playback and visual QA exceptions; separate WordPress view/edit readback and three replacement iframe references verified. Independent signed-out public fetch inaccessible, actual playback and visual QA not certified. Three matching final archives. Rotation unchanged; historical totals unchanged. Apply LT-0150.
