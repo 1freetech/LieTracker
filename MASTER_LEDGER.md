@@ -3580,3 +3580,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 lessons #53242–53246 social widget retest
 
 - [Native social retest](incidents/2026-12-13-v15.6-53242-53246-native-social-retest.md): five authentic WordPress Reddit embed blocks generated, 10/10 client iframe tests blocked with HTTP 403; fallback links remain. All 15 educational assets, ten photos and five exact draft sources retained; both checkpoint and retest archives identical across all three repositories. Publication and rotation held; historical counts unchanged.
+
+
+### 2026-12-13 — Five v15.6 lessons #53242–53246 final publication
+
+- [Final publication audit](incidents/2026-12-13-v15.6-53242-53246-five-lesson-final-publication.md): all five published with named exceptions; public HTTP 200 and canonical 5/5, 15 video references, five social fallback links, ten exact hosted image hashes. Prior fixture playback 30/30; native social rendering and live functional/visual QA remain uncertified. Three identical final source and QA archives. Historical counts unchanged.
