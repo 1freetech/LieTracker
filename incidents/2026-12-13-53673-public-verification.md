@@ -1,0 +1,5 @@
+# Story #53673 — public verification
+
+2026-12-13. Documentation only. The Library of Congress story was already published when WordPress was reread; no repeat publication or rotation write was performed. Independent signed-out run 49155881083, job 151213172851, returned HTTP 200, matching canonical and headline, cover, video and dataset references. Earlier functional run 49155392709, job 151211618131, decoded 1200×630 cover and confirmed exact canonical watermark crop, official announcement and dataset HTTP 200; official transcript HTTP 403 in runner and 0/2 muted fixture playback tests advanced. Full visual, audio and functional QA remain unverified; do not equate successful workflow execution with passing every test. Three exact source archives and three public verification archives read back, blobs 7195b2e8cb2bf160ea5c93440b01d2e69faf78dc and be392713f5f776a98077d07ad39f1b4a0e256401. Historical totals unchanged. Apply LT-0150.
+
+Evidence: https://github.com/1freetech/Bitcoinversus.tech/blob/a8d4a95a0b8606fb76e926b30c840e660bdfa1ba/archive/2026/12/2026-12-13-53673-public-verification.json
