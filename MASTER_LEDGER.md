@@ -3347,3 +3347,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52752 archival cover recovery
 
 - [Recovery QA](incidents/2026-12-13-v15.5-52752-landauer-cover-recovery.md): authentic portrait recovered, canonical 1200×630 WebP generated and attached; four internal links passed. Multimedia workflow still in progress; actual playback/social and hosted QA outstanding. Three matching draft checkpoints; no publication or cursor advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — #52752 Rolf Landauer final publication
+
+- [Final publication QA and evidence](incidents/2026-12-13-v15.5-52752-landauer-final-publication.md): published under editor-authorized functional multimedia and responsive QA exceptions; signed-out HTTP 200 and canonical URL verified; hosted images hash/watermark 2/2, native MIT video fixture playback 2/2; Reddit blocked at both widths and live responsive QA outstanding. Three identical final archives verified. No cursor advancement; historical totals unchanged.
