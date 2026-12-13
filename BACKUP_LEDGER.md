@@ -3718,3 +3718,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53813 media recovery hold
 
 - [Evidence](incidents/2026-12-13-53813-media-recovery-hold.md): hosted canonical cover 53831 and chart 53833 exact hash/pixel checks pass; 100 chart formats reviewed, 4/4 internal links HTTP 200. Archival cover does not satisfy actual-fight requirement; body photo, native social, playback and responsive QA outstanding. Three identical recovery checkpoints verified. Draft retained, no publication/rotation change. Apply LT-0150; historical counts unchanged.
+
+
+### 2026-12-13 — v15.8 rotation #19–15 final publication
+
+- [Evidence](incidents/2026-12-13-v15.8-rotation19-15-final-publication.md): 5/5 released and independently HTTP 200, 10/10 exact hosted watermark matches, 20/20 links, 10/10 responsive structural checks after EU desktop retry, 4/4 native live playback tests advanced. Three exact source, verification and retry archives. Outstanding playback, social and complete visual QA explicitly authorized; rotation #14 verified. Historical counts unchanged. Apply LT-0150.
