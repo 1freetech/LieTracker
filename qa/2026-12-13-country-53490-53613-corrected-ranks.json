@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "project": "BitcoinVersus.tech",
+  "standard": "v15.7 FULL",
+  "status": "DRAFT_QA_HOLD",
+  "ids": [
+    53490,
+    53491,
+    53492,
+    53493,
+    53613
+  ],
+  "ranks": [
+    132,
+    65,
+    131,
+    66,
+    130
+  ],
+  "published": 0,
+  "coverage": 127,
+  "cursorUnchanged": true,
+  "correction": "Eritrea rank 130 restored; Georgia draft 53494 preserved as next rank 129 for subsequent applicable turn.",
+  "openQA": [
+    "All five featured covers missing",
+    "Video playback and responsive QA unverified",
+    "Additional media and chart review incomplete"
+  ],
+  "archives": [
+    "a47689d712489d3a3b8d875e8bc3aa1ab95686cd",
+    "2cf7b8d51c4db5f2c9c189f0b0f7ca86feb1b6d4",
+    "95e3d6665a24abc675f1f0a94373e7b7cfd6a03b"
+  ]
+}
