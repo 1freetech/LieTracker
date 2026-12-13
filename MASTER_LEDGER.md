@@ -3441,3 +3441,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.4 five infrastructure drafts #52833–52838
 
 - [Batch QA evidence](incidents/2026-12-13-v15.4-52833-52838-infrastructure-batch-qa.md): five hosted cover hashes and watermark patches verified; 0/10 advancing video tests; five drafts and three synchronized checkpoint archives. No publication or formal cursor advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — Game Boy countdown #52894 publication and corrective lesson
+
+- [Publication evidence and correction](incidents/2026-12-13-52894-game-boy-publication.md): transient article-body truncation caused by connector content-shape handling, immediately restored and read back. Require content normalization and prepublication completeness assertions. Canonical 1200×630 WebP prepared, three exact archives verified, video oEmbed 2/2; playback and signed-out inspection not yet certified. No rotation advancement or full Super QA claim.
