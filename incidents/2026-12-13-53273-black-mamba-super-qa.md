@@ -7,3 +7,8 @@
 - Verified original 2021 Donoghue and Hattie meta-analysis reference. Practice model is cumulative hours, not measured mastery.
 - Exact updated archive content SHA fac4b8ee5e15a37e2810fb26638ba90d8b1cf81e across Bitcoinversus.tech, TechCert, OpenCert.tech (archive/2026/12/13/53273-black-mamba-theory.md).
 - Preventive rule LT-0150: visually inspect actual cover crop before assignment; distinguish oEmbed and player initialization from actual time advancement; do not mark full Super QA passed with unresolved functional checks. No historical counts or rotation change.
+
+## Final asset and chart correction follow-up
+- Independent signed-out [run 49144766178](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49144766178), job 151177725665: HTTP 200 and matching canonical article URL; final cover HTTP 200, exact prepared SHA-256, 1200×630 WebP and page reference; both then-hosted charts HTTP 200 and referenced. Pixel inspection showed original column chart overlapping its 4-year label. Corrected column chart #53340 rendered and inspected in [run 49144826374](https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49144826374), job 151177923731; 1200×630 PNG, prepared SHA-256 ca3be686ebf6b55ab040f031e60dd03a81c8067c7b1e5798124cc4020dcd7e3b; WordPress readback confirms updated chart ID and URL. Final replacement hosted hash not independently certified.
+- Second browser playback job 151177086587: both oEmbeds HTTP 200, actual playback timed out 4/4 again. Total actual playback verified 0/8, not a finding that ordinary users cannot play the videos. No full Super QA pass.
+- Final updated archives all report matching blob 6b80c6795ad4ef3c231e6f9d5bf52b996c86f9e5. Historical counts unchanged.
