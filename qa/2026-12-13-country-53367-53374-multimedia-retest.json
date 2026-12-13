@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-13",
+  "project": "BitcoinVersus.tech",
+  "batch": [
+    53367,
+    53369,
+    53371,
+    53372,
+    53374
+  ],
+  "status": "DRAFT_QA_HOLD",
+  "published": 0,
+  "playbackVerified": 0,
+  "featuredMediaMetadataVerified": 5,
+  "videoEmbedsSaved": 5,
+  "repair": "53369 NBC Namibia contextual YouTube embed added; official company video still unverified",
+  "defects": [
+    "Actual playback and visual watermark checks outstanding",
+    "Zambia and Chad lack second body media",
+    "Oryx official company video not verified",
+    "No independent public page QA"
+  ],
+  "archiveType": "draft retest only",
+  "archives": [
+    {
+      "repo": "1freetech/Bitcoinversus.tech",
+      "commit": "2ab1e5b6a251f97faedc10a475932b0c9a417310"
+    },
+    {
+      "repo": "1freetech/techcert",
+      "commit": "4e1e4ead1880a7ec001c6734b7a7279c2d786ce8"
+    },
+    {
+      "repo": "1freetech/opencert.tech",
+      "commit": "531a9e1bb2666705314d4d16d3b47972231008ca"
+    }
+  ],
+  "rotationAdvanced": false
+}
