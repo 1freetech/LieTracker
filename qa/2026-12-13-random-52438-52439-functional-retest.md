@@ -1,0 +1,3 @@
+# Functional retest 52438–52439
+
+Run 49101238390 job 151039638110: completed job, all four hosted watermark patches equal, both fixture widths passed overflow tests; YouTube playback timed out four times; Reddit blockquote selector timed out four times, so widget state unverified. Repaired Alight video to confirmed official 214ugzq6QRY with contextual caption and direct fallback; confirmed Glasgow official source and added direct fallback. Focused retest 49101708505 job 151041099746 uses transformed-widget and player diagnostics. Draft archive checkpoint qa/drafts/2026-12-13-v15.4-52438-52439-functional-retest.json verified across three repos. No final publication or final archive certified, no cursors advanced.
