@@ -3266,7 +3266,23 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 - [Final publication and independent HTTP evidence](incidents/2026-12-12-v15.3-52341-52342-final-publication.md): both published with explicit QA exceptions; independent public HTTP 200, canonical URLs and hosted cover hashes verified 2/2; three identical final archives. Functional playback remains an authorized exception. Formal cursors unchanged. Historical totals unchanged.
 
+### 2026-12-12 — PDF rotation #52368–52369 final publication
+
+- [Live QA and archive evidence](incidents/2026-12-12-pdf-slots-20-21-52368-52369-final.md): two public HTTP 200 pages; four passing browser tests; touch and wheel scrolling, native video playback with decoded audio/video, actual X and Bluesky rendering, six canonical watermark pixel matches; three exact synchronized archives. PDF cursor advanced to #22 Space & Science. Scope limitations documented; historical totals unchanged.
+
+- 2026-12-13: [PDF slots 22–23 incident](incidents/2026-12-13-pdf-slots-22-23-52435-52436.md): #52435 verified published, #52436 held for functional video QA; three archives synchronized; cursor 23.
+
 
 ### 2026-12-13 — Primary rotation #11 Go publication checkpoint
 
 - [Publication and partial QA evidence](incidents/2026-12-13-52082-primary-rotation-publication-checkpoint.md): WordPress #52082 published and native video saved; preflight playback verified, three identical archives; independent public QA outstanding. Cursor held; historical totals unchanged.
+
+
+### 2026-12-13 — v15.4 #52484 functional QA
+
+- [QA evidence](incidents/2026-12-13-v15.4-52484-functional-qa.md): Both YouTube oEmbed requests returned 200; actual playback failed 0/4. Hosted cover hash and canonical watermark verified; three identical draft checkpoints. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.4 #52484 final publication
+
+- [QA evidence](incidents/2026-12-13-v15.4-52484-final-publication.md): Published with editor-authorized outstanding QA exceptions; independent public HTTP 200, canonical URL, both hosted asset hashes and iframe references verified; three exact final archives. Actual playback remains unverified. Historical totals unchanged.
