@@ -3363,3 +3363,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - Prevention: template owns branded follow rows; omit redundant article-body follow rows where template provides them. Inspect the effective rendered page on desktop and mobile for exactly one below-cover and one after-story row, correct order and destinations; preserve actual story-specific social embeds.
 - Status: closed prevention reference; documentation only, no live repair requested or performed.
 - Source: [incident](incidents/2026-12-13-LT-0231-52752-duplicate-social-row.md).
+
+### 2026-12-13 — #52764 running backs recovery
+
+- [Draft recovery QA evidence](incidents/2026-12-13-52764-nfl-running-backs-recovery.md): NFL/PFR rank and rushing yardage matched 7/7; six X blocks saved; original cover download DNS blocked; playback and responsive QA not certified. Three identical draft checkpoints; no publication or cursor advancement. Historical totals unchanged.
