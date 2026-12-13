@@ -3565,3 +3565,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Five v15.6 lessons #52404–53123 final publication
 
 - [Final publication audit](incidents/2026-12-13-v15.6-52404-53123-five-lesson-final-publication.md): all five published with explicit named QA exceptions; signed-out HTTP 200 and canonical match 5/5, 15 video references, five social fallback links and ten exact hosted image hashes. Prior fixture playback 30/30; native social rendering and live functional/visual verification remain uncertified. Three identical final source archives and three identical QA archives. Historical counts unchanged.
+
+
+### 2026-12-13 — Five v15.6 lesson drafts #53242–53246 multimedia QA
+
+- [Evidence](incidents/2026-12-13-v15.6-53242-53246-multimedia-qa.md): five new distinct cover hashes, 10/10 hosted photo hashes, 20/20 internal HTTP checks and 30/30 educational video fixture playback tests. Native social rendering blocked; all five remain drafts. Three matching draft checkpoints, no publication or rotation advancement. Historical totals unchanged.
