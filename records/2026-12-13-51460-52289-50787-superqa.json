@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-13",
+  "engine": "v15.4 FULL",
+  "run": 49098878303,
+  "job": 151032178338,
+  "records": [
+    {
+      "post": 51460,
+      "defect": "Missing featured cover, scoring progression and native X video in original draft",
+      "actual": "Uploaded 52466 cover and 52467 scoring chart; inserted CBS Sports Luter and Army Football Bousum X embeds",
+      "status": "repaired in draft; hosted pixel and X playback retest pending",
+      "evidence": "Official Army box score; DVIDS 10154767; X 2131846876219502999 and 2131886224553959545",
+      "preventive_rule": "47C and 47E; hold sports recaps until verified"
+    },
+    {
+      "post": 51460,
+      "defect": "Supplemental video playback not established",
+      "actual": "CBS and Navy YouTube oEmbed 200, playback time 0 and readyState 0",
+      "status": "blocked, not proof that public users cannot play",
+      "preventive_rule": "47H; actual time progression required"
+    },
+    {
+      "post": 52289,
+      "defect": "Hosted cover canonical watermark exact-pixel test false",
+      "actual": "Media 52287, 1200x630 WebP; replacement public-domain still workflow initiated",
+      "status": "open",
+      "preventive_rule": "47C/47D; inspect pixel placement, never overlay blindly"
+    },
+    {
+      "post": 52289,
+      "defect": "Body photograph canonical coordinate test false",
+      "actual": "Media 52288 is 1200x674; fixed-size cover crop comparison cannot establish whether mark is absent or incorrect",
+      "status": "inspection required; not confirmed duplicate/missing watermark",
+      "preventive_rule": "47D; test actual dimensions and inspect full image"
+    },
+    {
+      "post": 52289,
+      "defect": "BFI YouTube playback not established",
+      "actual": "Qei4I0Vun-I oEmbed 200, currentTime 0, readyState 0",
+      "status": "blocked; retest initiated",
+      "preventive_rule": "47H"
+    },
+    {
+      "post": 50787,
+      "defect": "Xbox official trailer playback not established",
+      "actual": "1pM1-WsXtVs oEmbed 200, currentTime 0, readyState 0; cover canonical exact pixel passed",
+      "status": "blocked; retest initiated",
+      "preventive_rule": "47A and 47H"
+    }
+  ],
+  "retest_commit": "aec22b2645147e0669c8d1caf3dc4b4e46834fc1",
+  "publication": "none; no rotation movement"
+}
