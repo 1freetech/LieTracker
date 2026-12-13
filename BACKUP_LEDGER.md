@@ -3518,3 +3518,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Wikideas1 substation photograph duplicate sweep
 
 - [Sweep evidence](incidents/2026-12-13-wikideas1-transformer-photo-duplicate-sweep.md): 26 published articles repaired (13 new video embeds, 13 repositioned); one known placement retained in #52209. Public HTTP and body checks 27/27 passed. Three batches synchronized across all three repositories. Exhaustive perceptual comparison, playback/audio and responsive visual checks not certified. No media deletions or rotation changes; historical totals unchanged.
+
+
+### 2026-12-13 — #52628–52632 recovered functional Super QA
+
+- [Recovered QA evidence](incidents/2026-12-13-v15.5-52628-52632-recovered-functional-qa.md): five hosted canonical cover crops and distinct hashes verified, three signed-out HTTP 200/canonicals and six responsive widths verified; Cloudflare fixture and ETF live playback advanced with decoded audio. Silvaco and Cardano playback remained zero, Nexus lacked video. Three exact QA checkpoints; no new publications, final archives, cursor advancement or historical totals change. A successful workflow exit is not a passing individual test.
