@@ -3371,3 +3371,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 primary five social and factual recovery
 
 - [Draft QA recovery evidence](incidents/2026-12-13-v15.5-primary-52628-52632-social-recovery.md): four social blocks saved/read back; Nexus measurement distinction clarified; prior fixture logs recovered. Three exact draft checkpoints verified; required cover, authentic body imagery and functional checks outstanding. No publication or cursor advancement; historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 #52647–52648 final publication
+
+- [Final publication evidence](incidents/2026-12-13-v15.5-52647-52648-final-publication.md): two published under editor-authorized exceptions, WordPress readback confirmed; independent public fetch unavailable, playback 0/2 and responsive/audio/exhaustive duplicate checks outstanding. Three matching final archives verified. Formal cursors unchanged; historical totals unchanged.
