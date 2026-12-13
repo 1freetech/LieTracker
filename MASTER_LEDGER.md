@@ -3265,3 +3265,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — v15.3 random rotation #52341–52342 final publication
 
 - [Final publication and independent HTTP evidence](incidents/2026-12-12-v15.3-52341-52342-final-publication.md): both published with explicit QA exceptions; independent public HTTP 200, canonical URLs and hosted cover hashes verified 2/2; three identical final archives. Functional playback remains an authorized exception. Formal cursors unchanged. Historical totals unchanged.
+
+
+### 2026-12-13 — Primary rotation #11 Go publication checkpoint
+
+- [Publication and partial QA evidence](incidents/2026-12-13-52082-primary-rotation-publication-checkpoint.md): WordPress #52082 published and native video saved; preflight playback verified, three identical archives; independent public QA outstanding. Cursor held; historical totals unchanged.
