@@ -1,0 +1,3 @@
+# Completed retest — drafts 52438 and 52439
+
+Run 49101708505, job 151041099746: completed. All four fixture viewport checks show no horizontal overflow; four native Reddit iframes rendered. Video currentTime stayed 0 in all four trials; no playback pass. Initial run 49101238390 confirmed all four hosted watermark patches exactly match approved mark. Both posts independently reread as drafts with covers intact. Direct official video links retained. Facebook URL and live article QA remain unverified. Three-repository retest evidence checkpoint readback verified: qa/drafts/2026-12-13-v15.4-52438-52439-functional-retest-results.json. No publication or final publication archive; no rotation advancement. Editor did not explicitly authorize a failed playback exception.
