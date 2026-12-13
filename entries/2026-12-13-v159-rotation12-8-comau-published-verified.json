@@ -1,0 +1,656 @@
+{
+  "date": "2026-12-13",
+  "version": "v15.9 FULL",
+  "classification": "PUBLISHED — independently verified with explicit scoped QA exceptions",
+  "authorization": "Publish drafts #53785, #53899, #53526, #53901, #52616 and #53903 with explicitly authorized outstanding playback, English audio, social multimedia, FiberCop official company video and responsive functional QA exceptions. Independently verify publication, synchronize all three final archives and update LieTracker. Treat Comau as supplemental coverage.",
+  "scope_exceptions": [
+    "Actual video playback",
+    "English audio",
+    "Story-specific social multimedia",
+    "FiberCop official company video",
+    "Responsive functional QA"
+  ],
+  "other_limitations": [
+    "Exhaustive historical cover visual comparison not completed; six covers and six body assets distinct in retest.",
+    "No independently confirmed social network delivery.",
+    "Some external links returned runner 403/timeout; not interpreted as confirmed broken."
+  ],
+  "rotation": {
+    "primary": [
+      12,
+      11,
+      10,
+      9,
+      8
+    ],
+    "supplemental": 53785,
+    "next_after_verified": 7
+  },
+  "qa": {
+    "run": 49179004777,
+    "archive": "qa/drafts/2026-12-13-v159-six-story-functional-retest-results.json",
+    "blob": "4d3e69cb0c978ecb535cf2fe4071a11f4f12b80b",
+    "hosted_images_pass": 12,
+    "fixture_geometry_pass": 12,
+    "video_playback_verified": 0
+  },
+  "posts": [
+    {
+      "id": 53899,
+      "slug": "agentic-ai-security-guidance-harness-sandbox-escape-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:19",
+      "link": "https://bitcoinversus.tech/2026/12/13/agentic-ai-security-guidance-harness-sandbox-escape-december-2026/",
+      "categories": [
+        965824,
+        27318186
+      ],
+      "tags": [],
+      "featured_media": 53931,
+      "meta": {
+        "advanced_seo_description": "International cybersecurity agencies expand guidance on agent permissions, execution harnesses, monitoring and layered containment.",
+        "jetpack_seo_html_title": "",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": false,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "Cybersecurity Agencies Expand Agentic AI Security Guidance With Sandbox Escape Case Study #Cybersecurity #AgenticAI #SecureDesign",
+        "jetpack_publicize_feature_enabled": false,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "Cybersecurity Agencies Expand Agentic AI Security Guidance With Sandbox Escape Case Study",
+      "excerpt": "International cybersecurity agencies expand guidance on agent permissions, execution harnesses, monitoring and layered containment.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-v159-cover-licensed-canonical.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-body-network-cables-unique.webp"
+      ],
+      "videos": [
+        "svGRZtwuUs4"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/ukaea-fusion-research-cyber-incident-contained-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/cloudflare-cloud-workload-security-inline-api-policy-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/palo-alto-pan-os-cve-2026-0342-saml-security-hotfix-december-2026/"
+      ],
+      "rotation_slot": 12
+    },
+    {
+      "id": 53526,
+      "slug": "rust-project-2027-maintainers-in-residence-funding-proposal-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:32",
+      "link": "https://bitcoinversus.tech/2026/12/13/rust-project-2027-maintainers-in-residence-funding-proposal-december-2026/",
+      "categories": [
+        44329
+      ],
+      "tags": [],
+      "featured_media": 53962,
+      "meta": {
+        "advanced_seo_description": "The Rust Leadership Council’s December update outlines proposed maintainer funding, compiler support and mentorship initiatives for 2027.",
+        "jetpack_seo_html_title": "",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": false,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "Rust Project Proposes Funding Up to Four Additional Maintainers in Residence for 2027 #RustLang #OpenSource #Programming #SoftwareEngineering",
+        "jetpack_publicize_feature_enabled": true,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "Rust Project Proposes Funding Up to Four Additional Maintainers in Residence for 2027",
+      "excerpt": "The Rust Leadership Council’s December update outlines proposed maintainer funding, compiler support and mentorship initiatives for 2027.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53526-v159-cover-exact-repair.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53526-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "Z0s98Z7DxFY"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/11/29/nixos-26-11-systemd-boot-automatic-boot-assessment-rollback-2026/",
+        "https://bitcoinversus.tech/2026/12/11/godot-4-8-stable-game-engine-release-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/google-summer-of-code-2027/",
+        "https://bitcoinversus.tech/2026/12/04/godot-w4-games-console-porting-tools-ps5-xbox-2027/"
+      ],
+      "rotation_slot": 11
+    },
+    {
+      "id": 53901,
+      "slug": "microsoft-wsl-310-prerelease-azure-linux-4-container-networking-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:35",
+      "link": "https://bitcoinversus.tech/2026/12/13/microsoft-wsl-310-prerelease-azure-linux-4-container-networking-december-2026/",
+      "categories": [
+        34922710,
+        27318186
+      ],
+      "tags": [],
+      "featured_media": 53928,
+      "meta": {
+        "advanced_seo_description": "WSL 3.1.0 preview adds an official Azure Linux distribution entry and improves container networking, DNS resolution and virtual machine management.",
+        "jetpack_seo_html_title": "",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": false,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "Microsoft’s WSL 3.1 Pre-Release Adds Azure Linux 4 and Expands Container Networking #WSL #Linux #Windows #Containers",
+        "jetpack_publicize_feature_enabled": false,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "Microsoft’s WSL 3.1 Pre-Release Adds Azure Linux 4 and Expands Container Networking",
+      "excerpt": "WSL 3.1.0 preview adds an official Azure Linux distribution entry and improves container networking, DNS resolution and virtual machine management.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-cover-licensed-canonical.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "HkCI5dG3Qvo"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/12/10/space-grade-linux-foundation-yocto-spacecraft-software-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/firefox-enterprise-162-dlp-proxy-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/samba-security-releases-aes-gmac-signing-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/grml-2026-12-cloud-init-tmux-linux-rescue-december-2026/"
+      ],
+      "rotation_slot": 10
+    },
+    {
+      "id": 52616,
+      "slug": "fibercop-italy-15-9-million-ftth-premises-netbook-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:38",
+      "link": "https://bitcoinversus.tech/2026/12/13/fibercop-italy-15-9-million-ftth-premises-netbook-december-2026/",
+      "categories": [
+        5812,
+        27318186
+      ],
+      "tags": [],
+      "featured_media": 53929,
+      "meta": {
+        "advanced_seo_description": "FiberCop reports 15.9 million full-fiber premises in Italy, up 600,000 since June. Here is what the wider 29 million coverage figure measures.",
+        "jetpack_seo_html_title": "FiberCop Passes 15.9 Million Italian Premises With Full Fiber",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "article",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": true,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "",
+        "jetpack_publicize_feature_enabled": false,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "FiberCop Passes 15.9 Million Italian Premises With Full Fiber",
+      "excerpt": "FiberCop reported 15.9 million Italian property units passed by full fiber in September. Its broader 29 million figure includes networks where fiber stops short of the premises.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-52616-v159-cover-licensed-canonical.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-52616-v159-body-exact-repair.webp"
+      ],
+      "videos": [
+        "NiCgcUTL9_Q"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/12/11/guinea-bissau-wardip-national-fiber-optic-backbone-procurement-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/hawaiian-islands-fiber-link-24-pair-subsea-cable-capacity-presale-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/ericsson-swisscom-fastweb-italy-ran-5g-standalone-december-2026/",
+        "https://bitcoinversus.tech/2026/12/11/cote-divoire-aigf-5g-frequency-trials-rollout-december-2026/"
+      ],
+      "rotation_slot": 9
+    },
+    {
+      "id": 53903,
+      "slug": "exascale-one-megawatt-three-us-data-center-sites-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:42",
+      "link": "https://bitcoinversus.tech/2026/12/13/exascale-one-megawatt-three-us-data-center-sites-december-2026/",
+      "categories": [
+        5177360,
+        27318186
+      ],
+      "tags": [],
+      "featured_media": 53934,
+      "meta": {
+        "advanced_seo_description": "Exascale announces multi-year capacity agreements totaling 1 MW, with availability expected in the first quarter of 2027.",
+        "jetpack_seo_html_title": "",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": false,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "Exascale Contracts 1 MW of U.S. Data Center Capacity Across Three Sites for Early 2027 #DataCenters #AIInfrastructure #GPUComputing #PowerCapacity",
+        "jetpack_publicize_feature_enabled": false,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "Exascale Contracts 1 MW of U.S. Data Center Capacity Across Three Sites for Early 2027",
+      "excerpt": "Exascale announces multi-year capacity agreements totaling 1 MW, with availability expected in the first quarter of 2027.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-cover-licensed-canonical.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "ljLVYdneZ54"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/12/13/kazakhstan-germany-data-center-energy-efficiency-pue-water-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/osdcec-028-chiller-minimum-evaporator-flow-operating-limits/",
+        "https://bitcoinversus.tech/2026/12/13/osdctc-029-ups-maintenance-bypass-closeout-power-protection/",
+        "https://bitcoinversus.tech/2026/12/10/nscale-monarch-west-virginia-data-center-financing-pause-december-2026/"
+      ],
+      "rotation_slot": 8
+    },
+    {
+      "id": 53785,
+      "slug": "comau-battery-busbar-welding-robot-kitting-eurofmx-grail-december-2026",
+      "status": "publish",
+      "date_gmt": "2026-12-13T23:54:45",
+      "link": "https://bitcoinversus.tech/2026/12/13/comau-battery-busbar-welding-robot-kitting-eurofmx-grail-december-2026/",
+      "categories": [
+        13426
+      ],
+      "tags": [],
+      "featured_media": 53930,
+      "meta": {
+        "advanced_seo_description": "Comau details two EU-backed industrial AI pilots: laser welding battery busbars and robotic picking and kitting inside factories.",
+        "jetpack_seo_html_title": "Comau Plans AI Trials for Battery Busbar Welding and Factory Parts Picking",
+        "jetpack_seo_noindex": false,
+        "jetpack_seo_schema_type": "article",
+        "jetpack_seo_llms_txt_always_include": false,
+        "_jetpack_newsletter_access": "",
+        "_jetpack_dont_email_post_to_subs": true,
+        "_jetpack_newsletter_tier_id": 0,
+        "_jetpack_memberships_contains_paywalled_content": false,
+        "_wpcom_ai_launchpad_first_post": false,
+        "_jetpack_hide_featured_image": false,
+        "_jetpack_featured_image_duplicate_dismissed": 0,
+        "_jetpack_feature_clip_id": 0,
+        "_jetpack_memberships_contains_paid_content": false,
+        "footnotes": "",
+        "jetpack_publicize_message": "",
+        "jetpack_publicize_feature_enabled": false,
+        "jetpack_social_post_already_shared": true,
+        "jetpack_social_options": {
+          "image_generator_settings": {
+            "template": "highway",
+            "default_image_id": 0,
+            "font": "",
+            "enabled": false
+          },
+          "version": 2
+        },
+        "jetpack_post_was_ever_published": false
+      },
+      "title": "Comau Plans AI Trials for Battery Busbar Welding and Factory Parts Picking",
+      "excerpt": "Comau details two EU-backed industrial AI pilots: laser welding battery busbars and robotic picking and kitting inside factories.",
+      "exact_source": true,
+      "cover_match": true,
+      "cover_url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-cover-licensed-canonical.webp",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "PgxzfWKyOcs"
+      ],
+      "internal_links": [
+        "https://bitcoinversus.tech/2026/11/14/bmw-woodruff-south-carolina-gen6-battery-plant-ix5-2026/",
+        "https://bitcoinversus.tech/2026/12/11/nexcom-robowiz-us-robotics-ecosystem-partners-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/noble-machines-moby-robot-preorders-2027-industrial-automation/",
+        "https://bitcoinversus.tech/2026/10/04/osrtc-001-industrial-robot-safety-e-stops-safeguarding-safe-workcell-entry/"
+      ],
+      "rotation_slot": null
+    }
+  ],
+  "source_archive": "archive/2026/12/2026-12-13-v15.9-rotation12-8-comau-published-source.json",
+  "source_blob": "556d18cbf33081e9eaf3c2093d19fb4487ef4730",
+  "source_archives_exact_readback": true,
+  "public_verification": {
+    "run": 49181654854,
+    "job": 151295723199,
+    "results": [
+      {
+        "id": 53899,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/agentic-ai-security-guidance-harness-sandbox-escape-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/agentic-ai-security-guidance-harness-sandbox-escape-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "Cybersecurity Agencies Expand Agentic AI Security Guidance With Sandbox Escape Case Study"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/12/ukaea-fusion-research-cyber-incident-contained-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/10/cloudflare-cloud-workload-security-inline-api-policy-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/12/palo-alto-pan-os-cve-2026-0342-saml-security-hotfix-december-2026/",
+            200
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "id": 53526,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/rust-project-2027-maintainers-in-residence-funding-proposal-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/rust-project-2027-maintainers-in-residence-funding-proposal-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "Rust Project Proposes Funding Up to Four Additional Maintainers in Residence for 2027"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/11/29/nixos-26-11-systemd-boot-automatic-boot-assessment-rollback-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/11/godot-4-8-stable-game-engine-release-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/10/google-summer-of-code-2027/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/04/godot-w4-games-console-porting-tools-ps5-xbox-2027/",
+            200
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "id": 53901,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/microsoft-wsl-310-prerelease-azure-linux-4-container-networking-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/microsoft-wsl-310-prerelease-azure-linux-4-container-networking-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "Microsoft’s WSL 3.1 Pre-Release Adds Azure Linux 4 and Expands Container Networking"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/12/10/space-grade-linux-foundation-yocto-spacecraft-software-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/13/firefox-enterprise-162-dlp-proxy-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/12/samba-security-releases-aes-gmac-signing-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/12/grml-2026-12-cloud-init-tmux-linux-rescue-december-2026/",
+            200
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "id": 52616,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/fibercop-italy-15-9-million-ftth-premises-netbook-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/fibercop-italy-15-9-million-ftth-premises-netbook-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "FiberCop Passes 15.9 Million Italian Premises With Full Fiber"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/12/11/guinea-bissau-wardip-national-fiber-optic-backbone-procurement-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/13/hawaiian-islands-fiber-link-24-pair-subsea-cable-capacity-presale-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/10/ericsson-swisscom-fastweb-italy-ran-5g-standalone-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/11/cote-divoire-aigf-5g-frequency-trials-rollout-december-2026/",
+            200
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "id": 53903,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/exascale-one-megawatt-three-us-data-center-sites-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/exascale-one-megawatt-three-us-data-center-sites-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "Exascale Contracts 1 MW of U.S. Data Center Capacity Across Three Sites for Early 2027"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/12/13/kazakhstan-germany-data-center-energy-efficiency-pue-water-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/13/osdcec-028-chiller-minimum-evaporator-flow-operating-limits/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/13/osdctc-029-ups-maintenance-bypass-closeout-power-protection/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/10/nscale-monarch-west-virginia-data-center-financing-pause-december-2026/",
+            200
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "id": 53785,
+        "status": 200,
+        "url": "https://bitcoinversus.tech/2026/12/13/comau-battery-busbar-welding-robot-kitting-eurofmx-grail-december-2026/",
+        "canonical": "https://bitcoinversus.tech/2026/12/13/comau-battery-busbar-welding-robot-kitting-eurofmx-grail-december-2026/",
+        "canonical_match": true,
+        "headline_match": true,
+        "headings": [
+          "Comau Plans AI Trials for Battery Busbar Welding and Factory Parts Picking"
+        ],
+        "cover_present": true,
+        "body_present": true,
+        "videos_present": true,
+        "internal_links": [
+          [
+            "https://bitcoinversus.tech/2026/11/14/bmw-woodruff-south-carolina-gen6-battery-plant-ix5-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/11/nexcom-robowiz-us-robotics-ecosystem-partners-december-2026/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/12/10/noble-machines-moby-robot-preorders-2027-industrial-automation/",
+            200
+          ],
+          [
+            "https://bitcoinversus.tech/2026/10/04/osrtc-001-industrial-robot-safety-e-stops-safeguarding-safe-workcell-entry/",
+            200
+          ]
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "release_summary": {
+    "published": 6,
+    "newly_published_this_execution": 5,
+    "already_published_concurrently": [
+      53899
+    ],
+    "signed_out_http_200": 6,
+    "canonical_match": 6,
+    "headline_match": 6,
+    "cover_and_body_and_video_reference_match": 6,
+    "internal_links_http_200": 24,
+    "canonical_watermark_hosted_pass": 12,
+    "fixture_geometry_pass": 12,
+    "actual_playback_verified": 0
+  },
+  "archive_writes": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "9d21f5ef68a2198fa038ae77f28e18fae07445b4"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "f8b41348f8782909bed398a57d735feb2fede526"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "ec82b75a35f2493801e81ca22c19303106c6acde"
+    }
+  ],
+  "archive_readback": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "sha": "888f0785bd7dc267cde353f52f447007c6a1aa4f",
+      "exact": true
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "sha": "888f0785bd7dc267cde353f52f447007c6a1aa4f",
+      "exact": true
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "sha": "888f0785bd7dc267cde353f52f447007c6a1aa4f",
+      "exact": true
+    }
+  ]
+}
