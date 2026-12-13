@@ -3487,3 +3487,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52962 Game Boy Advance countdown QA checkpoint
 
 - [Draft QA evidence](incidents/2026-12-13-52962-gba-countdown-qa-checkpoint.md): canonical 1200×630 WebP prepared, decoded cover visually inspected and attached; 7/7 matching video oEmbed responses and seven distinct saved rank embeds. Actual playback, hosted-byte and responsive browser evidence not yet certified. Three identical draft checkpoints verified. Publication held; no final archives or rotation advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — PDF slots 23–27 draft checkpoint
+
+- [Evidence](incidents/2026-12-13-v15.5-pdf-slots-23-27-52436-53012-checkpoint.md): existing #52436 reused, four new drafts #53009–53012; four internal links each. Media workflow reported eight HTTP 429 photo failures; four covers and required multimedia remain outstanding. Three exact draft checkpoints verified; no publication, final archive or cursor advancement. Historical totals unchanged.
