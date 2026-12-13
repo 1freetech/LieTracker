@@ -3276,3 +3276,13 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Primary rotation #11 Go publication checkpoint
 
 - [Publication and partial QA evidence](incidents/2026-12-13-52082-primary-rotation-publication-checkpoint.md): WordPress #52082 published and native video saved; preflight playback verified, three identical archives; independent public QA outstanding. Cursor held; historical totals unchanged.
+
+
+### 2026-12-13 — v15.4 #52484 functional QA
+
+- [QA evidence](incidents/2026-12-13-v15.4-52484-functional-qa.md): Both YouTube oEmbed requests returned 200; actual playback failed 0/4. Hosted cover hash and canonical watermark verified; three identical draft checkpoints. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.4 #52484 final publication
+
+- [QA evidence](incidents/2026-12-13-v15.4-52484-final-publication.md): Published with editor-authorized outstanding QA exceptions; independent public HTTP 200, canonical URL, both hosted asset hashes and iframe references verified; three exact final archives. Actual playback remains unverified. Historical totals unchanged.
