@@ -3296,3 +3296,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Primary rotation #11–#7 final publication
 
 - [Final evidence and exceptions](incidents/2026-12-13-primary-five-final-publication.md): five published, independent HTTP/canonical and exact unique covers confirmed; three exact archives; cursor #6; outstanding media limitations explicitly disclosed. Historical totals unchanged.
+
+### 2026-12-13 — v15.4 #52564 functional QA
+
+- [QA evidence](incidents/2026-12-13-v15.4-52564-functional-qa.md): 0/4 advancing video tests; hosted cover exact byte and watermark equality; three matching draft checkpoints; alternate official source retest not yet verified. No publication or cursor advancement. Historical totals unchanged.
