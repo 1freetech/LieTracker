@@ -3397,3 +3397,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 university countdown #52780 functional QA
 
 - [Draft QA evidence](incidents/2026-12-13-v15.5-52780-university-countdown-functional-qa.md): QS ranks and scores 7/7; official oEmbed 7/7; fixture playback 0/14, hosted cover hash and canonical watermark verified, internal links 4/4. Three identical draft checkpoints verified; no publication, final archives or cursor advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 university countdown #52780 final publication
+
+- [Final publication evidence](incidents/2026-12-13-v15.5-52780-university-countdown-final-publication.md): editor-authorized playback and responsive exceptions; independent signed-out HTTP 200, canonical URL, seven rank sections and seven iframe IDs; hosted cover hash and canonical watermark verified. Three exact final archives verified; playback/audio, responsive visual inspection and exhaustive cover comparison uncertified. No rotation advancement. Historical totals unchanged.
