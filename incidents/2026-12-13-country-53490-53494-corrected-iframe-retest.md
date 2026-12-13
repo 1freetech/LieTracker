@@ -1,0 +1,3 @@
+# Corrected country iframe retest
+
+Run 49149903404, job 151194167527. Corrected exact case-insensitive iframe path and query ID matching. Both X posts render official account, relevant text and exact destination links in publisher-origin synthetic harness. Actual WordPress rendering and click interaction remain unverified. Dailymotion exact English Euronews interview identified; browser returned empty error, no playback pass. Official alternatives screened for all five; no new WordPress edits, no publication, no cursor advance. See editorial/drafts/2026-12-13-country-53490-53494-corrected-iframe-retest.json
