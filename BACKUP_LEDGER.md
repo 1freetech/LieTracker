@@ -3328,3 +3328,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.4 #52711 final publication
 
 - [QA evidence](incidents/2026-12-13-v15.4-52711-final-publication.md): Published with editor-authorized outstanding QA exceptions; independent HTTP 200, canonical URL, hosted cover hash and two rendered iframe references verified. Three exact final archives. Actual playback remains unverified. Historical totals unchanged.
+
+### 2026-12-13 — v15.4 #52711 live multimedia repair
+
+- [Repair evidence](incidents/2026-12-13-v15.4-52711-multimedia-repair.md): old YouTube embeds removed; official NVIDIA native video advanced and decoded audio/video, Bluesky and contextual photograph rendered at mobile and desktop sizes. Public HTTP 200; three identical archives. Embedded English speech and full responsive inspection not yet certified. Historical totals unchanged.
