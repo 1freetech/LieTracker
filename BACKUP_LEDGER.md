@@ -3534,3 +3534,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #53078 Nintendo 64 countdown QA checkpoint
 
 - [Draft QA evidence](incidents/2026-12-13-53078-n64-countdown-qa-checkpoint.md): seven ranked game embeds and matching oEmbed metadata, canonical branded cover #53082 prepared and visually inspected; hosted cover and playback tests pending, responsive and exhaustive cover comparison uncertified. Three exact draft checkpoints verified. No publication, final archives or cursor advancement. Historical totals unchanged.
+
+### 2026-12-13 — #53078 Nintendo 64 recovered player QA
+
+- [Updated checkpoint](incidents/2026-12-13-53078-n64-countdown-qa-checkpoint.md): independent hosted cover hash and dimensions match; seven matching player page titles, 0/7 advancing players verified due to click timeouts. Official iframe API alternative initiated. Three identical updated draft checkpoints verified; publication held, no final archive or cursor change. Historical totals unchanged.
