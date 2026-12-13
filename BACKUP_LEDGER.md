@@ -3594,3 +3594,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.6 stories #53363–53365 final publication
 
 - [Final publication audit](incidents/2026-12-13-v15.6-53363-53365-final-publication.md): three published with explicitly authorized playback and visual QA exceptions; separate WordPress view/edit readback and three replacement iframe references verified. Independent signed-out public fetch inaccessible, actual playback and visual QA not certified. Three matching final archives. Rotation unchanged; historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Five v15.6 country drafts #53367–53374 multimedia recheck
+
+- [Evidence](incidents/2026-12-13-v15.6-country-53367-53374-multimedia-recheck.md): five distinct 1200×630 WebP cover metadata records, three body photographs, two native YouTube blocks saved and read back; actual video playback/audio and hosted image pixels, watermark and responsive QA unverified. All five remain drafts; three matching draft checkpoints, no publication or cursor advance. Historical totals unchanged. Apply LT-0150.
