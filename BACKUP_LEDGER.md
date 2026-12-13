@@ -3713,3 +3713,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.8 rotation #19–15 watermark repair
 
 - [Evidence](incidents/2026-12-13-v15.8-rotation19-15-watermark-repair.md): #51928 body media replaced by #53816; 10/10 hosted canonical watermark template checks passed, 20/20 links verified; native Yaber and solar fixtures advance 2/2 each. Other multimedia and responsive QA remain open; all five held, three exact repaired draft archives, #19 unchanged. Apply LT-0150; historical totals unchanged.
+
+
+### 2026-12-13 — #53813 media recovery hold
+
+- [Evidence](incidents/2026-12-13-53813-media-recovery-hold.md): hosted canonical cover 53831 and chart 53833 exact hash/pixel checks pass; 100 chart formats reviewed, 4/4 internal links HTTP 200. Archival cover does not satisfy actual-fight requirement; body photo, native social, playback and responsive QA outstanding. Three identical recovery checkpoints verified. Draft retained, no publication/rotation change. Apply LT-0150; historical counts unchanged.
