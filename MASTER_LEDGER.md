@@ -3432,3 +3432,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 Bitcoin and cryptocurrency #52857/#52860 draft checkpoint
 
 - [QA and deduplication evidence](incidents/2026-12-13-v15.5-bitcoin-crypto-52857-52860-checkpoint.md): two original drafts, 0/4 video fixtures advancing, duplicate Bitcoin cover rejected, XRP cover assigned, three exact draft checkpoints. Publication held; historical totals unchanged.
+
+
+### 2026-12-13 — #52868 and #52869 scientific biographies draft QA
+
+- [Draft checkpoint](incidents/2026-12-13-v15.5-52868-52869-turing-von-neumann-checkpoint.md): Turing and von Neumann drafted, four authentic photographs generated and uploaded with canonical watermark checks, no redundant body social rows, three exact draft archive readbacks. Functional QA outstanding; no publication or cursor advancement. Historical totals unchanged.
