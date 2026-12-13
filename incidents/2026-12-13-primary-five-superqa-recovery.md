@@ -1,0 +1,7 @@
+# 2026-12-13 — Primary five Super QA recovery
+
+All five live WordPress posts #52082, #51936, #52516, #52106, #51256 independently returned HTTP 200 with matching canonical URLs and exact hosted covers. All five individual final publication archives were read back exactly across Bitcoinversus.tech, techcert and opencert.tech. HIFL native video played at 390/1280 with decoded audio; Go and Firefox native video likewise passed. SOAR and vLLM were observed concurrently published; SOAR has no verified official playable video; vLLM official NVIDIA GTC plays on NVIDIA but publisher CSP prohibits framing. Both remain multimedia exceptions, not full Super QA passes. Reddit share endpoint HTTP 403 observed for HIFL, SOAR, vLLM. Full-duration playback, independent listening/manual visual review and exhaustive historical cover deduplication not established. No assertion of new editorial exception authorization in this recovery.
+
+Independent evidence: Bitcoinversus.tech Actions runs 49100862918, 49101165855, 49101446390, 49101722583, 49101780365. Individual archive blobs: Go 780f93f43b098a3b582e61facf520cab59a6ee55; Firefox 0c7e6b714aff160c89671fac802b8499d979e1cd; HIFL 931fa9e620c82a69a1ca79172cfffb8028c72980; SOAR edb46791ef158298462df1fd8913088148971ef8; vLLM 33b3e92c1568acfb48d3969d5d45e07d1f163c19.
+
+Concurrent primary cursor advanced to #6 Artificial Intelligence; reconciled without rewind in commit 4fb042a6f289936797e2cfda6ddd1f0fdeac4776. Publication rotation advanced, not a certification of complete QA. Supersedes the prior Go hold checkpoint.
