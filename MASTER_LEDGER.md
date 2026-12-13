@@ -3693,3 +3693,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.8 #53694–53698 final publication
 
 - [Evidence](incidents/2026-12-13-v15.8-53694-53698-final-publication.md): four published under explicit playback/responsive QA exceptions; 4/4 independent public HTTP 200, canonical/headline and hosted 1200×630 WebP hash checks; three matching final source and verification archives. Sports automatic social sharing disabled; other three eligible; actual network delivery unverified. Prior player retest 0/8 advancing. No cursor write or historical count change. Apply LT-0150.
+
+
+### 2026-12-13 — v15.8 #53694–53698 final hosted release retest
+
+- [Evidence](incidents/2026-12-13-v15.8-53694-53698-final-hosted-release-retest.md): 4/4 signed-out HTTP 200 with canonical/headline match; eight distinct hosted photo hashes and one exact canonical watermark match per image; 8/8 responsive structural checks, one visible cover and both branded social rows; NASA native playback advances 2/2 in the live article. Three matching final retest archives; other playback, social multimedia and complete visual/functional checks remain explicitly authorized open defects. Rotation #19 unchanged; historical totals unchanged. Apply LT-0150.
