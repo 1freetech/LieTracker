@@ -3446,3 +3446,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Game Boy countdown #52894 publication and corrective lesson
 
 - [Publication evidence and correction](incidents/2026-12-13-52894-game-boy-publication.md): transient article-body truncation caused by connector content-shape handling, immediately restored and read back. Require content normalization and prepublication completeness assertions. Canonical 1200×630 WebP prepared, three exact archives verified, video oEmbed 2/2; playback and signed-out inspection not yet certified. No rotation advancement or full Super QA claim.
+
+
+### 2026-12-13 — #52853 Proof of Work draft media recovery
+
+- [Draft checkpoint and correction](incidents/2026-12-13-v15.5-52853-proof-of-work-media-checkpoint.md): cover and separate photograph created from licensed historical photographs, canonical watermark pixels inspected, author/uploader attribution corrected before release, three exact draft checkpoints verified. Original generated cover unavailable; functional preflight and public rendering not certified. No publication or cursor advancement; historical totals unchanged.
