@@ -3411,3 +3411,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Seven news drafts #52781–52789 cover and metadata recovery
 
 - [Recovery checkpoint](incidents/2026-12-13-v15.5-52781-52789-cover-metadata-recovery.md): seven covers assigned, canonical rendering checked, seven SEO/social messages saved, six video URLs in latest readback. Three exact draft archives. Hosted functional QA pending; no publication or cursor advancement. Historical totals unchanged.
+
+### 2026-12-13 — #52764 functional recovery
+
+- [Verified cover and X recovery evidence](incidents/2026-12-13-52764-functional-recovery.md): hosted cover hash and watermark verified; four X players advancing previously; eight recovery candidates 0/8 advancing. Seven X blocks preserved, supplemental official video links added. Three exact draft checkpoints; publication held; historical totals unchanged.
