@@ -3392,3 +3392,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.5 seven supplemental news drafts #52781–52789
 
 - [Draft QA checkpoint](incidents/2026-12-13-v15.5-seven-news-52781-52789-draft-checkpoint.md): seven new written drafts, 435–462 words and four internal links each; featured media and functional Super QA outstanding. Three exact draft checkpoints verified; no publication or primary rotation advancement. Historical totals unchanged.
+
+
+### 2026-12-13 — v15.5 university countdown #52780 functional QA
+
+- [Draft QA evidence](incidents/2026-12-13-v15.5-52780-university-countdown-functional-qa.md): QS ranks and scores 7/7; official oEmbed 7/7; fixture playback 0/14, hosted cover hash and canonical watermark verified, internal links 4/4. Three identical draft checkpoints verified; no publication, final archives or cursor advancement. Historical totals unchanged.
