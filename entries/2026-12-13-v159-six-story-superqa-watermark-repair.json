@@ -1,0 +1,934 @@
+{
+  "date": "2026-12-13",
+  "prompt": "v15.9 FULL",
+  "classification": "QA checkpoint, not final publication archive",
+  "original_run": {
+    "run": 49178335858,
+    "job": 151284981048,
+    "images": [
+      {
+        "id": 53895,
+        "kind": "cover",
+        "sha": "be3e877068379ebacd866a4679aa7c944345fa217128d5aeb28149a81ae86480",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53895-cover-unique-canonical.webp"
+      },
+      {
+        "id": 53895,
+        "kind": "body",
+        "sha": "f5c286f857fa08f3a77efde734a26ec56406d9053ae25e7c3dba47b57991c640",
+        "size": [
+          1000,
+          700
+        ],
+        "positions": [
+          [
+            16,
+            624
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53895-body-unique-canonical.webp"
+      },
+      {
+        "id": 53785,
+        "kind": "cover",
+        "sha": "964b9431c687daa87560ef0459c0cdfd139a67ddf5181a4e0f598578aeb1820c",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-cover-licensed-canonical.webp"
+      },
+      {
+        "id": 53785,
+        "kind": "body",
+        "sha": "d75ffd833578d378c2b285413a1dc2478d79277fb48f67889ede7dcc573602d1",
+        "size": [
+          900,
+          675
+        ],
+        "positions": [
+          [
+            16,
+            599
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-body-licensed-canonical.webp"
+      },
+      {
+        "id": 53899,
+        "kind": "cover",
+        "sha": "c2313e616ddf3713884e9d86511c5d3f75b4e774da3fcde789bf136d268a9e2f",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-v159-cover-licensed-canonical.webp"
+      },
+      {
+        "id": 53899,
+        "kind": "body",
+        "sha": "54fb333095dfcbcbf94a982188f1c0ba5d88cdaf0b95be828d7a78a90cd1c658",
+        "size": [
+          900,
+          675
+        ],
+        "positions": [
+          [
+            16,
+            599
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-v159-body-licensed-canonical.webp"
+      },
+      {
+        "id": 53526,
+        "kind": "cover",
+        "sha": "0184456226e4c5282d716f42266f2157d51f638640495b98553ada499c3425e3",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [],
+        "pass_": false,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/rust-maintainer-funding-cover.webp"
+      },
+      {
+        "id": 53526,
+        "kind": "body",
+        "sha": "ef086af4f41173ea77309fd811f81d679326d565ede41b540b1672276b6e7ec2",
+        "size": [
+          900,
+          675
+        ],
+        "positions": [
+          [
+            16,
+            599
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53526-v159-body-licensed-canonical.webp"
+      },
+      {
+        "id": 53901,
+        "kind": "cover",
+        "sha": "20a9cbac9387030b88fb239e7584ebffc3798ecd0e2e90fdf57dbc56bd1288c0",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-cover-licensed-canonical.webp"
+      },
+      {
+        "id": 53901,
+        "kind": "body",
+        "sha": "b3627fd47ff3ef26c6b82e62b7a6a6a54194eb754634bc70d5d85b3a08e08223",
+        "size": [
+          900,
+          675
+        ],
+        "positions": [
+          [
+            16,
+            599
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-body-licensed-canonical.webp"
+      },
+      {
+        "id": 52616,
+        "kind": "cover",
+        "sha": "d98044dccac69b451ff3ee3a087be195d92bbc6157a1f977338552f48e44af21",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-52616-v159-cover-licensed-canonical.webp"
+      },
+      {
+        "id": 52616,
+        "kind": "body",
+        "sha": "03393acc506ebdfa9b8078e58df7eb8ef6a66746df89d84c4af7206feda1b1f2",
+        "size": [
+          1200,
+          801
+        ],
+        "positions": [],
+        "pass_": false,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/fibercop-beato-sante-contextual.webp"
+      },
+      {
+        "id": 53903,
+        "kind": "cover",
+        "sha": "010328a5bf2d9ca1f840c589a8d4d1000d9ee85ad3b13b7e03a2f7fdf2728e2f",
+        "size": [
+          1200,
+          630
+        ],
+        "positions": [
+          [
+            16,
+            554
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-cover-licensed-canonical.webp"
+      },
+      {
+        "id": 53903,
+        "kind": "body",
+        "sha": "048f1722fd74b6b4a6cf65276d8fb307ae0ee3db9e26bd75aa3577bd343116a4",
+        "size": [
+          900,
+          675
+        ],
+        "positions": [
+          [
+            16,
+            599
+          ]
+        ],
+        "pass_": true,
+        "url": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-body-licensed-canonical.webp"
+      }
+    ],
+    "links": [
+      [
+        53895,
+        200,
+        "https://www.studsvik.com/news/studsvik-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-u-s-nuclear-plants/"
+      ],
+      [
+        53895,
+        200,
+        "https://www.acculonenergy.com/resources/studsvik-blackstartech-and-acculon-energy-partner-to-bring-lithium-ion-backup-power-to-us-nuclear-plants"
+      ],
+      [
+        53895,
+        200,
+        "https://commons.wikimedia.org/wiki/File:EPS_6000_Battery_Cabinet.jpg"
+      ],
+      [
+        53895,
+        200,
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      [
+        53895,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/doe-hawaiian-electric-3-billion-waiau-253-mw-waena-battery-december-2026/"
+      ],
+      [
+        53895,
+        200,
+        "https://www.acculonenergy.com/resources/powering-the-ramp-up-andrew-thomas-on-acculons-big-investment-news"
+      ],
+      [
+        53895,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/hitachi-energy-fingrid-synchronous-condensers-100-million-december-2026/"
+      ],
+      [
+        53895,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/alight-eurajoki-finland-30mw-60mwh-solar-battery-december-2026/"
+      ],
+      [
+        53895,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/doe-centralia-unit-2-729-9-mw-emergency-order-december-2026/"
+      ],
+      [
+        53895,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Telecomm_batteries.jpg"
+      ],
+      [
+        53895,
+        200,
+        "https://creativecommons.org/licenses/by/2.0/"
+      ],
+      [
+        53785,
+        200,
+        "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/"
+      ],
+      [
+        53785,
+        200,
+        "https://cordis.europa.eu/project/id/101299128"
+      ],
+      [
+        53785,
+        200,
+        "https://bitcoinversus.tech/2026/11/14/bmw-woodruff-south-carolina-gen6-battery-plant-ix5-2026/"
+      ],
+      [
+        53785,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Close_view_of_a_robotic_arm_with_a_precision_tool_in_a_modern_manufacturing_facility.jpg"
+      ],
+      [
+        53785,
+        200,
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      [
+        53785,
+        200,
+        "https://www.comau.com/en/2026/12/02/comau-hosts-grail-partners-and-eurobotics-board-to-discuss-advanced-robotics-and-ai/"
+      ],
+      [
+        53785,
+        200,
+        "https://bitcoinversus.tech/2026/12/11/nexcom-robowiz-us-robotics-ecosystem-partners-december-2026/"
+      ],
+      [
+        53785,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/noble-machines-moby-robot-preorders-2027-industrial-automation/"
+      ],
+      [
+        53785,
+        200,
+        "https://cordis.europa.eu/project/id/101298421"
+      ],
+      [
+        53785,
+        200,
+        "https://bitcoinversus.tech/2026/10/04/osrtc-001-industrial-robot-safety-e-stops-safeguarding-safe-workcell-entry/"
+      ],
+      [
+        53785,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Comau_robotics.jpg"
+      ],
+      [
+        53785,
+        200,
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ],
+      [
+        53899,
+        "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=18)",
+        "https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services"
+      ],
+      [
+        53899,
+        200,
+        "https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      [
+        53899,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/"
+      ],
+      [
+        53899,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Network_equipment_and_cables_organized_in_a_server_rack_at_a_modern_office_environment_during_the_afternoon.jpg"
+      ],
+      [
+        53899,
+        200,
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      [
+        53899,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/ukaea-fusion-research-cyber-incident-contained-december-2026/"
+      ],
+      [
+        53899,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/cloudflare-cloud-workload-security-inline-api-policy-december-2026/"
+      ],
+      [
+        53899,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/palo-alto-pan-os-cve-2026-0342-saml-security-hotfix-december-2026/"
+      ],
+      [
+        53899,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Hacker_typing_on_a_Linux_laptop_full_of_stickers.jpg"
+      ],
+      [
+        53899,
+        200,
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        53526,
+        200,
+        "https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/"
+      ],
+      [
+        53526,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg"
+      ],
+      [
+        53526,
+        200,
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        53526,
+        200,
+        "https://bitcoinversus.tech/2026/11/29/nixos-26-11-systemd-boot-automatic-boot-assessment-rollback-2026/"
+      ],
+      [
+        53526,
+        200,
+        "https://bitcoinversus.tech/2026/12/11/godot-4-8-stable-game-engine-release-december-2026/"
+      ],
+      [
+        53526,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/google-summer-of-code-2027/"
+      ],
+      [
+        53526,
+        200,
+        "https://bitcoinversus.tech/2026/12/04/godot-w4-games-console-porting-tools-ps5-xbox-2027/"
+      ],
+      [
+        53526,
+        200,
+        "https://blog.rust-lang.org/"
+      ],
+      [
+        53901,
+        200,
+        "https://github.com/microsoft/WSL/releases/tag/3.1.0"
+      ],
+      [
+        53901,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/space-grade-linux-foundation-yocto-spacecraft-software-december-2026/"
+      ],
+      [
+        53901,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
+      ],
+      [
+        53901,
+        200,
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        53901,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/firefox-enterprise-162-dlp-proxy-december-2026/"
+      ],
+      [
+        53901,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/samba-security-releases-aes-gmac-signing-december-2026/"
+      ],
+      [
+        53901,
+        200,
+        "https://bitcoinversus.tech/2026/12/12/grml-2026-12-cloud-init-tmux-linux-rescue-december-2026/"
+      ],
+      [
+        53901,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
+      ],
+      [
+        53901,
+        200,
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        52616,
+        404,
+        "https://www.fibercop.com/en/2026/12/10/fibercop-publishes-new-netbook-more-than-29-million-property-units-passed-by-the-fttx-network/"
+      ],
+      [
+        52616,
+        200,
+        "https://bitcoinversus.tech/2026/12/11/guinea-bissau-wardip-national-fiber-optic-backbone-procurement-december-2026/"
+      ],
+      [
+        52616,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/hawaiian-islands-fiber-link-24-pair-subsea-cable-capacity-presale-december-2026/"
+      ],
+      [
+        52616,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Centrale_Fibercop_Beato_Sante_(Pesaro_e_Urbino).jpg"
+      ],
+      [
+        52616,
+        200,
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        52616,
+        200,
+        "https://www.fibercop.com/en/comunicati-stampa/fibercop-h1-2026-financial-performance-in-line-with-2026-guidance-which-is-also-confirmed-nrrp-rollout-successfully-completed/"
+      ],
+      [
+        52616,
+        200,
+        "https://www.eib.org/en/press/all/2026-176-eib-and-fibercop-eur1-billion-agreement-to-accelerate-ultrafast-broadband-development-in-italy"
+      ],
+      [
+        52616,
+        200,
+        "https://www.agcom.it/provvedimenti/delibera-58-26-cons"
+      ],
+      [
+        52616,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/ericsson-swisscom-fastweb-italy-ran-5g-standalone-december-2026/"
+      ],
+      [
+        52616,
+        200,
+        "https://bitcoinversus.tech/2026/12/11/cote-divoire-aigf-5g-frequency-trials-rollout-december-2026/"
+      ],
+      [
+        52616,
+        200,
+        "https://www.fibercop.com/en/newsroom/news/fibercop-and-geopop-journey-through-fiber-optic-network"
+      ],
+      [
+        52616,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Optical_fiber_distribution_cabinet_in_France.jpg"
+      ],
+      [
+        52616,
+        200,
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        53903,
+        200,
+        "https://www.globenewswire.com/news-release/2026/12/10/3419123/0/en/exascale-secures-1-mw-of-u-s-ai-data-center-capacity-expected-online-in-q1-2027.html"
+      ],
+      [
+        53903,
+        403,
+        "https://www.sec.gov/Archives/edgar/data/2109869/000118518526005917/exascalex99-1.htm"
+      ],
+      [
+        53903,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/kazakhstan-germany-data-center-energy-efficiency-pue-water-december-2026/"
+      ],
+      [
+        53903,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+      ],
+      [
+        53903,
+        200,
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      [
+        53903,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/osdcec-028-chiller-minimum-evaporator-flow-operating-limits/"
+      ],
+      [
+        53903,
+        200,
+        "https://bitcoinversus.tech/2026/12/13/osdctc-029-ups-maintenance-bypass-closeout-power-protection/"
+      ],
+      [
+        53903,
+        200,
+        "https://bitcoinversus.tech/2026/12/10/nscale-monarch-west-virginia-data-center-financing-pause-december-2026/"
+      ],
+      [
+        53903,
+        200,
+        "https://commons.wikimedia.org/wiki/File:Datacenter_cold_aisle.jpg"
+      ],
+      [
+        53903,
+        200,
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "browser": [
+      {
+        "id": 53895,
+        "width": 1200,
+        "mode": "public",
+        "overflow": false,
+        "frames": 1,
+        "players": [
+          {
+            "t": 0,
+            "ready": 0,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "id": 53895,
+        "width": 390,
+        "mode": "public",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53785,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53785,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53899,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53899,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53526,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53526,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53901,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53901,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 52616,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 52616,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53903,
+        "width": 1200,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      },
+      {
+        "id": 53903,
+        "width": 390,
+        "mode": "draft_fixture",
+        "overflow": false,
+        "frames": 0,
+        "players": []
+      }
+    ]
+  },
+  "repair_run": {
+    "run": 49178868121,
+    "job": 151286709806,
+    "assets": [
+      {
+        "post": 53526,
+        "media": 53962,
+        "hash": "dd1fbfb69441fabd553d37054bf4b111d340b4e88c13499da93331deb24e76c4",
+        "role": "cover"
+      },
+      {
+        "post": 52616,
+        "media": 53964,
+        "hash": "bed34ef704d4b2b3b79232e8e42b657ced3ac134ee9dc7676fb1b4c3a1ed1185",
+        "role": "body"
+      }
+    ],
+    "fiber_source": "https://www.fibercop.com/en/newsroom/news/fibercop-publishes-new-netbook-more-29-million-property-units-passed-fttx-network"
+  },
+  "retest": {
+    "run": 49179004777,
+    "status": "in progress at checkpoint",
+    "source_path": "qa/drafts/2026-12-13-v159-six-story-retest-input.json",
+    "source_blob": "2d4ee4cd42e1302bb3e3786cf33b112b600521db"
+  },
+  "rotation": {
+    "next": 12,
+    "last": 53896,
+    "comau": "supplemental candidate"
+  },
+  "outstanding": [
+    "Independently verified playback and English audio, story-specific social embeds, FiberCop official company video, full responsive QA, exhaustive historic cover deduplication. Current six drafts not released; no scoped waiver."
+  ],
+  "posts": [
+    {
+      "id": 53785,
+      "status": "draft",
+      "title": "Comau Plans AI Trials for Battery Busbar Welding and Factory Parts Picking",
+      "link": "https://bitcoinversus.tech/?p=53785",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-cover-licensed-canonical.webp",
+      "cover_id": 53930,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53785-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "PgxzfWKyOcs"
+      ],
+      "links": [
+        "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/",
+        "https://cordis.europa.eu/project/id/101299128",
+        "https://bitcoinversus.tech/2026/11/14/bmw-woodruff-south-carolina-gen6-battery-plant-ix5-2026/",
+        "https://commons.wikimedia.org/wiki/File:Close_view_of_a_robotic_arm_with_a_precision_tool_in_a_modern_manufacturing_facility.jpg",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://www.comau.com/en/2026/12/02/comau-hosts-grail-partners-and-eurobotics-board-to-discuss-advanced-robotics-and-ai/",
+        "https://bitcoinversus.tech/2026/12/11/nexcom-robowiz-us-robotics-ecosystem-partners-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/noble-machines-moby-robot-preorders-2027-industrial-automation/",
+        "https://cordis.europa.eu/project/id/101298421",
+        "https://bitcoinversus.tech/2026/10/04/osrtc-001-industrial-robot-safety-e-stops-safeguarding-safe-workcell-entry/",
+        "https://commons.wikimedia.org/wiki/File:Comau_robotics.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    },
+    {
+      "id": 53899,
+      "status": "draft",
+      "title": "Cybersecurity Agencies Expand Agentic AI Security Guidance With Sandbox Escape Case Study",
+      "link": "https://bitcoinversus.tech/?p=53899",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-v159-cover-licensed-canonical.webp",
+      "cover_id": 53931,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53899-body-network-cables-unique.webp"
+      ],
+      "videos": [
+        "svGRZtwuUs4"
+      ],
+      "links": [
+        "https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services",
+        "https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services",
+        "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Network_cables_in_server_room.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://bitcoinversus.tech/2026/12/12/ukaea-fusion-research-cyber-incident-contained-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/cloudflare-cloud-workload-security-inline-api-policy-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/palo-alto-pan-os-cve-2026-0342-saml-security-hotfix-december-2026/",
+        "https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services",
+        "https://commons.wikimedia.org/wiki/File:Hacker_typing_on_a_Linux_laptop_full_of_stickers.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    },
+    {
+      "id": 53526,
+      "status": "draft",
+      "title": "Rust Project Proposes Funding Up to Four Additional Maintainers in Residence for 2027",
+      "link": "https://bitcoinversus.tech/?p=53526",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53526-v159-cover-exact-repair.webp",
+      "cover_id": 53962,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53526-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "Z0s98Z7DxFY"
+      ],
+      "links": [
+        "https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/",
+        "https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://bitcoinversus.tech/2026/11/29/nixos-26-11-systemd-boot-automatic-boot-assessment-rollback-2026/",
+        "https://bitcoinversus.tech/2026/12/11/godot-4-8-stable-game-engine-release-december-2026/",
+        "https://bitcoinversus.tech/2026/12/10/google-summer-of-code-2027/",
+        "https://bitcoinversus.tech/2026/12/04/godot-w4-games-console-porting-tools-ps5-xbox-2027/",
+        "https://blog.rust-lang.org/"
+      ]
+    },
+    {
+      "id": 53901,
+      "status": "draft",
+      "title": "Microsoft’s WSL 3.1 Pre-Release Adds Azure Linux 4 and Expands Container Networking",
+      "link": "https://bitcoinversus.tech/?p=53901",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-cover-licensed-canonical.webp",
+      "cover_id": 53928,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53901-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "HkCI5dG3Qvo"
+      ],
+      "links": [
+        "https://github.com/microsoft/WSL/releases/tag/3.1.0",
+        "https://bitcoinversus.tech/2026/12/10/space-grade-linux-foundation-yocto-spacecraft-software-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://bitcoinversus.tech/2026/12/13/firefox-enterprise-162-dlp-proxy-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/samba-security-releases-aes-gmac-signing-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/grml-2026-12-cloud-init-tmux-linux-rescue-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    },
+    {
+      "id": 52616,
+      "status": "draft",
+      "title": "FiberCop Passes 15.9 Million Italian Premises With Full Fiber",
+      "link": "https://bitcoinversus.tech/?p=52616",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-52616-v159-cover-licensed-canonical.webp",
+      "cover_id": 53929,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-52616-v159-body-exact-repair.webp"
+      ],
+      "videos": [
+        "NiCgcUTL9_Q"
+      ],
+      "links": [
+        "https://www.fibercop.com/en/newsroom/news/fibercop-publishes-new-netbook-more-29-million-property-units-passed-fttx-network",
+        "https://bitcoinversus.tech/2026/12/11/guinea-bissau-wardip-national-fiber-optic-backbone-procurement-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/hawaiian-islands-fiber-link-24-pair-subsea-cable-capacity-presale-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Centrale_Fibercop_Beato_Sante_(Pesaro_e_Urbino).jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://www.fibercop.com/en/comunicati-stampa/fibercop-h1-2026-financial-performance-in-line-with-2026-guidance-which-is-also-confirmed-nrrp-rollout-successfully-completed/",
+        "https://www.eib.org/en/press/all/2026-176-eib-and-fibercop-eur1-billion-agreement-to-accelerate-ultrafast-broadband-development-in-italy",
+        "https://www.agcom.it/provvedimenti/delibera-58-26-cons",
+        "https://bitcoinversus.tech/2026/12/10/ericsson-swisscom-fastweb-italy-ran-5g-standalone-december-2026/",
+        "https://bitcoinversus.tech/2026/12/11/cote-divoire-aigf-5g-frequency-trials-rollout-december-2026/",
+        "https://www.fibercop.com/en/newsroom/news/fibercop-and-geopop-journey-through-fiber-optic-network",
+        "https://commons.wikimedia.org/wiki/File:Optical_fiber_distribution_cabinet_in_France.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    },
+    {
+      "id": 53903,
+      "status": "draft",
+      "title": "Exascale Contracts 1 MW of U.S. Data Center Capacity Across Three Sites for Early 2027",
+      "link": "https://bitcoinversus.tech/?p=53903",
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-cover-licensed-canonical.webp",
+      "cover_id": 53934,
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53903-v159-body-licensed-canonical.webp"
+      ],
+      "videos": [
+        "ljLVYdneZ54"
+      ],
+      "links": [
+        "https://www.globenewswire.com/news-release/2026/12/10/3419123/0/en/exascale-secures-1-mw-of-u-s-ai-data-center-capacity-expected-online-in-q1-2027.html",
+        "https://www.sec.gov/Archives/edgar/data/2109869/000118518526005917/exascalex99-1.htm",
+        "https://bitcoinversus.tech/2026/12/13/kazakhstan-germany-data-center-energy-efficiency-pue-water-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://bitcoinversus.tech/2026/12/13/osdcec-028-chiller-minimum-evaporator-flow-operating-limits/",
+        "https://bitcoinversus.tech/2026/12/13/osdctc-029-ups-maintenance-bypass-closeout-power-protection/",
+        "https://bitcoinversus.tech/2026/12/10/nscale-monarch-west-virginia-data-center-financing-pause-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Datacenter_cold_aisle.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    }
+  ],
+  "checkpoint_writes": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "b3efbd448a402d2f429b1a1860d5b1a2a3f90c25"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "8ca66ffb2e95259ebf08a3474b05343c4203a1f7"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "37dae29d216cc6150905f7e321fc3dbaf2a0cec9"
+    }
+  ]
+}
