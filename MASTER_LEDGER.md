@@ -3678,3 +3678,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — Story #53673 public verification
 
 - [Evidence](incidents/2026-12-13-53673-public-verification.md): already published on readback; signed-out HTTP 200, matching canonical/headline and cover/video/dataset references. Cover canonical crop exact; announcement and dataset HTTP 200; transcript HTTP 403 in runner, fixture playback 0/2. Three exact source and three verification archives. Full functional QA and rotation unverified; historical totals unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Primary descending #26–#20 reconciliation
+
+- [Evidence](incidents/2026-12-13-primary-descending-53673-53679-reconciliation.md): seven existing publications #53673–53679 and three exact final archives confirmed; prior public HTTP 200 and cover checks retained, multimedia/functional exceptions unchanged. Canonical cursor reconciled from #26 to #19 with exact readback; no duplicate publication or other rotation changes. Historical totals unchanged.
