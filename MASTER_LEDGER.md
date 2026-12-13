@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 232 |
+| All recorded entries | 233 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 29 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 129 |
+| Other technical/editorial defects | 130 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 232 |
+| Records retained as closed prevention references | 233 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -3352,3 +3352,14 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52752 Rolf Landauer final publication
 
 - [Final publication QA and evidence](incidents/2026-12-13-v15.5-52752-landauer-final-publication.md): published under editor-authorized functional multimedia and responsive QA exceptions; signed-out HTTP 200 and canonical URL verified; hosted images hash/watermark 2/2, native MIT video fixture playback 2/2; Reddit blocked at both widths and live responsive QA outstanding. Three identical final archives verified. No cursor advancement; historical totals unchanged.
+
+
+## LT-0231 — Duplicate social-media row on Rolf Landauer article
+
+- Date: 2026-12-13.
+- Scope: BitcoinVersus.tech post #52752, published Rolf Landauer biography.
+- Evidence: editor reports duplicate top social row; WordPress raw post has two embedded five-platform follow rows, while effective default bsoj//single template supplies its own under-cover and after-story rows. Redundant ownership confirmed in source; bottom duplication risk not independently rendered.
+- Classification: confirmed technical/editorial layout defect, not an additional false completion claim; earlier live responsive QA exception was disclosed.
+- Prevention: template owns branded follow rows; omit redundant article-body follow rows where template provides them. Inspect the effective rendered page on desktop and mobile for exactly one below-cover and one after-story row, correct order and destinations; preserve actual story-specific social embeds.
+- Status: closed prevention reference; documentation only, no live repair requested or performed.
+- Source: [incident](incidents/2026-12-13-LT-0231-52752-duplicate-social-row.md).
