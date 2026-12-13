@@ -3381,3 +3381,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### LT-0231 — verified repair, 2026-12-13
 
 - [Repair evidence](incidents/2026-12-13-LT-0231-52752-social-row-repair.md): removed two redundant post-body rows; HTTP 200, live Chromium at 1280px and 390px confirms exactly two intended visible rows, correct platform order, zero duplicates, story-specific embed retained. v15.5 FULL section 24A amended; three matching final archives verified. Targeted repair verified; unrelated QA exceptions retained. Historical defect and claim totals unchanged.
+
+### 2026-12-13 — v15.5 primary five Actions media recovery
+
+- [Workflow results and recovery record](incidents/2026-12-13-v15.5-primary-52628-52632-actions-media-recovery.md): six candidate video fixtures returned zero playback; #52630 authentic contextual body photo uploaded and saved; unsuitable historical cover rejected. Three exact draft checkpoints verified. No publication or cursor movement; historical totals unchanged.
