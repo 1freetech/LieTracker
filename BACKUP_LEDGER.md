@@ -3619,3 +3619,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.7 #53456 final publication
 
 - [Evidence](incidents/2026-12-13-v15.7-53456-final-publication.md): published with explicitly authorized playback and responsive functional QA exceptions. Independent signed-out HTTP 200, matching canonical and headline, both photo references and video reference present; two exact hosted WebP hashes. Three identical final archives verified. Actual playback and full responsive QA not certified. Historical counts and stale rotation cursor unchanged. Apply LT-0150.
+
+
+### 2026-12-13 — Five sports rankings #53468–53472 final publication
+
+- [Final publication audit](incidents/2026-12-13-53468-53472-sports-ranking-final-publication.md): all five published with explicit playback and watermark exceptions; signed-out HTTP 200 and canonical URLs 5/5, sixteen distinct player-specific X embeds saved; actual playback and full visual QA not certified. Fifteen final article archive copies read back with matching per-article Git blob hashes across all three repositories. Historical counts unchanged; central rotation cursor unchanged/unverified. Apply LT-0150.
