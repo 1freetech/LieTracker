@@ -3245,3 +3245,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-12 — PDF rotation #52283–52284 live touch-scroll verification
 
 - [Published QA and prevention evidence](incidents/2026-12-12-pdf-rotation-52283-52284-live-qa.md): both live PDFs touch-scrolled 1,140 px, hosted canonical cover hashes 2/2, links 8/8 and public canonical URLs verified; YouTube playback 0/2 advancing. Three identical final archives. Formal cursor held; no duplicate slots. Historical totals unchanged.
+
+
+### 2026-12-12 — PDF rotation #52283–52284 video repair completed
+
+- [Final repair and regression evidence](incidents/2026-12-12-pdf-rotation-52283-52284-video-repair.md): native videos and PDF scrolling passed on both live articles at mobile and desktop sizes, 4/4 browser checks; synchronized three exact final archives; PDF rotation advanced to #20 Gaming. Historical totals unchanged.
