@@ -3415,3 +3415,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — #52764 functional recovery
 
 - [Verified cover and X recovery evidence](incidents/2026-12-13-52764-functional-recovery.md): hosted cover hash and watermark verified; four X players advancing previously; eight recovery candidates 0/8 advancing. Seven X blocks preserved, supplemental official video links added. Three exact draft checkpoints; publication held; historical totals unchanged.
+
+
+### 2026-12-13 — #52804 and #52806 scientific biographies published
+
+- [Final publication QA](incidents/2026-12-13-v15.5-52804-52806-scientific-biographies-final.md): editor-authorized exceptions; 2/2 signed-out HTTP 200, 4/4 hosted image integrity/watermarks, 0/4 advancing video fixtures, Reddit blocked; no body social-row duplicates; six exact final archive readbacks. No full Super QA claim or unrelated rotation advancement. Historical totals unchanged.
