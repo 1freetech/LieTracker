@@ -3303,3 +3303,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 
 - 2026-12-13 primary five recovery: [independent live QA and outstanding video exceptions](incidents/2026-12-13-primary-five-superqa-recovery.md). Five published; three native playback verified; SOAR and vLLM video exceptions remain; primary publication cursor #6.
+
+
+### 2026-12-13 — v15.3 random rotation #52647–52648 functional QA
+
+- [Hosted QA evidence](incidents/2026-12-13-v15.3-52647-52648-functional-qa.md): Grml and Rubin duplicates excluded; canonical hosted cover hashes 2/2, six distinct internal links and both oEmbed requests passed; playback 0/2 advancing. Three identical draft checkpoints; no publication or formal cursor advancement. Historical totals unchanged.
