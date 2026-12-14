@@ -3965,3 +3965,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v16.0 #54539, #54530, #54384 independent QA retest
 - [Evidence](incidents/2026-12-14-v16-54539-54530-54384-independent-retest.md): run 49234742774/job 151466797084 confirmed 12/12 internal HTTP 200, 6/6 WebP watermark patches and 6/6 isolated fixture overflow checks. Five server-rendered YouTube iframes, one X and two Reddit blockquotes; no actual playback or live-page certification. Follow-up runner indentation error corrected; retest 49234934844 in progress at checkpoint. Upload rejection persists. Three exact evidence archives blob dabe969dc5dd1c662e28fe1eea0b2f0fe31c8567. All remain draft; no final publication or rotation advancement. Apply LT-0150; counts unchanged.
+
+
+## Completed follow-up
+Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at desktop and mobile; all ten playback time-advance tests timed out (0/10 passed); X and both Reddit frames loaded at both widths, but interactivity not certified. Three identical follow-up evidence archives at qa/drafts/2026-12-14-v16-54539-54530-54384-playback-result.json, blob 548469d6e297b41b1d2983c67a2e2075f51f9190. No publication or rotation change.
