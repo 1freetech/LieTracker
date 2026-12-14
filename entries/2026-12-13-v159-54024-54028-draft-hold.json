@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "version": "15.9 FULL",
+  "scope": "WordPress drafts #54024–54028",
+  "status": "DRAFT HOLD; zero confirmed publications",
+  "issues": [
+    "Video fixture playback did not advance for any of five videos at either viewport; English audio not verified.",
+    "Native social interactions not verified; two story-specific embed blocks saved after fixture, three missing.",
+    "Actual live responsive review and exhaustive historical visual cover deduplication outstanding; AMD and Zcash cover specificity requires further review.",
+    "AOS investor source returned 403 from runner, verified independently via web; not classified as dead link.",
+    "Concurrent explicit cursor reset from #7 to #30 Technology & Politics; preserve newer cursor, no advancement."
+  ],
+  "evidence": {
+    "asset_workflow": 49204139075,
+    "preflight_workflow": 49204664702,
+    "hosted_images": 10,
+    "internal_links": 20,
+    "archive": "qa/drafts/2026-12-13-v159-rotation7-3-54024-54028-hold.json",
+    "readback": [
+      {
+        "repository_full_name": "1freetech/Bitcoinversus.tech",
+        "sha": "04b2ec49ef95274eea15a514e9ed28f2596ed1aa",
+        "length": 67045
+      },
+      {
+        "repository_full_name": "1freetech/techcert",
+        "sha": "04b2ec49ef95274eea15a514e9ed28f2596ed1aa",
+        "length": 67045
+      },
+      {
+        "repository_full_name": "1freetech/opencert.tech",
+        "sha": "04b2ec49ef95274eea15a514e9ed28f2596ed1aa",
+        "length": 67045
+      }
+    ]
+  },
+  "next": "Repair outstanding QA and reconcile as supplemental if authorized; no exceptions carried forward."
+}
