@@ -1,0 +1,6 @@
+# Post 54376 — canonical cover verified, playback hold
+
+- WordPress draft #54376, exact headline: 10,000 Used Bitcoin Miners Sell for $38 Each. Media #54439 hosted HTTP 200, WebP 1200×630, SHA-256 ecf8885eda70d0dc1b60680b56f8b37c09648b130881cefd06208ab0ab62107d; original watermark pixels match. Historical Canaan ASIC photo explicitly attributed and contextual, not the sold Bitmain units. No sitewide perceptual or manual visual check claimed.
+- Run 49230901103/job 151454345826: source player at 1280/390 widths remained at zero playback time, readyState 0 despite iframe; preflight no overflow only, not article-level responsive QA.
+- Run 49231158635, six jobs: original Luxor video haivNFqh_jE and alternatives PqwbXPoQY0k and jCa6r3SNDAU all encountered signed-out YouTube anti-bot challenge at both widths; no advancing media time. This does not establish that normal readers cannot play the videos. Keep original relevant iframe and direct source fallback. Apply LT-0150: never equate job success, metadata or iframe with actual playback.
+- Three draft archive readbacks matched blob d7c8acfa443056322dae28d8f06f03f9a97a2359 at qa/drafts/2026-12-13-54376-mining-hardware-cover-verified.json. No full QA or publication claimed; no rotation advance. Historical incident counts unchanged.
