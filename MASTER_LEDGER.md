@@ -3949,3 +3949,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v16.0 primary #8 Khazna #54539 cover upload hold
 - [Evidence](incidents/2026-12-14-v16-primary-8-khazna-54539-upload-hold.md): researched original 542-word draft, four internal links and two YouTube metadata HTTP 200. No-cost runner 49233252605/job 151461931245 produced 1200×630 WebP with exact canonical watermark patch; both WordPress upload routes rejected, featured_media=0. Three identical draft checkpoints, blob `f09cc57948b1b8df231bc053348a663dea9c073e`. Functional playback/audio, native social, hosted cover pixels and responsive QA not established. No publication or cursor advancement; #8 remains. Apply LT-0150; historical counts unchanged.
+
+
+## 2026-12-14 — v16.0 #54539, #54530, #54384 multimedia and Super QA hold
+- [Evidence](incidents/2026-12-14-v16-54539-54530-54384-qa-hold.md): all three primary-source headlines rechecked; 4 internal links per draft, 8 embed inputs, no adjacent embeds, italic figure captions. Run 49233959498/job 151464236063 produced four distinct canonical-watermark WebPs; WordPress URL/base64 upload rejected with json_syntax/ixr_-32700. Two featured covers and body photographs remain unattached. Three identical draft checkpoints, blob ec0600cc7067afb3d45f86054d94706fa03cd0fc. Playback/audio, native social interaction, responsive QA, exhaustive deduplication and full SmartChart review not certified. No publication or cursor advancement. Apply LT-0150; historical counts unchanged.
