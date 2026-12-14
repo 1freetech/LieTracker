@@ -3921,3 +3921,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v15.9 #54415, #54430, #54431 WebP recovery checkpoint
 - [Evidence](incidents/2026-12-14-v15.9-54415-54430-54431-webp-recovery-checkpoint.md): locally confirmed three distinct 1200×630 WebPs; upload DNS failure and alternate CDN HTTP 400; PNG attachments remained at checkpoint. Official sources rechecked and Cosmos redemption qualification clarified. Run 49231385883 initiated; results pending at checkpoint. Three exact draft checkpoints verified, blob `7f3a79db9245cb27858a70f01146a8b462b5d27b`. No publication, functional pass or rotation advance at checkpoint; historical counts unchanged. Apply LT-0150.
+
+
+## 2026-12-14 — Mining hardware #54376 verified publication with authorized exceptions
+- [Evidence](incidents/2026-12-14-54376-mining-hardware-final-publication.md): WordPress published exact shortened title, reviewed body unchanged, canonical cover #54439. Independent signed-out run 49231705174/job 151456898030 confirms public HTTP 200, canonical URL, headline/body, native iframe, hosted WebP dimensions, exact SHA-256 and watermark pixels. Explicit playback, audio and responsive functional exceptions; manual visual, exhaustive cover similarity and social delivery not certified. Three identical final archive copies, blob a01acf20dcac950c7ae9a866d0779354e8af2486. No rotation advance; historical incident counts unchanged. Apply LT-0150.
