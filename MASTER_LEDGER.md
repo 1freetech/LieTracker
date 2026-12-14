@@ -3808,3 +3808,10 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.9 five forward lessons #54124–54130 final publication
 
 - [Evidence](incidents/2026-12-13-v15.9-five-forward-lessons-54124-54130-final-publication.md): five published and independently verified; 5/5 labs, ten exact hosted image hashes and canonical watermark pixel checks, five distinct covers, 15 video references. Three identical source/QA archives; both forward ledgers advanced to OSDotNet.012, reverse and Chef exclusion preserved. Playback/audio, social and responsive functional QA explicitly excepted. Historical counts unchanged; apply LT-0150.
+
+
+## 2026-12-13 — Gaming Top 7 #54120–#54122 Super QA retest (v15.9 FULL)
+- Updated all three drafts with three distinct public-domain circuitry photographs (#54174, #54176, #54173) and three story-relevant Reddit embeds. Six hosted assets verified exact WebP bytes, expected dimensions and one canonical watermark; all three Reddit oEmbed requests HTTP 200 with HTML. Run 49212730429.
+- All 21 distinct ranked game videos retained. Site-origin browser fixture retest at 390/1440 widths: 42/42 attempts returned YouTube automated-browser sign-in challenge, 0/42 advancing; actual English audio and article playback unverified. Run 49212519319. Do not misclassify challenge as a universal visitor playback failure.
+- Native live social interaction, responsive live article QA and exhaustive historical deduplication remain outstanding. All three drafts held; no final publication claimed, primary cursor untouched.
+- Three identical Super QA draft checkpoints: qa/drafts/2026-12-13-v15.9-gaming-top7-54120-54122-superqa-retest.json; matching readback SHA dfb40341e7cc1d5ca004179f37a4f1be1b7e6a53.
