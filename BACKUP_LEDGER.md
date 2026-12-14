@@ -3957,3 +3957,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v16.0 primary #8 Khazna #54539 compact recovery and playback retest
 - [Evidence](incidents/2026-12-14-v16-primary-8-khazna-54539-compact-retest.md): compact 1200×630 WebP exact watermark patch produced, but compact base64 and simplified URL uploads rejected (json_syntax/ixr_-32700), draft featured_media=0. G42 official social oEmbed 200; 0/4 actual playback passes, Error 153 at both widths, zero time and decoded frames. Three identical draft checkpoints blob `a9bb5604a1255c5dee5887aa61c176f0d4edd715`; functional English audio, native social and live responsive QA remain unverified. No publication, final archive or cursor advance. Apply LT-0150; historical counts unchanged.
+
+
+## 2026-12-14 — v15.9 #54546–#54548 cover recovery hold
+- [Evidence](incidents/2026-12-14-v15.9-54546-54547-54548-cover-recovery-hold.md): primary reporting sources rechecked, Bitcoin explorer corrected, two local unique 1200×630 WebP covers prepared, both WordPress uploads failed with JSON/XML-RPC parsing errors. ETF collages rejected; no compliant cover uploaded. No functional pass, publication or primary rotation advance. Three exact draft checkpoint copies verified, blob `44d0d0b508aadbf3509c9305e3abef0366ae2eee`; historical counts unchanged. Apply LT-0150.
