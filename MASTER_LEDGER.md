@@ -3849,3 +3849,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ## 2026-12-13 — v15.9 PDF research slots 25–26 QA hold
 - Correct PDF rotation targets are drafts #53010 RallyTT and #53011 cultural heritage image retrieval; initial lookup incorrectly identified already published #53674/#53673 from separate rotation, corrected against authoritative PDF ledger before any WordPress mutation. Preventive rule: consult exact independent ledger before status assertions.
 - Both drafts still lack featured media, body photo, video and native social embed; earlier media recovery HTTP 429; RallyTT pages 1 and 5 inspected; cultural heritage abstract verified, current PDF fetch blocked. PDF scrolling, playback/audio, hosted image/watermark and responsive functionality not certified. No exception, publication, or cursor advancement. Three exact draft checkpoints read back, blob 698c0c9f63dcca85da43bc305f1995bbd3554838: qa/drafts/2026-12-13-v15.9-pdf-slots-25-26-53010-53011-super-qa-hold.json. No LinkedIn distribution initiated. Historical incident counts unchanged; supplemental QA checkpoint.
+
+
+### 2026-12-14 — v15.9 seven forward lessons #54203–54212 final publication
+
+- [Evidence](incidents/2026-12-14-v15.9-seven-forward-lessons-54203-54212-final-publication.md): seven published and independently verified; 3/3 executable labs, four conceptual exercises, fourteen exact hosted image hashes and canonical watermark pixel checks, seven distinct covers, 21 video references. Three identical source/QA archives; both forward ledgers advanced to Linux Command #82, reverse and Chef exclusion preserved. Playback/audio, social and responsive functional QA explicitly excepted. Historical counts unchanged; apply LT-0150.
