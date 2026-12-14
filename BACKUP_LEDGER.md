@@ -3803,3 +3803,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - Three-repository checkpoint: qa/drafts/2026-12-13-v15.9-gaming-top7-54120-54122.json; matching readback SHA ab284267818cbb97e8178c921c64c83766a07af7.
 
 - 2026-12-13 — [v15.9 five forward lessons QA hold](incidents/2026-12-13-v15.9-five-forward-lessons-54124-54130-qa-hold.md): 5/5 labs passed; actual video playback 0/15; Reddit HTTP 403; drafts retained; rotation unchanged. Supplemental QA reference; no new numbered incident.
+
+
+### 2026-12-13 — v15.9 five forward lessons #54124–54130 final publication
+
+- [Evidence](incidents/2026-12-13-v15.9-five-forward-lessons-54124-54130-final-publication.md): five published and independently verified; 5/5 labs, ten exact hosted image hashes and canonical watermark pixel checks, five distinct covers, 15 video references. Three identical source/QA archives; both forward ledgers advanced to OSDotNet.012, reverse and Chef exclusion preserved. Playback/audio, social and responsive functional QA explicitly excepted. Historical counts unchanged; apply LT-0150.
