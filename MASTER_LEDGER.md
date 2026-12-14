@@ -3826,3 +3826,6 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-13 — PDF slots 23–24 multimedia recovery and QA hold
 - [Evidence](incidents/2026-12-13-pdf-52436-53009-multimedia-recovery-qa-hold.md): drafts #52436 and #53009 retained; primary PDFs and quotations checked, DeepWork cover/photo/chart uploaded and official video and Reddit embed saved. Functional retest run 49213200524 in progress; playback/audio, live responsive/PDF QA, hosted byte checks, exhaustive cover comparison and full chart review outstanding. No publication or cursor advance. Three exact draft checkpoints read back, blob 38a5da62afae426cb3b57a7e160d870780e19476. Supplemental QA entry; historical incident counts unchanged.
+
+## Completed functional retest
+- Run 49213200524/job 151397495365: 390px mobile viewer fixture confirmed 83 pages and 1474px touch-scroll for BIS, 19 pages and 1242px for DeepWork. Both video currentTime values stayed at 0; no audio or live article certification. Publication hold remains. Updated three exact checkpoints: blob ee176985c6ad042ee769ee6e4b7d9fb0c8193b8c.
