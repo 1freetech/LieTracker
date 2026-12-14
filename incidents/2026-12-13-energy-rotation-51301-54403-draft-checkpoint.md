@@ -1,0 +1,7 @@
+# Energy source rotation #5–11 — draft checkpoint
+
+- Date: 2026-12-13. Content Engineer v15.9 FULL.
+- Existing #51301 recovered, new #54396, #54397, #54398, #54399, #54401, #54403 saved and re-read as drafts; 0 published, 0 distributed. Targeted duplicate checks excluded already-published Datang Zala, Broadwing and Centralia. EPA draft expanded to 464 words after count check; all seven contain four internal links.
+- Release blockers: six new drafts lack featured covers, recovered cover 51299 not visually reverified; official videos, story-specific social and body photography, actual playback/English audio, canonical watermark/hosted WebP verification, SmartChart review and responsive QA not completed. No release exception inferred. No cursor advance: general-energy ledger remains #4 Wind, prior publication #39687 still has outstanding QA.
+- Draft checkpoint exact readback across Bitcoinversus.tech, techcert and opencert.tech: `qa/drafts/2026-12-13-energy-rotation-51301-54403.json`, identical blob `25ecdb107df9727f32b5533646717cb2ca8dd71f`; commits `23b58d282ab0f0fad6f40cc1917a91a520a0f649`, `f3b7c80178c7651b035a5ca0f7bc6c57da7071cf`, `5714effe5c270221146e63ed1875e2479dce3c51` respectively. These are draft archives, not final publication archives.
+- Prevention: qualify media and verify inherited cursor gate before publication; resume these exact IDs rather than recreate; no duplicate cover or unsupported playback pass; maintain independent cursors. This is a process checkpoint, not a new false-claim adjudication.
