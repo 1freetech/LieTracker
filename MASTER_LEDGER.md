@@ -3801,3 +3801,5 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 - Three distinct licensed public-domain Evan-Amos console photographs, hosted 1200×630 WebP, exact bytes and single canonical watermark independently verified, run 49208727075. Eight distinct internal links (12 occurrences) returned HTTP 200. All 100 SmartChart formats reviewed; no chart/table required for qualitative editorial rankings.
 - Outstanding: separate body photos, native social embeds, playback/audio and responsive live QA; exhaustive historical image/video comparison incomplete. Drafts held; no exceptions presumed.
 - Three-repository checkpoint: qa/drafts/2026-12-13-v15.9-gaming-top7-54120-54122.json; matching readback SHA ab284267818cbb97e8178c921c64c83766a07af7.
+
+- 2026-12-13 — [v15.9 five forward lessons QA hold](incidents/2026-12-13-v15.9-five-forward-lessons-54124-54130-qa-hold.md): 5/5 labs passed; actual video playback 0/15; Reddit HTTP 403; drafts retained; rotation unchanged. Supplemental QA reference; no new numbered incident.
