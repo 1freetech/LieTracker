@@ -3844,3 +3844,8 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 ### 2026-12-13 — v15.9 seven forward lessons #54203–54212 QA hold
 
 - [Evidence](incidents/2026-12-13-v15.9-seven-forward-lessons-54203-54212-qa-hold.md): seven drafts retained; 3/3 executable labs passed, 14 exact image hashes and canonical watermark matches, 28 internal links and 21 video metadata requests HTTP 200. Actual playback 0/21, Reddit HTTP 403, responsive functionality unverified. Exact three-repository draft/QA archive synchronized; rotation unchanged. Historical counts unchanged; apply LT-0150.
+
+
+## 2026-12-13 — v15.9 PDF research slots 25–26 QA hold
+- Correct PDF rotation targets are drafts #53010 RallyTT and #53011 cultural heritage image retrieval; initial lookup incorrectly identified already published #53674/#53673 from separate rotation, corrected against authoritative PDF ledger before any WordPress mutation. Preventive rule: consult exact independent ledger before status assertions.
+- Both drafts still lack featured media, body photo, video and native social embed; earlier media recovery HTTP 429; RallyTT pages 1 and 5 inspected; cultural heritage abstract verified, current PDF fetch blocked. PDF scrolling, playback/audio, hosted image/watermark and responsive functionality not certified. No exception, publication, or cursor advancement. Three exact draft checkpoints read back, blob 698c0c9f63dcca85da43bc305f1995bbd3554838: qa/drafts/2026-12-13-v15.9-pdf-slots-25-26-53010-53011-super-qa-hold.json. No LinkedIn distribution initiated. Historical incident counts unchanged; supplemental QA checkpoint.
