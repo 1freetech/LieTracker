@@ -3829,3 +3829,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## Completed functional retest
 - Run 49213200524/job 151397495365: 390px mobile viewer fixture confirmed 83 pages and 1474px touch-scroll for BIS, 19 pages and 1242px for DeepWork. Both video currentTime values stayed at 0; no audio or live article certification. Publication hold remains. Updated three exact checkpoints: blob ee176985c6ad042ee769ee6e4b7d9fb0c8193b8c.
+
+
+## 2026-12-13 — PDF research slots 23–24 published with open QA
+- [Evidence](incidents/2026-12-13-v15.9-pdf-52436-53009-publication.md): #52436 and #53009 published on editor's immediate publication instruction, both signed-out HTTP 200 and canonical URLs verified. Three exact final source/QA archives, matching blob 904d5d541da5de400a802da2e345b833fbc36aaf. DeepWork cover/photo/SmartChart attached. Functional video, PDF scrolling, responsive, social and hosted image verification limitations remain; no full Super QA claim. Historical counts unchanged.
