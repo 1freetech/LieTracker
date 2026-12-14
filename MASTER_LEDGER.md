@@ -3941,3 +3941,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v15.9 #54415, #54430, #54431 final publication
 - [Evidence](incidents/2026-12-14-v15.9-54415-54430-54431-final-publication.md): user authorized PNG and functional QA exceptions for these three posts. #54415 already published with WebP #54450; #54430 and #54431 published with PNG #54462/#54463. Signed-out run 49232967283/job 151461011500 passed 3/3 HTTP 200, canonical URLs/headlines, six video references and three hosted cover HTTP/format/dimension/hash checks. Three exact final archive readbacks matched blob `8b672176fe437a838f18a8b2f905ddf8fa3e0c5e`. Actual playback/audio, manual live visual, exhaustive deduplication and responsive functionality not certified; social delivery unverified; primary rotation unchanged. Historical counts unchanged; apply LT-0150.
+
+
+## 2026-12-14 — v15.9 #54527–#54529 ranked draft multimedia QA hold
+- [Evidence](incidents/2026-12-14-v159-54527-54528-54529-multimedia-hold.md): 21/21 distinct native embed blocks and 3/3 descending countdowns verified by WordPress readback; nine added. All three lack featured covers; actual playback/audio, live responsive QA, historical cover comparison and full SmartChart review not certified. Three matching draft checkpoints, blob `0cb7ded9f82f24cf593eb2a09a7cfcf225af1526`. No publication, final archives or rotation advancement. Apply LT-0150; historical incident counts unchanged.
