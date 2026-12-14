@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-13",
+  "version": "v15.9 FULL",
+  "classification": "Draft checkpoint, not final publication archive",
+  "rotation": {
+    "next": 30,
+    "slots": [
+      30,
+      29,
+      28,
+      27,
+      26
+    ],
+    "next_after_verified": 25,
+    "source": "editorial/primary-news-rotation.json",
+    "note": "Newer editor-directed restart from #30 supersedes prior #7 cursor; no advancement by this execution."
+  },
+  "drafts": [
+    {
+      "id": 54033,
+      "status": "draft",
+      "title": "California Orders 72-Hour Encryption Directive and Prepares AI Emergency Shutdown Guidance",
+      "link": "https://bitcoinversus.tech/?p=54033",
+      "categories": [
+        793870597,
+        27318186
+      ],
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/54033-cover-canonical.webp",
+      "cover_id": 54054,
+      "cover_dimensions": [
+        1200,
+        630
+      ],
+      "cover_mime": "image/webp",
+      "cover_caption": "<p>Alex Wild, CC0, 2003; resized and padded; publication watermark added.</p>\n",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/54033-body-canonical.webp"
+      ],
+      "videos": [
+        "Pz4dGj63iwA"
+      ],
+      "links": [
+        "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+        "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "https://commons.wikimedia.org/wiki/File:California_Capitol,_Sacramento,_California.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://www.youtube.com/watch?v=Pz4dGj63iwA",
+        "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/",
+        "https://bitcoinversus.tech/2026/12/12/quantum-emotion-eshield-q-vpn-cloud-marketplaces-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+        "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/",
+        "https://bitcoinversus.tech/2026/12/13/agentic-ai-security-guidance-harness-sandbox-escape-december-2026/",
+        "https://x.com/GavinNewsom/status/2131441534780444689",
+        "https://bitcoinversus.tech/2026/12/12/us-fy2027-defense-bill-ai-chip-export-controls-december-2026/"
+      ],
+      "social": [
+        "https://x.com/GavinNewsom/status/2131441534780444689"
+      ],
+      "words": 613,
+      "footer": true,
+      "publicize": false
+    },
+    {
+      "id": 54093,
+      "status": "draft",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program for Drug Metabolism",
+      "link": "https://bitcoinversus.tech/?p=54093",
+      "categories": [
+        793870598,
+        27318186
+      ],
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-54093-v159-cover-rotation30-26-canonical.webp",
+      "cover_id": 54113,
+      "cover_dimensions": [
+        1200,
+        630
+      ],
+      "cover_mime": "image/webp",
+      "cover_caption": "<p>Contextual photograph: Quantum lab (53804358991); not footage of the announced development. Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0 (<a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"nofollow\">https://creativecommons.org/licenses/by/2.0</a>); cropped, resized and watermarked. Source: <a href=\"https://commons.wikimedia.org/wiki/File:Quantum_lab_%2853804358991%29.jpg\" rel=\"nofollow\">https://commons.wikimedia.org/wiki/File:Quantum_lab_%2853804358991%29.jpg</a>.</p>\n",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-54093-v159-body-rotation30-26-canonical.webp"
+      ],
+      "videos": [
+        "LFAEI2fgm5o"
+      ],
+      "links": [
+        "https://wellcomeleap.org/news/q4bio2_announcement/",
+        "https://wellcomeleap.org/programs/q4bio-2/",
+        "https://bitcoinversus.tech/2026/12/13/infleqtion-sqale-30-logical-qubit-iqp-circuit-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/mit-quantum-purity-amplification-ibm-fidelity-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Work_in_process.jpg",
+        "https://creativecommons.org/licenses/by/4.0",
+        "https://wellcomeleap.org/q4bio_prize_announcement/",
+        "https://bitcoinversus.tech/2026/12/12/nsf-33-million-quantum-x-grand-research-challenge-december-2026/",
+        "https://bitcoinversus.tech/2026/12/09/mit-google-on-premises-quantum-computer-2028-laboratory-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Quantum_lab_%2853804358991%29.jpg",
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      "social": [],
+      "words": 531,
+      "footer": true,
+      "publicize": false
+    },
+    {
+      "id": 54094,
+      "status": "draft",
+      "title": "Nissan Plans Three-Vehicle Supervised Autonomous Mobility Trial in Tokyo’s Tama Districts",
+      "link": "https://bitcoinversus.tech/?p=54094",
+      "categories": [
+        32356486,
+        27318186
+      ],
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-54094-v159-cover-rotation30-26-canonical.webp",
+      "cover_id": 54112,
+      "cover_dimensions": [
+        1200,
+        630
+      ],
+      "cover_mime": "image/webp",
+      "cover_caption": "<p>Contextual photograph: Nissan SERENA e-4ORCE HighwaySTAR V (6AA-SFNC28) front; not footage of the announced development. Tokumeigakarinoaoshima / Wikimedia Commons, CC0 (<a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"nofollow\">http://creativecommons.org/publicdomain/zero/1.0/deed.en</a>); cropped, resized and watermarked. Source: <a href=\"https://commons.wikimedia.org/wiki/File:Nissan_SERENA_e-4ORCE_HighwaySTAR_V_%286AA-SFNC28%29_front.jpg\" rel=\"nofollow\">https://commons.wikimedia.org/wiki/File:Nissan_SERENA_e-4ORCE_HighwaySTAR_V_%286AA-SFNC28%29_front.jpg</a>.</p>\n",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-54094-v159-body-rotation30-26-canonical.webp"
+      ],
+      "videos": [
+        "GX3FEr0vemU"
+      ],
+      "links": [
+        "https://global.nissannews.com/en/releases/261201-02-e",
+        "https://www.moplus.metro.tokyo.lg.jp/",
+        "https://bitcoinversus.tech/2026/12/10/waymo-230-square-miles-texas-florida-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/germany-autonomous-driving-supervised-commercial-operation-104-test-permits-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Nissan_Autonomous_Drive_front_view_camera_2015_Nissan_Global_Headquarters_Gallery.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0",
+        "https://bitcoinversus.tech/2026/12/12/singapore-lta-autonomous-vehicle-pulse-report-189300-km-december-2026/",
+        "https://bitcoinversus.tech/2026/12/13/ishigaki-ntt-west-macnica-autonomous-ev-bus-remote-supervision-december-2026/",
+        "https://commons.wikimedia.org/wiki/File:Nissan_SERENA_e-4ORCE_HighwaySTAR_V_%286AA-SFNC28%29_front.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      ],
+      "social": [],
+      "words": 532,
+      "footer": true,
+      "publicize": false
+    },
+    {
+      "id": 53012,
+      "status": "draft",
+      "title": "How Cybersecurity Control Overlays Adapt Existing Safeguards to AI Systems",
+      "link": "https://bitcoinversus.tech/?p=53012",
+      "categories": [
+        965824,
+        793675377
+      ],
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53012-v159-cover-rotation30-26-canonical.webp",
+      "cover_id": 54114,
+      "cover_dimensions": [
+        1200,
+        630
+      ],
+      "cover_mime": "image/webp",
+      "cover_caption": "<p>Contextual photograph: LAN sysadmin working &#8211; IMG 3610; not footage of the announced development. Jemimus / Wikimedia Commons, CC BY 2.0 (<a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"nofollow\">https://creativecommons.org/licenses/by/2.0</a>); cropped, resized and watermarked. Source: <a href=\"https://commons.wikimedia.org/wiki/File:LAN_sysadmin_working_-_IMG_3610.jpg\" rel=\"nofollow\">https://commons.wikimedia.org/wiki/File:LAN_sysadmin_working_-_IMG_3610.jpg</a>.</p>\n",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53012-v159-body-rotation30-26-canonical.webp"
+      ],
+      "videos": [
+        "_ZIBOa87qPw"
+      ],
+      "links": [
+        "https://csrc.nist.gov/pubs/ir/8605/ipd",
+        "https://bitcoinversus.tech/2026/12/01/aws-continuum-ai-agent-discovery-multicloud-supply-chain-security-december-2026/",
+        "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605.ipd.pdf",
+        "https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg",
+        "https://creativecommons.org/licenses/by/2.0",
+        "https://bitcoinversus.tech/2026/12/11/white-house-nspm-19-federal-cybersecurity-ai-defense-december-2026/",
+        "https://bitcoinversus.tech/2026/12/08/france-200-million-ai-cybersecurity-post-quantum-investment-december-2026/",
+        "https://bitcoinversus.tech/2026/11/18/tor-cloudflare-proof-of-work-bot-defense-firewall-malware-2026/",
+        "https://commons.wikimedia.org/wiki/File:LAN_sysadmin_working_-_IMG_3610.jpg"
+      ],
+      "social": [],
+      "words": 578,
+      "footer": true,
+      "publicize": false
+    },
+    {
+      "id": 53520,
+      "status": "draft",
+      "title": "Video Game History Foundation Triples Its Digital Archive and Surpasses 5,000 Magazines",
+      "link": "https://bitcoinversus.tech/?p=53520",
+      "categories": [
+        1098
+      ],
+      "cover": "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53520-v159-cover-rotation30-26-exact-repair.webp",
+      "cover_id": 54127,
+      "cover_dimensions": [
+        1200,
+        630
+      ],
+      "cover_mime": "image/webp",
+      "cover_caption": "Original generated conceptual editorial illustration, not documentary photography; exact canonical watermark repair.",
+      "images": [
+        "https://bitcoinversus.tech/wp-content/uploads/2026/12/bv-53520-v159-body-rotation30-26-canonical.webp"
+      ],
+      "videos": [
+        "6Tysm_Wf60Q"
+      ],
+      "links": [
+        "https://gamehistory.org/our-2026-in-review/",
+        "https://archive.gamehistory.org/",
+        "https://bitcoinversus.tech/2026/12/13/top-7-best-nintendo-64-games-of-all-time/",
+        "https://bitcoinversus.tech/2026/12/13/top-7-best-xbox-one-games-of-all-time/",
+        "https://commons.wikimedia.org/wiki/File:Video_game_collection_%287951179954%29.jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0",
+        "https://bitcoinversus.tech/2026/11/19/gta-vi-launch-ps5-xbox-series-cloud-xbox-one-november-19-2026/",
+        "https://bitcoinversus.tech/2026/12/12/gta-vi-samsung-smart-tv-xbox-cloud-gaming-december-2026/",
+        "https://gamehistory.org/wfr-2026-calendar/"
+      ],
+      "social": [],
+      "words": 505,
+      "footer": true,
+      "publicize": false
+    }
+  ],
+  "source_snapshot": {
+    "path": "qa/drafts/2026-12-13-v159-rotation30-26-repaired-input.json",
+    "blob": "82000519d4e33042ba9bef0f35bb63830b27a04a"
+  },
+  "research": {
+    "duplicate_search": "WordPress published and draft title/subject searches and three repository code search; no additional same-event publication found for selected topics; reused three existing drafts; excluded already-published Google/MIT, Horizon and Rivian stories. Exhaustive historical visual dedup not established.",
+    "smartchart": "Reviewed 100 catalog data contracts; no table or forced chart; no coherent time series or comparable outcome dataset, single headline measurements retained in prose."
+  },
+  "media": {
+    "render_run": 49208098993,
+    "render_jobs_success": 7,
+    "repair_run": 49208503504,
+    "repair_job": 151382434292,
+    "repair_asset": 54127
+  },
+  "qa": {
+    "run": 49208401857,
+    "results": [
+      {
+        "job": 151382105696,
+        "images": [
+          {
+            "id": 53012,
+            "kind": "cover",
+            "sha": "d685651ed7c2c3e3f4ac130e04774ad8dc83330770a75375e054ee11293b4c53",
+            "size": [
+              1200,
+              630
+            ],
+            "positions": [
+              [
+                16,
+                554
+              ]
+            ],
+            "pass_": true
+          },
+          {
+            "id": 53012,
+            "kind": "body",
+            "sha": "2c9f077292bcb6c313c0e28321c8bd1fe8b0c803a3ca14bbeb786328daadadca",
+            "size": [
+              900,
+              675
+            ],
+            "positions": [
+              [
+                16,
+                599
+              ]
+            ],
+            "pass_": true
+          }
+        ],
+        "links": [
+          [
+            200,
+            "https://csrc.nist.gov/pubs/ir/8605/ipd"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/01/aws-continuum-ai-agent-discovery-multicloud-supply-chain-security-december-2026/"
+          ],
+          [
+            200,
+            "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605.ipd.pdf"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/licenses/by/2.0"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/11/white-house-nspm-19-federal-cybersecurity-ai-defense-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/08/france-200-million-ai-cybersecurity-post-quantum-investment-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/11/18/tor-cloudflare-proof-of-work-bot-defense-firewall-malware-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:LAN_sysadmin_working_-_IMG_3610.jpg"
+          ]
+        ],
+        "browser": [
+          {
+            "id": 53012,
+            "width": 1200,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          },
+          {
+            "id": 53012,
+            "width": 390,
+            "mode": "http_draft_fixture",
+            "overflow": true,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "job": 151382105949,
+        "images": [
+          {
+            "id": 53520,
+            "kind": "cover",
+            "sha": "e9f6ec24030af89f02c4d721dec0e3018d2c76880fc279943f7ab5d3ea9a17c2",
+            "size": [
+              1200,
+              630
+            ],
+            "positions": [],
+            "pass_": false
+          }
+        ],
+        "links": [],
+        "browser": []
+      },
+      {
+        "job": 151382105971,
+        "images": [
+          {
+            "id": 54094,
+            "kind": "cover",
+            "sha": "c5e2884d9a7fd3e0b83cf7d2dcb3d7a6a3ebbb419070181e6584b41b02e4905f",
+            "size": [
+              1200,
+              630
+            ],
+            "positions": [
+              [
+                16,
+                554
+              ]
+            ],
+            "pass_": true
+          },
+          {
+            "id": 54094,
+            "kind": "body",
+            "sha": "c8ff276aa157170003aedbdee4a52c96982a3f8b30d11edc03e92307f5e97057",
+            "size": [
+              900,
+              675
+            ],
+            "positions": [
+              [
+                16,
+                599
+              ]
+            ],
+            "pass_": true
+          }
+        ],
+        "links": [
+          [
+            200,
+            "https://global.nissannews.com/en/releases/261201-02-e"
+          ],
+          [
+            200,
+            "https://www.moplus.metro.tokyo.lg.jp/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/10/waymo-230-square-miles-texas-florida-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/13/germany-autonomous-driving-supervised-commercial-operation-104-test-permits-december-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Nissan_Autonomous_Drive_front_view_camera_2015_Nissan_Global_Headquarters_Gallery.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/12/singapore-lta-autonomous-vehicle-pulse-report-189300-km-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/13/ishigaki-ntt-west-macnica-autonomous-ev-bus-remote-supervision-december-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Nissan_SERENA_e-4ORCE_HighwaySTAR_V_%286AA-SFNC28%29_front.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          ]
+        ],
+        "browser": [
+          {
+            "id": 54094,
+            "width": 1200,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          },
+          {
+            "id": 54094,
+            "width": 390,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "job": 151382106022,
+        "images": [
+          {
+            "id": 54033,
+            "kind": "cover",
+            "sha": "1323077142adbf1715ad00b123199b14da0b7a8a6a6854efbdf240149ae81b88",
+            "size": [
+              1200,
+              630
+            ],
+            "positions": [
+              [
+                16,
+                554
+              ]
+            ],
+            "pass_": true
+          },
+          {
+            "id": 54033,
+            "kind": "body",
+            "sha": "a30770156b23983fc4238c714ab207bd9c21307ed8d156df710df45cb04cd457",
+            "size": [
+              1000,
+              750
+            ],
+            "positions": [
+              [
+                16,
+                674
+              ]
+            ],
+            "pass_": true
+          }
+        ],
+        "links": [
+          [
+            200,
+            "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+          ],
+          [
+            403,
+            "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:California_Capitol,_Sacramento,_California.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          [
+            200,
+            "https://www.youtube.com/watch?v=Pz4dGj63iwA"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/12/redwood-ai-on-premises-cryptographic-inventory-agent-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/12/quantum-emotion-eshield-q-vpn-cloud-marketplaces-december-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg"
+          ],
+          [
+            200,
+            "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/13/agentic-ai-security-guidance-harness-sandbox-escape-december-2026/"
+          ],
+          [
+            200,
+            "https://x.com/GavinNewsom/status/2131441534780444689"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/12/us-fy2027-defense-bill-ai-chip-export-controls-december-2026/"
+          ]
+        ],
+        "browser": [
+          {
+            "id": 54033,
+            "width": 1200,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          },
+          {
+            "id": 54033,
+            "width": 390,
+            "mode": "http_draft_fixture",
+            "overflow": true,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "job": 151382106044,
+        "images": [
+          {
+            "id": 54093,
+            "kind": "cover",
+            "sha": "c2582622f231a858185f97e5b9fbbc9c709b98c3e9e3c10af0ba1893742773a4",
+            "size": [
+              1200,
+              630
+            ],
+            "positions": [
+              [
+                16,
+                554
+              ]
+            ],
+            "pass_": true
+          },
+          {
+            "id": 54093,
+            "kind": "body",
+            "sha": "f1b0baeb3e328cdb094dafeddecdbc8aee241292f2bba6deda290bdb869e38cb",
+            "size": [
+              900,
+              675
+            ],
+            "positions": [
+              [
+                16,
+                599
+              ]
+            ],
+            "pass_": true
+          }
+        ],
+        "links": [
+          [
+            200,
+            "https://wellcomeleap.org/news/q4bio2_announcement/"
+          ],
+          [
+            200,
+            "https://wellcomeleap.org/programs/q4bio-2/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/13/infleqtion-sqale-30-logical-qubit-iqp-circuit-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/13/mit-quantum-purity-amplification-ibm-fidelity-december-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Work_in_process.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/licenses/by/4.0"
+          ],
+          [
+            200,
+            "https://wellcomeleap.org/q4bio_prize_announcement/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/12/nsf-33-million-quantum-x-grand-research-challenge-december-2026/"
+          ],
+          [
+            200,
+            "https://bitcoinversus.tech/2026/12/09/mit-google-on-premises-quantum-computer-2028-laboratory-december-2026/"
+          ],
+          [
+            200,
+            "https://commons.wikimedia.org/wiki/File:Quantum_lab_%2853804358991%29.jpg"
+          ],
+          [
+            200,
+            "https://creativecommons.org/licenses/by/2.0"
+          ]
+        ],
+        "browser": [
+          {
+            "id": 54093,
+            "width": 1200,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          },
+          {
+            "id": 54093,
+            "width": 390,
+            "mode": "http_draft_fixture",
+            "overflow": false,
+            "frames": 1,
+            "players": [
+              {
+                "t": 0,
+                "ready": 0,
+                "paused": false,
+                "videoWidth": 0,
+                "videoHeight": 0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "retest": {
+      "run": 49208597981,
+      "job": 151382735524,
+      "status": "in_progress"
+    }
+  },
+  "limitations": [
+    "Actual playback not verified; four tested video players did not advance.",
+    "Social embed absent in four drafts; English audio and full desktop/mobile rendering and functional checks incomplete.",
+    "Mobile fixture overflow for 54033 and 53012.",
+    "Gaming archive prior cover failed canonical watermark comparison; repaired cover assigned; independent hosted retest recorded separately.",
+    "No exhaustive historical visual duplicate comparison; no individual social delivery attempted.",
+    "California official announcement HTTP 403 from runner; separately confirmed with public web source.",
+    "No explicit current-batch exception. Publication withheld; no final publication archives."
+  ],
+  "published_this_execution": 0,
+  "archive_writes": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "commit": "328c5554a721540cc497dd8a47005617c94bb19e"
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "commit": "96ab05798f6a64f3f4fcfcbcc87df9bdbc68714a"
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "commit": "df7b4f913ce4a3b3a6d16c033ffbe89626f2be23"
+    }
+  ],
+  "archive_readback": [
+    {
+      "repository_full_name": "1freetech/Bitcoinversus.tech",
+      "sha": "0c5a7c219314c336224c41266716c202bda131cf",
+      "exact": true
+    },
+    {
+      "repository_full_name": "1freetech/techcert",
+      "sha": "0c5a7c219314c336224c41266716c202bda131cf",
+      "exact": true
+    },
+    {
+      "repository_full_name": "1freetech/opencert.tech",
+      "sha": "0c5a7c219314c336224c41266716c202bda131cf",
+      "exact": true
+    }
+  ]
+}
