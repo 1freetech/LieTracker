@@ -3945,3 +3945,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v15.9 #54527–#54529 ranked draft multimedia QA hold
 - [Evidence](incidents/2026-12-14-v159-54527-54528-54529-multimedia-hold.md): 21/21 distinct native embed blocks and 3/3 descending countdowns verified by WordPress readback; nine added. All three lack featured covers; actual playback/audio, live responsive QA, historical cover comparison and full SmartChart review not certified. Three matching draft checkpoints, blob `0cb7ded9f82f24cf593eb2a09a7cfcf225af1526`. No publication, final archives or rotation advancement. Apply LT-0150; historical incident counts unchanged.
+
+
+## 2026-12-14 — v16.0 primary #8 Khazna #54539 cover upload hold
+- [Evidence](incidents/2026-12-14-v16-primary-8-khazna-54539-upload-hold.md): researched original 542-word draft, four internal links and two YouTube metadata HTTP 200. No-cost runner 49233252605/job 151461931245 produced 1200×630 WebP with exact canonical watermark patch; both WordPress upload routes rejected, featured_media=0. Three identical draft checkpoints, blob `f09cc57948b1b8df231bc053348a663dea9c073e`. Functional playback/audio, native social, hosted cover pixels and responsive QA not established. No publication or cursor advancement; #8 remains. Apply LT-0150; historical counts unchanged.
