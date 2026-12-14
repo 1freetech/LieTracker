@@ -3953,3 +3953,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v16.0 #54539, #54530, #54384 multimedia and Super QA hold
 - [Evidence](incidents/2026-12-14-v16-54539-54530-54384-qa-hold.md): all three primary-source headlines rechecked; 4 internal links per draft, 8 embed inputs, no adjacent embeds, italic figure captions. Run 49233959498/job 151464236063 produced four distinct canonical-watermark WebPs; WordPress URL/base64 upload rejected with json_syntax/ixr_-32700. Two featured covers and body photographs remain unattached. Three identical draft checkpoints, blob ec0600cc7067afb3d45f86054d94706fa03cd0fc. Playback/audio, native social interaction, responsive QA, exhaustive deduplication and full SmartChart review not certified. No publication or cursor advancement. Apply LT-0150; historical counts unchanged.
+
+
+## 2026-12-14 — v16.0 primary #8 Khazna #54539 compact recovery and playback retest
+- [Evidence](incidents/2026-12-14-v16-primary-8-khazna-54539-compact-retest.md): compact 1200×630 WebP exact watermark patch produced, but compact base64 and simplified URL uploads rejected (json_syntax/ixr_-32700), draft featured_media=0. G42 official social oEmbed 200; 0/4 actual playback passes, Error 153 at both widths, zero time and decoded frames. Three identical draft checkpoints blob `a9bb5604a1255c5dee5887aa61c176f0d4edd715`; functional English audio, native social and live responsive QA remain unverified. No publication, final archive or cursor advance. Apply LT-0150; historical counts unchanged.
