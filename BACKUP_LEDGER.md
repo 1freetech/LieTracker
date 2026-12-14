@@ -3961,3 +3961,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — v15.9 #54546–#54548 cover recovery hold
 - [Evidence](incidents/2026-12-14-v15.9-54546-54547-54548-cover-recovery-hold.md): primary reporting sources rechecked, Bitcoin explorer corrected, two local unique 1200×630 WebP covers prepared, both WordPress uploads failed with JSON/XML-RPC parsing errors. ETF collages rejected; no compliant cover uploaded. No functional pass, publication or primary rotation advance. Three exact draft checkpoint copies verified, blob `44d0d0b508aadbf3509c9305e3abef0366ae2eee`; historical counts unchanged. Apply LT-0150.
+
+
+## 2026-12-14 — v16.0 #54539, #54530, #54384 independent QA retest
+- [Evidence](incidents/2026-12-14-v16-54539-54530-54384-independent-retest.md): run 49234742774/job 151466797084 confirmed 12/12 internal HTTP 200, 6/6 WebP watermark patches and 6/6 isolated fixture overflow checks. Five server-rendered YouTube iframes, one X and two Reddit blockquotes; no actual playback or live-page certification. Follow-up runner indentation error corrected; retest 49234934844 in progress at checkpoint. Upload rejection persists. Three exact evidence archives blob dabe969dc5dd1c662e28fe1eea0b2f0fe31c8567. All remain draft; no final publication or rotation advancement. Apply LT-0150; counts unchanged.
