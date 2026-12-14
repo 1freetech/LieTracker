@@ -3909,3 +3909,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-13 — Mining hardware draft #54376 cover verified / playback hold
 - [Evidence](incidents/2026-12-13-54376-mining-hardware-playback-hold.md): Hosted original-watermark WebP #54439 exact hash and 1200×630 verified; original and two alternate Luxor embeds all failed signed-out playback tests at both widths due to the YouTube anti-bot challenge. Three draft checkpoints read back with identical blob d7c8acfa443056322dae28d8f06f03f9a97a2359. No publication or rotation advance. Apply LT-0150; historical incident counts unchanged.
+
+
+## 2026-12-14 — v15.9 Top 7 gaming/culture/sports #54388–#54390 final publication
+- [Evidence](incidents/2026-12-14-v15.9-top7-54388-54390-final-publication.md): three articles published with explicit editor exceptions; exact reviewed bodies retained. Signed-out public run 49231320666/job 151455716425 passed: 3/3 HTTP 200, canonical URLs/headlines, strict #7→#1 order, 21 distinct video references, three Reddit references, 12 internal links, six matching hosted image hashes/dimensions. Three exact final archives verified, blob 5e3efc2c2004a3441c3eda2d110bf4de78a4b7ac. Schrempf college footage retained by authorization. Playback/audio, social interaction, manual visual/responsive QA, historical deduplication and full SmartChart review remain unverified. No LinkedIn distribution or unrelated rotation advance. Historical incident counts unchanged; apply LT-0150.
