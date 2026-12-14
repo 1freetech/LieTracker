@@ -9,3 +9,6 @@ Date: 2026-12-14. Project: BitcoinVersus.tech. Classification: observed technica
 - Assistant disclosed the failed writes and unchanged lead. No deletion or completed update claimed.
 
 Prevention: distinguish API read health from write authorization; preserve existing content, retry with fresh read/locking tokens, independently verify the signed-out lead before claiming success; log failures and do not infer cause or bypass authorization. Historical reference only; no repair queue.
+
+## Retry
+A fresh page read and third write using numeric site ID 217076149 also returned the same signed-request rejection. Signed-out homepage readback returned HTTP 200 and confirmed the Egyptian statues headline remained the lead. No successful modification. No repair claimed.
