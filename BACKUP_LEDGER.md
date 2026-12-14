@@ -3917,3 +3917,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## 2026-12-14 — Primary rotation #0–#4 v16.0 cover and multimedia recheck
 - [Evidence](incidents/2026-12-14-primary-0-4-v16-cover-multimedia-recheck.md): five draft readbacks, distinct 1200×630 WebP cover records, corrected Conflux cover/credits and stacked embeds; current miner-price source and SEO synchronized. Four internal links per draft, eight embed blocks, no cover ID repeated in body or adjacent media pairs. Three identical draft checkpoints, blob `bd0a6b40555c2a6a486c1e44188259808dec334d`. Interactive playback/audio, native social, manual visual/pixel, historical similarity, responsive functional and full SmartChart QA remain unverified; no publication or rotation advance. Apply LT-0150; historical counts unchanged.
+
+
+## 2026-12-14 — v15.9 #54415, #54430, #54431 WebP recovery checkpoint
+- [Evidence](incidents/2026-12-14-v15.9-54415-54430-54431-webp-recovery-checkpoint.md): locally confirmed three distinct 1200×630 WebPs; upload DNS failure and alternate CDN HTTP 400; PNG attachments remained at checkpoint. Official sources rechecked and Cosmos redemption qualification clarified. Run 49231385883 initiated; results pending at checkpoint. Three exact draft checkpoints verified, blob `7f3a79db9245cb27858a70f01146a8b462b5d27b`. No publication, functional pass or rotation advance at checkpoint; historical counts unchanged. Apply LT-0150.
