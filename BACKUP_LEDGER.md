@@ -3969,3 +3969,7 @@ Run 48929124477 completed: four public HTTP 200, nine hosted hash matches, eight
 
 ## Completed follow-up
 Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at desktop and mobile; all ten playback time-advance tests timed out (0/10 passed); X and both Reddit frames loaded at both widths, but interactivity not certified. Three identical follow-up evidence archives at qa/drafts/2026-12-14-v16-54539-54530-54384-playback-result.json, blob 548469d6e297b41b1d2983c67a2e2075f51f9190. No publication or rotation change.
+
+
+## 2026-12-14 — Homepage lead rotation signed-request rejection
+- [Evidence](incidents/2026-12-14-homepage-lead-wordpress-signature-error.md): three WordPress write attempts on homepage #45997 rejected with signed-request error despite healthy Jetpack diagnostic. December technology news selection #50804 (20 views), but signed-out HTTP 200 readback retained Egyptian statues lead. No successful homepage modification or false completion claim; cause unestablished. Verify actual signed-out lead before reporting success. Documentation-only operational checkpoint; historical classified totals unchanged.
