@@ -4023,3 +4023,6 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — December backlog batch 2 release
 - [Evidence](incidents/2026-12-15-december-backlog-release-batch-2.md): ten posts published and authenticated readback verified, prior hosted cover evidence reconciled. All ten public web retrievals inaccessible via tool; three final source archives match blob `04cd9890f7195bbfb688e20c88c72be094181d5c`. Functional QA exceptions authorized; no rotation changes or external distribution; 20 cumulative backlog releases across batches 1 and 2. Historical counts unchanged.
+
+## 2026-12-15 — Primary #14–17 publication reconciliation
+- [Evidence](incidents/2026-12-15-v161-primary-14-17-publication.md): four previously published posts reconciled without republishing; independent 4/4 public HTTP 200 and canonical/headline matches, 8/8 hosted WebP exact watermark patches. Explicit functional exceptions remain open. Exact final archive aa4d77fc4d06d64e1eac6727fe9ba366d80caea4 verified in three repos; primary cursor #18 verified, independent rotations unchanged. Historical classifications unchanged.
