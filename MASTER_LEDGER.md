@@ -4046,3 +4046,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 beats 0–4 editor-directed release
 - [Evidence](incidents/2026-12-15-v161-beats-0-4-editor-directed-release.md): five named posts published and signed-out HTTP 200/canonical/headline verified; exact saved bodies and cover IDs match checkpoint. All ten hosted canonical watermark checks passed previously, 0/14 playback attempts advanced. Editor authorized remaining functional, manual visual and historical similarity limitations. Three final archive readbacks identical blob 677ca1f7f2b1bd5b7106cb502c3bf2535285ec98. Primary cursor #18 unchanged; no external distribution. Historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 three forward lessons released with scoped exceptions
+- [Evidence](incidents/2026-12-15-v161-54667-54700-published-exceptions.md): #54667, #54699, #54700 published with explicit editor authorization for playback, English audio, social interaction and responsive visual QA exceptions. Independent run 49597385566/job 152730951912: 3/3 public HTTP 200, canonicals/headlines and cover/body markup match; 6/6 hosted asset hashes, dimensions and canonical watermark patch comparisons passed. Final archives identical blob 65f5ccd634b81292b439e0e23511af047de27e19. Both forward registries advanced to OSSTC.029; reverse unchanged. Full Super QA not certified; historical classifications unchanged.
