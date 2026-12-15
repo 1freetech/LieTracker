@@ -4012,3 +4012,6 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 primary #9–13 release following interactive retest
 - [Evidence](incidents/2026-12-15-v161-primary-9-13-publication.md): five video fallback links saved. Run 49549515605/job 152559657665: 18/18 unique internal HTTP 200, five valid oEmbed responses; 0/10 actual video advancement, four Reddit HTTP 403. Five posts published on direct editor instruction with disclosed limits, signed-out run 49549920239/job 152561079248 confirmed 5/5 HTTP 200, canonicals/headlines/fallback links. Actual cover rendering, audio, responsive/social interaction remain unverified. Final three archives identical blob 9bb008f405714176e50c7e7fe504914d58577bb1. Cursor #14 verified; no external distribution claimed. Historical totals unchanged; apply LT-0150.
+
+## 2026-12-15 — Primary #15–18 backlog recovery
+- [Evidence](incidents/2026-12-15-v161-primary-15-18-backlog-recovery.md): four candidates recovered; #54571 cover/photo and founder launch embed attached. Run 49553945926: 9/9 hosted assets, six exact canonical watermark matches, 16/16 links, 5/5 oEmbed, 0/3 YouTube advancement. #51238 watermark and rotation reservation unresolved; no publication or cursor change. Three exact draft checkpoints blob 776a34cf1a8c350866f284c15a064b079ca2d375. Historical classifications unchanged.
