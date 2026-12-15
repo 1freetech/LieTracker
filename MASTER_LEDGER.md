@@ -3977,3 +3977,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-14 — v16.1 slot #8 media recovery
 - [Evidence](incidents/2026-12-14-v161-54539-media-recovered.md): storage now 20.9%; cover #54620 and body photo #54621 attached to existing draft #54539. Initial mismatched cover attribution corrected before release. Three identical draft checkpoints verified, blob d7d1bf05294c4725e2918a3a78c9bfca91bb20b3. Hosted pixel/hash/watermark, playback and exact-revision responsive/social QA remain open. Draft held, no publication or rotation advance. Preserve classified historical totals.
+
+
+## 2026-12-14 — v16.1 slot #8 Khazna release
+- [Evidence](incidents/2026-12-14-v161-54539-publication.md): #54539 published on direct editor instruction, independent HTTP 200 and matching canonical/title; two hosted assets byte-exact, 4/4 internal links HTTP 200, isolated fixtures no overflow. Actual playback 0/4 timed out; live responsive and social interactivity unverified. Three exact final archives blob b9710e460c83d49c57cd1acdbbd93b606c6ff7cf; primary cursor advanced to #9 and read back. Published with open defects, not full Super QA. Historical classified totals unchanged.
