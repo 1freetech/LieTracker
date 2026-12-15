@@ -4034,3 +4034,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #14–20 build and Super QA
 - [Evidence](incidents/2026-12-15-v161-primary-14-20-build-superqa.md): seven exact story bodies; #54555 observed published in overlapping run, signed-out HTTP 200 and matching canonical/headline; six held. Corrected watermark crop retest 14/14 exact, 27/27 links HTTP 200, 8/8 oEmbed, 0/16 actual video advancement, two Reddit 403, 14 isolated width fixtures no overflow. Three exact checkpoints blob d3866ec9a121eb6fad508491e070e44f01891b1e. No rotation mutation; historical classifications unchanged.
+
+
+## 2026-12-15 — Primary #15–20 multimedia repair and alternate playback
+- [Evidence](incidents/2026-12-15-v161-primary-15-20-multimedia-retest.md): #14–17 final archives reconciled, cursor already #18. Four missing social embeds added; 6/6 Reddit oEmbed HTTP 200, 0/16 alternate YouTube advancement. Shanghai Electric company-release MP4 2/2 actual advancement; audio language still unverified. Six drafts held; three exact repair archives blob ef33c03b988a37e412fe8de4feca0cd2605d5b2e. No publication or cursor mutation; historical totals unchanged.
