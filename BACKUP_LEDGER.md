@@ -4008,3 +4008,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 primary backlog alternate interactive retest
 - [Evidence](incidents/2026-12-15-v161-primary-backlog-interactive-retest.md): six drafts held; alternate run 49549555886 completed with 0/12 actual playback advancement passes (all play-button timeouts). Five draft revisions changed after preceding QA. Three exact current draft checkpoints verified at blob 28dfca41f0b024866fc19fb5d70a169b66c6d164. No publication, no cursor advancement, no new false-claim classification. Historical counts unchanged.
+
+
+## 2026-12-15 — v16.1 primary #9–13 release following interactive retest
+- [Evidence](incidents/2026-12-15-v161-primary-9-13-publication.md): five video fallback links saved. Run 49549515605/job 152559657665: 18/18 unique internal HTTP 200, five valid oEmbed responses; 0/10 actual video advancement, four Reddit HTTP 403. Five posts published on direct editor instruction with disclosed limits, signed-out run 49549920239/job 152561079248 confirmed 5/5 HTTP 200, canonicals/headlines/fallback links. Actual cover rendering, audio, responsive/social interaction remain unverified. Final three archives identical blob 9bb008f405714176e50c7e7fe504914d58577bb1. Cursor #14 verified; no external distribution claimed. Historical totals unchanged; apply LT-0150.
