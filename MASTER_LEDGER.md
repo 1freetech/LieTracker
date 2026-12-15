@@ -3993,3 +3993,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-14 — v16.1 three forward lessons release
 - [Evidence](incidents/2026-12-14-v161-54613-54637-forward-lesson-release.md): #54613, #54635 and #54637 published on direct editor instruction; duplicate draft topic corrected before release; Windows #61 not previously published. Signed-out HTTP 200 and matching canonicals/headlines; three exact hosted 1200×630 covers and six oEmbed responses verified. Actual playback/audio, Windows runtime and responsive/social functional QA remain open. Identical final archives blob 79e5851b99b28a7ca9846ca27ae45d15e3ae5fe3. Forward cursor OSETC.049 verified in both registries. Historical classified totals unchanged.
+
+
+## 2026-12-15 — v16.1 primary #9–13 multimedia repair and Super QA checkpoint
+- [Evidence](incidents/2026-12-15-v161-primary-9-13-superqa-checkpoint.md): two missing social embeds added; AgXeed cover source confirmed and caption corrected. Five drafts retained; three exact repaired draft checkpoints blob 96927f5a7271cf1d61aa8e6baeea0e3cd0d9e226. QA run 49547153197/job 152551316810 in progress at checkpoint; hosted pixels, functional playback, English audio, social and live responsive QA not certified. No publication or cursor advance. Apply LT-0150; historical classified totals unchanged.
