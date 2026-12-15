@@ -3989,3 +3989,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-14 — v16.1 primary #9–13 draft recovery
 - [Evidence](incidents/2026-12-14-v161-primary-9-13-five-media-recovered.md): five existing original drafts recovered, ten media assignments saved, eight embeds and 20 internal links. Three exact draft checkpoints blob 506bdb79e9f8823e981ada452bed216c8002c512. Hosted hash, playback, responsive and complete preflight outstanding; no publication, primary cursor remains #9. Historical classified totals unchanged.
+
+
+## 2026-12-14 — v16.1 three forward lessons release
+- [Evidence](incidents/2026-12-14-v161-54613-54637-forward-lesson-release.md): #54613, #54635 and #54637 published on direct editor instruction; duplicate draft topic corrected before release; Windows #61 not previously published. Signed-out HTTP 200 and matching canonicals/headlines; three exact hosted 1200×630 covers and six oEmbed responses verified. Actual playback/audio, Windows runtime and responsive/social functional QA remain open. Identical final archives blob 79e5851b99b28a7ca9846ca27ae45d15e3ae5fe3. Forward cursor OSETC.049 verified in both registries. Historical classified totals unchanged.
