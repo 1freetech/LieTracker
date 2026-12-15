@@ -1,0 +1,9 @@
+# Primary #18 — #51238 publication and visual reconciliation
+
+December 15, 2026. Operational checkpoint, not a new false-claim adjudication.
+
+Earlier #14–17 publications and three exact archives confirmed without republishing. The independent PDF ledger (blob bf1daf50c3dc4c54280f1fec19625e8d9953fe47) contains no reservation for #51238. Existing consumer category preserved. Hosted assets 51732, 51733 and 51239 visually inspected from scaled hosted inspection copies; exactly one approved-design neon-green mark on black at lower left observed in each. Prior exact patch comparison was inconclusive because geometry differed; new run 49597444823/job 152731162306 shows template correlations 0.9425, 0.9975 and 0.8540. Exact template-pixel equality not established; no new mark added. Original cover is explicitly described as conceptual, not study photography.
+
+Direct editor instruction 'Post now' followed disclosed functional limits. #51238 transitioned to publish; original presentation fallback retained in italic caption. Signed-out WordPress server and independent run 49597791759/job 152732407864 returned HTTP 200 and matching canonical and headline; three final hosted WebP hashes unchanged from inspection; PDF and video fallback links present. 4/4 earlier internal destinations verified, 100 SmartChart manifest names reviewed, two-panel chart retained. Actual YouTube playback, English audio, native social interaction, PDF scrolling and live responsive testing remain unverified. Exhaustive sitewide visual deduplication and fresh full PDF audit not claimed. Subscriber email and automatic publicize disabled for this release; no external distribution claimed.
+
+Three exact final archives matched blob 506e337bdd9936a040b0244099cf9658d30f9554. Primary ledger advanced to #19 and read back, blob 7dd2287c683ba96f4a09b026da032f25abd2e789; no independent rotation mutation. Preserve historical classifications and counts; apply LT-0150.
