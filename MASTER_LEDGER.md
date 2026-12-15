@@ -4038,3 +4038,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #15–20 multimedia repair and alternate playback
 - [Evidence](incidents/2026-12-15-v161-primary-15-20-multimedia-retest.md): #14–17 final archives reconciled, cursor already #18. Four missing social embeds added; 6/6 Reddit oEmbed HTTP 200, 0/16 alternate YouTube advancement. Shanghai Electric company-release MP4 2/2 actual advancement; audio language still unverified. Six drafts held; three exact repair archives blob ef33c03b988a37e412fe8de4feca0cd2605d5b2e. No publication or cursor mutation; historical totals unchanged.
+
+
+## 2026-12-15 — v16.1 beats 0–4 alternate functional hold
+- [Evidence](incidents/2026-12-15-v161-beats-0-4-alternate-functional-hold.md): all 10 hosted WebP hash and exact watermark patches match, one same-scale near-exact watermark position each; 0/14 player advancement across six saved videos and one alternate candidate. Run 49594254621/job 152719798158; audio, native social and live responsive checks remain unverified. Five drafts held; three exact checkpoints blob a318cf321904634883da26f1a8f2b578d2c3af95; primary cursor #18 unchanged. Historical classifications unchanged.
