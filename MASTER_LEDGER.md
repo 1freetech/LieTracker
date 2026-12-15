@@ -4042,3 +4042,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 beats 0–4 alternate functional hold
 - [Evidence](incidents/2026-12-15-v161-beats-0-4-alternate-functional-hold.md): all 10 hosted WebP hash and exact watermark patches match, one same-scale near-exact watermark position each; 0/14 player advancement across six saved videos and one alternate candidate. Run 49594254621/job 152719798158; audio, native social and live responsive checks remain unverified. Five drafts held; three exact checkpoints blob a318cf321904634883da26f1a8f2b578d2c3af95; primary cursor #18 unchanged. Historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 beats 0–4 editor-directed release
+- [Evidence](incidents/2026-12-15-v161-beats-0-4-editor-directed-release.md): five named posts published and signed-out HTTP 200/canonical/headline verified; exact saved bodies and cover IDs match checkpoint. All ten hosted canonical watermark checks passed previously, 0/14 playback attempts advanced. Editor authorized remaining functional, manual visual and historical similarity limitations. Three final archive readbacks identical blob 677ca1f7f2b1bd5b7106cb502c3bf2535285ec98. Primary cursor #18 unchanged; no external distribution. Historical classifications unchanged.
