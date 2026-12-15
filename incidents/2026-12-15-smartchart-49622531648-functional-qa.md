@@ -1,0 +1,8 @@
+# SmartChart batch functional QA — 2026-12-15
+
+Run: https://github.com/1freetech/Bitcoinversus.tech/actions/runs/49622531648
+Job 152821437047; artifact 16918807452. Workflow succeeded, editorial functional checks did not.
+
+Affected drafts: 53011, 52203, 52424. Nine editorial assets matched expected hashes and canonical watermark regions; all 12 internal-link requests returned HTTP 200. Standalone 390px fixtures reported overflow and lazy donation QR not loaded; 1440px fixtures reported no overflow. Player time, width and frame count remained zero on all three; English audio unverified. Fixture omits full single-post template and cannot establish live responsive failure or pass. Effective bsoj//single includes responsive image/iframe CSS, overflow wrapping and both branded follow rows. Do not alter shared donation QR asset.
+
+Verified saved draft corrections: 53011 clarified 0.75 percentage-point OOD difference without implying order; 52203 added direct source links to social and video captions; 52424 added native responsive 16:9 embed class. Featured media IDs preserved (54259, 55058, 55060). Independent authenticated draft readback checked edits. No functional playback, audio, social interaction or full responsive retest established. No batch exception explicitly granted in this request. Hold publication and final archives until functional gates pass or permitted exceptions explicitly authorized; never waive image GODLAW. Prevent recurrence: use actual theme CSS and full signed-out page for layout QA, scroll lazy assets into view, require advancing video timestamp/frames and audible English verification, distinguish job exit from editorial result.
