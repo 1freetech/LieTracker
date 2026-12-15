@@ -3973,3 +3973,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-14 — Homepage lead rotation signed-request rejection
 - [Evidence](incidents/2026-12-14-homepage-lead-wordpress-signature-error.md): three WordPress write attempts on homepage #45997 rejected with signed-request error despite healthy Jetpack diagnostic. December technology news selection #50804 (20 views), but signed-out HTTP 200 readback retained Egyptian statues lead. No successful homepage modification or false completion claim; cause unestablished. Verify actual signed-out lead before reporting success. Documentation-only operational checkpoint; historical classified totals unchanged.
+
+
+## 2026-12-14 — v16.1 slot #8 media recovery
+- [Evidence](incidents/2026-12-14-v161-54539-media-recovered.md): storage now 20.9%; cover #54620 and body photo #54621 attached to existing draft #54539. Initial mismatched cover attribution corrected before release. Three identical draft checkpoints verified, blob d7d1bf05294c4725e2918a3a78c9bfca91bb20b3. Hosted pixel/hash/watermark, playback and exact-revision responsive/social QA remain open. Draft held, no publication or rotation advance. Preserve classified historical totals.
