@@ -4015,3 +4015,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #15–18 backlog recovery
 - [Evidence](incidents/2026-12-15-v161-primary-15-18-backlog-recovery.md): four candidates recovered; #54571 cover/photo and founder launch embed attached. Run 49553945926: 9/9 hosted assets, six exact canonical watermark matches, 16/16 links, 5/5 oEmbed, 0/3 YouTube advancement. #51238 watermark and rotation reservation unresolved; no publication or cursor change. Three exact draft checkpoints blob 776a34cf1a8c350866f284c15a064b079ca2d375. Historical classifications unchanged.
+
+
+## 2026-12-15 — December backlog batch 1 release
+- [Evidence](incidents/2026-12-15-december-backlog-release-batch-1.md): ten posts published and authenticated readback verified; independent public web retrieval blocked for all ten; three exact source archive readbacks matched blob `aaf8d6f08e25df9e0260b9e2bba476d0d4122f25`. Explicit functional QA exceptions; cover review limitations disclosed; duplicate and QA-only draft excluded. No rotation or external distribution. Remaining backlog not fully reviewed; historical counts unchanged.
