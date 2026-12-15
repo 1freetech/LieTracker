@@ -1,0 +1,8 @@
+# 2026-12-15 — Primary #21–27 v16.1 draft QA hold
+
+- Seven new WordPress drafts: #54922–54928. Targeted topic/cover searches and existing inventory checks; no exhaustive historical similarity certification.
+- Wikimedia rate limit for initial body source recovered with licensed replacement; 7 unique 1200×630 WebP covers and 7 body photos assigned. Hosted QA run 49602500281/job 152749365828: 14/14 HTTP 200, dimensions, exact hashes and canonical watermark patches; 28/28 internal link HTTP 200, 11/11 initial oEmbed HTTP 200. Two Reddit embeds added after endpoint QA. Source contact sheets visually inspected, not full live article render.
+- Playback run 49602838859: 0/7 standard public YouTube embeds demonstrated time advancement; all seven returned HTTP 200 then timed out. English audio, native social interaction, full responsive/live visual checks remain unverified; #54927 lacks separate social embed, #54924 and #54926 use relevant contextual third-party video pending official-company source. No assumption of universal visitor failure.
+- Three exact draft checkpoint readbacks blob 492f368431c12862d377c0e5a08f95ad2b214419 and playback hold blob 10deaae63fed3d733532e82eb76a407629951bba.
+- No publication, no cursor mutation. Canonical editorial/primary-news-rotation.json next #21 verified. Separate older ascending ledger still #19; preserve it, do not conflate registries. No historical classification changes.
+- Preventive rule: keep metadata verification distinct from functional checks, do not silently extend prior scoped exceptions, recover existing IDs rather than recreating drafts.
