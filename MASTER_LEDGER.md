@@ -4077,3 +4077,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 five forward lessons corrected preflight hold
 - [Evidence](incidents/2026-12-15-v161-five-forward-lessons-54987-54992-preflight.md): #54987, #54988, #54990, #54991 and #54992 created; corrected unrelated photo candidate, cooling video and NXP reference. Final run 49618409966: 10/10 hosted media and canonical watermark patches, 20/20 internal and 5/5 external links, 15/15 video metadata passed; 30 player click timeouts and five Reddit 403. Three exact draft checkpoints matched blob 4112c6d456baebf9b5558305eec36e9a780a12c6. No release/cursor advance; historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 five forward lessons published with scoped exceptions
+- [Evidence](incidents/2026-12-15-v161-five-forward-lessons-54987-54992-published.md): #54987, #54988, #54990, #54991 and #54992 published with explicitly authorized playback, English audio, social interaction and responsive visual QA exceptions. Independent run 49619911062/job 152812051026: 5/5 public HTTP 200, matching canonical/headlines and cover/body markup; 10/10 hosted image hashes, dimensions and canonical watermark patches passed. Exact three-repository final archive blob de3e03ceef93e61565a259105a702956b9eab871 verified. Forward registries advanced to OSFEC.026; reverse unchanged. Full Super QA not certified; historical classifications unchanged.
