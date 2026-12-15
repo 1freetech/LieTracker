@@ -3997,3 +3997,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-15 — v16.1 primary #9–13 multimedia repair and Super QA checkpoint
 - [Evidence](incidents/2026-12-15-v161-primary-9-13-superqa-checkpoint.md): two missing social embeds added; AgXeed cover source confirmed and caption corrected. Five drafts retained; three exact repaired draft checkpoints blob 96927f5a7271cf1d61aa8e6baeea0e3cd0d9e226. QA run 49547153197/job 152551316810 in progress at checkpoint; hosted pixels, functional playback, English audio, social and live responsive QA not certified. No publication or cursor advance. Apply LT-0150; historical classified totals unchanged.
+
+
+### Completed independent QA run 49547153197
+Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark patches verified; ten distinct asset hashes; 10/10 isolated fixture widths without horizontal overflow. 12/18 distinct internal destinations HTTP 200 and canonical matched; one of six rate-limited URLs subsequently retrieved through public web, five remain unverified. 0/5 video advancement tests passed (readyState 0); English audio, social interactivity, live responsive layout and exhaustive historical cover similarity unconfirmed. Evidence identical across three repositories at qa/drafts/2026-12-15-v161-primary-9-13-superqa-result.json, blob 9ead6bf537a1772792f47084eae69cd52aa5688e. No publication, no rotation advancement, no new false-claim classification. Apply LT-0150 and distinguish automated test failure from verified defective embed.
