@@ -1,0 +1,7 @@
+# Primary backlog #15–18 — recovery checkpoint
+
+2026-12-15. Operational QA checkpoint; not a false-claim adjudication.
+
+Current primary cursor #14, last verified #54552. #15 candidate #52738 was supplemental random (no sequential cursor); #16 #52967 was supplemental university coverage (no sequential cursor). #17 #54571 now includes the existing founder launch film, original contextual licensed cover #54704 and photograph #54709. Engineering category additions to #52967 and #54571 preserve prior categories. #18 #51238 is consumer-category wearable interface research, conditional pending independent research reservation review. Same-event targeted WordPress queries found no matching published story; confirmed duplicate drafts excluded and #54396 general-energy reservation preserved.
+
+Independent run 49553945926: all four jobs completed; 9/9 hosted assets returned and decoded at expected dimensions; 6/9 exact canonical watermark patches matched (all images of #52738, #52967, #54571); #51238 assets 51732, 51733 and 51239 did not match tested patch geometries, so absence or duplication not asserted. 16/16 internal links HTTP 200 and matching canonical, 5/5 oEmbed HTTP 200; 0/3 YouTube video advancement, X video playback and English audio not verified. Manual final pixel review, live responsive and social interaction remain open. No new publication or independent cursor change; primary #14 preserved. Three exact current draft archives verified, blob 776a34cf1a8c350866f284c15a064b079ca2d375. Apply LT-0150; preserve historical counts.
