@@ -4069,3 +4069,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 five forward lessons published with scoped exceptions
 - [Evidence](incidents/2026-12-15-v161-five-forward-lessons-54867-54874-published.md): #54867, #54869, #54871, #54873 and #54874 published with explicitly authorized playback, English audio, social interaction and responsive visual QA exceptions. Independent run 49601941775/job 152747354062 confirmed 5/5 public HTTP 200, canonical/headline matches and cover/body markup; 10/10 hosted image hashes, dimensions and canonical watermark patches passed. Exact three-repository final archives matched blob 1cc292507219420ce0621df9b28b19faf8871088. Both forward registries advanced to OSDCTC.030; reverse unchanged. Full Super QA not certified; historical classifications unchanged.
+
+
+## 2026-12-15 — Primary #21–27 seven-story draft QA hold
+- [Evidence](incidents/2026-12-15-v161-primary-21-27-playback-hold.md): seven drafts #54922–54928; recovered rate-limited photo, 14/14 hosted WebP dimensions, exact hashes and watermark patches, 28/28 internal link HTTP 200, 11/11 initial oEmbed HTTP 200. Run 49602838859: 0/7 actual player advancement; audio, social, responsive and historical similarity checks open. Exact three-repository draft blob 492f368431c12862d377c0e5a08f95ad2b214419 and playback hold blob 10deaae63fed3d733532e82eb76a407629951bba. No publication or cursor movement; canonical primary #21 preserved. Historical classifications unchanged.
