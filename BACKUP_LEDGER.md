@@ -4057,3 +4057,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #18 publication and visual reconciliation
 - [Evidence](incidents/2026-12-15-v161-primary-18-51238-publication.md): #51238 published on direct editor instruction. Three existing single canonical-design marks visually inspected; no new watermark, exact template-pixel equality unestablished. Public run 49597791759 verified HTTP 200, canonical/headline and three unchanged WebP hashes. Functional limitations retained. Three final archives blob 506e337bdd9936a040b0244099cf9658d30f9554; primary cursor #19 verified. Historical classifications unchanged.
+
+
+## 2026-12-15 — Primary #15–20 six-story editor-directed release
+- [Evidence](incidents/2026-12-15-v161-primary-15-20-six-published.md): six published, 6/6 signed-out HTTP 200/canonical/headline/cover/body markup checks, exact saved bodies and cover IDs verified. Three final archives identical blob `86c243ba8d93cd724aefe94f563e52755b1249ce`. Four supplemental, primary #19–20 advanced to #21; prior #54555 not republished. Functional and manual visual QA limitations retained; no external distribution. Historical classifications unchanged.
