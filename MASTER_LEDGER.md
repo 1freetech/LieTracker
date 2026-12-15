@@ -4089,3 +4089,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 Top 7 multimedia recovery and functional QA hold
 - [Evidence](incidents/2026-12-15-v161-top7-55076-55078-multimedia-recovery.md): #55076–55078 recovered; 5/5 previously hosted image hashes and watermark patches verified; recovered #55124 from licensed existing source after another 429, all six prepared images visually inspected. Native 3/3 video and 3/3 social markup, canonical footer 3/3, 13 internal links, 100 SmartChart format definitions assessed. Three exact draft checkpoint copies identical blob b5d78cae12f313913088372ff4d236e0f3e9b2d7. Functional run 49629128058/job 152845043081 still running at checkpoint; no full QA, publication, final archive or cursor advance claimed. Historical classifications unchanged.
+
+
+## 2026-12-15 — Top 7 completed functional preflight
+- Run 49629128058/job 152845043081: six hosted WebPs verified, 12/12 unique internal URLs HTTP 200, 0/6 actual player advancement, no overflow in fixtures; social interaction, English audio and full responsive article QA remain unverified. Exact draft hold blob cb2b9e629f42ce5ee033bcadbde37c759a7686e4 synchronized in all three repositories. No publication or rotation advancement; see recovery evidence above.
