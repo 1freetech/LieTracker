@@ -4054,3 +4054,6 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #15–20 distribution repair and exact draft hold
 - [Evidence](incidents/2026-12-15-v161-primary-15-20-distribution-repair-checkpoint.md): corrected adjacent media blocks in #54702 and #54706; exact saved readback, six held. #54555 live body and metadata match all three prior final archives. Prior playback 0/16; audio, interaction, full visual and responsive QA not certified. Three exact draft checkpoints blob `adcc0615bf526d7448a962c054b4f451daa4e7f0`; cursor #18 preserved. Historical classifications unchanged.
+
+## 2026-12-15 — Primary #18 publication and visual reconciliation
+- [Evidence](incidents/2026-12-15-v161-primary-18-51238-publication.md): #51238 published on direct editor instruction. Three existing single canonical-design marks visually inspected; no new watermark, exact template-pixel equality unestablished. Public run 49597791759 verified HTTP 200, canonical/headline and three unchanged WebP hashes. Functional limitations retained. Three final archives blob 506e337bdd9936a040b0244099cf9658d30f9554; primary cursor #19 verified. Historical classifications unchanged.
