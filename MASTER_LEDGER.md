@@ -4061,3 +4061,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #15–20 six-story editor-directed release
 - [Evidence](incidents/2026-12-15-v161-primary-15-20-six-published.md): six published, 6/6 signed-out HTTP 200/canonical/headline/cover/body markup checks, exact saved bodies and cover IDs verified. Three final archives identical blob `86c243ba8d93cd724aefe94f563e52755b1249ce`. Four supplemental, primary #19–20 advanced to #21; prior #54555 not republished. Functional and manual visual QA limitations retained; no external distribution. Historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 five forward lessons preflight hold
+- [Evidence](incidents/2026-12-15-v161-five-forward-lessons-54867-54874-preflight.md): #54867, #54869, #54871, #54873, #54874 created; corrected OSSEC.027 numbering. Run 49601110272: 10/10 distinct hosted media hashes and watermark patches passed, 20/20 internal links verified across two methods, 14/14 YouTube oEmbed responses, native playback 2/2, 28 YouTube click timeouts and five Reddit HTTP 403. Three exact draft checkpoints matched blob 307eb4910bfba8e2b43d33febd0732af163439b0. No release/cursor advancement; historical classifications unchanged.
