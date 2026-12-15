@@ -4085,3 +4085,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 technical Top 7 preflight hold
 - [Evidence](incidents/2026-12-15-v161-top7-55076-55078-preflight-hold.md): #55076–55078 drafts saved; 21/21 countdown positions and 12 internal link occurrences. Run 49627320648 produced three visually inspected canonical outputs; 3/6 media uploaded, three Wikimedia 429 failures; bounded retry 49627688317 not certified. Exact draft checkpoint in three repositories matched blob 8cfa07e5ba73220a426d636e531adc7afe471f77. Publication and full Super QA held; no cursor change. Historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 Top 7 multimedia recovery and functional QA hold
+- [Evidence](incidents/2026-12-15-v161-top7-55076-55078-multimedia-recovery.md): #55076–55078 recovered; 5/5 previously hosted image hashes and watermark patches verified; recovered #55124 from licensed existing source after another 429, all six prepared images visually inspected. Native 3/3 video and 3/3 social markup, canonical footer 3/3, 13 internal links, 100 SmartChart format definitions assessed. Three exact draft checkpoint copies identical blob b5d78cae12f313913088372ff4d236e0f3e9b2d7. Functional run 49629128058/job 152845043081 still running at checkpoint; no full QA, publication, final archive or cursor advance claimed. Historical classifications unchanged.
