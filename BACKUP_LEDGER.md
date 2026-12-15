@@ -4005,3 +4005,6 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 primary #9–14 backlog retest
 - [Evidence](incidents/2026-12-15-v161-primary-09-14-backlog-functional-retest.md): Painesville #54555 recovered cover #54683, photograph #54684 and official Tesla contextual video. Six drafts: independent run 49547461010 verified 12/12 hosted asset hashes, 24/24 canonical internal links, 11/11 oEmbed responses; 0/12 player advancement attempts passed. Full functional QA remains open; #15–18 eligibility not established. Three exact draft archives blob dbe4347f0d1d6ef13752361e9d82367f0055cf45. No new publication or cursor movement; primary remains #9. Operational checkpoint only; historical classified totals unchanged.
+
+## 2026-12-15 — v16.1 primary backlog alternate interactive retest
+- [Evidence](incidents/2026-12-15-v161-primary-backlog-interactive-retest.md): six drafts held; alternate run 49549555886 completed with 0/12 actual playback advancement passes (all play-button timeouts). Five draft revisions changed after preceding QA. Three exact current draft checkpoints verified at blob 28dfca41f0b024866fc19fb5d70a169b66c6d164. No publication, no cursor advancement, no new false-claim classification. Historical counts unchanged.
