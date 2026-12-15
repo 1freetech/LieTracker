@@ -4073,3 +4073,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Primary #21–27 seven-story draft QA hold
 - [Evidence](incidents/2026-12-15-v161-primary-21-27-playback-hold.md): seven drafts #54922–54928; recovered rate-limited photo, 14/14 hosted WebP dimensions, exact hashes and watermark patches, 28/28 internal link HTTP 200, 11/11 initial oEmbed HTTP 200. Run 49602838859: 0/7 actual player advancement; audio, social, responsive and historical similarity checks open. Exact three-repository draft blob 492f368431c12862d377c0e5a08f95ad2b214419 and playback hold blob 10deaae63fed3d733532e82eb76a407629951bba. No publication or cursor movement; canonical primary #21 preserved. Historical classifications unchanged.
+
+
+## 2026-12-15 — v16.1 five forward lessons corrected preflight hold
+- [Evidence](incidents/2026-12-15-v161-five-forward-lessons-54987-54992-preflight.md): #54987, #54988, #54990, #54991 and #54992 created; corrected unrelated photo candidate, cooling video and NXP reference. Final run 49618409966: 10/10 hosted media and canonical watermark patches, 20/20 internal and 5/5 external links, 15/15 video metadata passed; 30 player click timeouts and five Reddit 403. Three exact draft checkpoints matched blob 4112c6d456baebf9b5558305eec36e9a780a12c6. No release/cursor advance; historical classifications unchanged.
