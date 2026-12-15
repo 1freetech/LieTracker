@@ -1,0 +1,3 @@
+# 54824 / 54825 — embed rendering regression
+
+Public QA run 49600355918 / job 152741641744: public HTTP 200 and chart hashes passed, but Ray Lewis and Travis Hunter X blocks did not produce tweet frames at either 390 or 1440 px. Four Reddit post frames loaded without detectable video players; actual playback unconfirmed. Only Tampa Bay Pro Football Hall of Fame X clip advanced its playback clock at both widths. Prior saved markup did not establish functional video. User reported embed defects and requested repair. Prevention: canonical twitter.com status URLs, native provider markup, per-subject playback checks, no YouTube. Record retest separately; no full QA claim.
