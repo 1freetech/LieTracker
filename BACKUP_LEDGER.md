@@ -3981,3 +3981,7 @@ Run 49234934844/job 151467426385 completed: all five YouTube frames loaded at de
 
 ## 2026-12-14 — v16.1 slot #8 Khazna release
 - [Evidence](incidents/2026-12-14-v161-54539-publication.md): #54539 published on direct editor instruction, independent HTTP 200 and matching canonical/title; two hosted assets byte-exact, 4/4 internal links HTTP 200, isolated fixtures no overflow. Actual playback 0/4 timed out; live responsive and social interactivity unverified. Three exact final archives blob b9710e460c83d49c57cd1acdbbd93b606c6ff7cf; primary cursor advanced to #9 and read back. Published with open defects, not full Super QA. Historical classified totals unchanged.
+
+
+## 2026-12-14 — v16.1 Brok technical follow-up
+- [Evidence](incidents/2026-12-14-v161-54625-brok-technical-followup.md): #54625 published on direct editor instruction; signed-out HTTP 200 and canonical/title match; distinct licensed 1200×630 WebP cover after rejecting previously used source. Three identical final archives blob 8c49c9592f0b03e3108bcd2a2eac0688d9c2a2e6. Playback, hosted hash and full responsive checks outstanding; model execution not independently reproduced. Supplemental release; primary cursor remains #9. Historical classified totals unchanged.
