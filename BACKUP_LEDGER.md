@@ -4030,3 +4030,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 three lessons body-photo recovery and interactive hold
 - [Evidence](incidents/2026-12-15-v161-54667-54700-body-recovery-interactive-hold.md): #54667, #54699 and #54700 recovered three body photographs, attached media 54787–54789; all six hosted asset hashes and canonical watermark patches verified, 12/12 internal links HTTP 200 and 9/9 oEmbed responses. Alternate player run 49555327479 returned 18/18 click timeouts, no advancement; audio and social interaction uncertified. Exact current draft checkpoints blob c14b1f571c31a4d50ed05d72e17ea76acb3f2535. No release or cursor movement. Historical classified totals unchanged.
+
+
+## 2026-12-15 — Primary #14–20 build and Super QA
+- [Evidence](incidents/2026-12-15-v161-primary-14-20-build-superqa.md): seven exact story bodies; #54555 observed published in overlapping run, signed-out HTTP 200 and matching canonical/headline; six held. Corrected watermark crop retest 14/14 exact, 27/27 links HTTP 200, 8/8 oEmbed, 0/16 actual video advancement, two Reddit 403, 14 isolated width fixtures no overflow. Three exact checkpoints blob d3866ec9a121eb6fad508491e070e44f01891b1e. No rotation mutation; historical classifications unchanged.
