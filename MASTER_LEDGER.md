@@ -4097,3 +4097,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — v16.1 technical Top 7 release with scoped exceptions
 - [Evidence](incidents/2026-12-15-v161-top7-55076-55078-published.md): #55076–55078 published, exact approved bodies and cover IDs retained. Independent signed-out run 49682850825/job 153036451789 confirmed 3/3 HTTP 200, canonical/headline, 21/21 descending ranks, cover/body photo, video/social markup and QR footer; six hosted WebP hashes and canonical watermark patches matched. Three final archives verified identical blob dac2e0e6f895aada7f3fc150ae6c359c6f87f2ff. Explicit functional and historical similarity exceptions retained; full Super QA not certified. No unrelated cursor advancement. Historical classifications unchanged.
+
+
+## 2026-12-15 — Seven technical Top 7 drafts
+- [Evidence](incidents/2026-12-15-v161-top7-55206-55212-preflight.md): #55206–55212 built, 49 descending entries, 29 internal article link occurrences, seven covers and seven distinct body photographs attached, video/social markup and canonical footer 7/7. Initial image source failures recovered via runs 49683566227 and 49683853754. Three draft checkpoint copies identical blob ab08f1cfe5fd003a2a65caaffa9750f2f2f3ec80. Independent functional preflight run 49684648546/job 153042697189 started; not certified at checkpoint. No publication or cursor movement. Historical classifications unchanged.
