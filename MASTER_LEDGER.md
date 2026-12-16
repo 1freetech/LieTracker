@@ -4093,3 +4093,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Top 7 completed functional preflight
 - Run 49629128058/job 152845043081: six hosted WebPs verified, 12/12 unique internal URLs HTTP 200, 0/6 actual player advancement, no overflow in fixtures; social interaction, English audio and full responsive article QA remain unverified. Exact draft hold blob cb2b9e629f42ce5ee033bcadbde37c759a7686e4 synchronized in all three repositories. No publication or rotation advancement; see recovery evidence above.
+
+
+## 2026-12-15 — v16.1 technical Top 7 release with scoped exceptions
+- [Evidence](incidents/2026-12-15-v161-top7-55076-55078-published.md): #55076–55078 published, exact approved bodies and cover IDs retained. Independent signed-out run 49682850825/job 153036451789 confirmed 3/3 HTTP 200, canonical/headline, 21/21 descending ranks, cover/body photo, video/social markup and QR footer; six hosted WebP hashes and canonical watermark patches matched. Three final archives verified identical blob dac2e0e6f895aada7f3fc150ae6c359c6f87f2ff. Explicit functional and historical similarity exceptions retained; full Super QA not certified. No unrelated cursor advancement. Historical classifications unchanged.
