@@ -4101,3 +4101,7 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 
 ## 2026-12-15 — Seven technical Top 7 drafts
 - [Evidence](incidents/2026-12-15-v161-top7-55206-55212-preflight.md): #55206–55212 built, 49 descending entries, 29 internal article link occurrences, seven covers and seven distinct body photographs attached, video/social markup and canonical footer 7/7. Initial image source failures recovered via runs 49683566227 and 49683853754. Three draft checkpoint copies identical blob ab08f1cfe5fd003a2a65caaffa9750f2f2f3ec80. Independent functional preflight run 49684648546/job 153042697189 started; not certified at checkpoint. No publication or cursor movement. Historical classifications unchanged.
+
+
+## 2026-12-15 — Seven-story Top 7 functional preflight completed
+- Run 49684648546/job 153042697189: 14/14 hosted images matched; 27/29 internal links HTTP 200, two rate limited; one external source HTTP 403; 7/7 video metadata; 0/14 playback advancement; five mobile fixture overflows. Three identical functional hold archives blob 8b2f1bb468bc18a8232f9a836037dcc70ada5b2a. Draft hold retained; no publication or cursor movement.
