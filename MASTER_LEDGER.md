@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 235 |
+| All recorded entries | 236 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 30 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 131 |
+| Other technical/editorial defects | 132 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 235 |
+| Records retained as closed prevention references | 236 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4120,3 +4120,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Review SmartChart formats and select by analytical purpose; avoid unjustified repetition and verify rendered legibility.
 - **Evidence:** [Incident record](incidents/2026-12-16-LT-0233-smartchart-diversity.md).
 - **Status:** Closed prevention reference; not a separate confirmed false claim.
+
+
+## LT-0234 — Latest ten published stories: featured-cover release defects
+- **Date:** 2026-12-16 Pacific.
+- **Finding:** Confirmed editorial batch defect: posts #56897, #56896, #56895, #56480, #56888, #56886, #56885, #56866 and #56865 had featured_media=0; #56859 had JPEG media #56858 at 1376×768, described as editorial illustration. Ten affected; no separate confirmed false claim established.
+- **Prevention:** Enforce approved current cover style, exact 1200×630 WebP, unique assignment, canonical single watermark, authentic sports photography and independent hosted pixel/render checks before release; distinguish metadata from visual QA.
+- **Evidence:** [Incident record](incidents/2026-12-16-LT-0234-latest-ten-cover-defects.md).
+- **Status:** Closed prevention reference; no cover repair claimed at checkpoint.
