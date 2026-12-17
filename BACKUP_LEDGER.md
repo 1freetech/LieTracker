@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 234 |
+| All recorded entries | 235 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 30 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 130 |
+| Other technical/editorial defects | 131 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 234 |
+| Records retained as closed prevention references | 235 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4112,3 +4112,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Discover and test available tools before claiming unavailability; report specific failures and incomplete gates separately.
 - **Evidence:** [Incident record](incidents/2026-12-15-LT-0232-incorrect-connector-availability.md).
 - **Status:** Closed prevention reference.
+
+## LT-0233 — SmartChart diversity failure
+- **Date:** 2026-12-16.
+- **Finding:** Confirmed editorial defect in WordPress #56823; three vertical column charts repeated instead of selecting appropriate distinct visual encodings. User requested correction.
+- **Correction:** Time-scaled line (#56824), horizontal bars (#56825), doughnut (#56827); WordPress readback verified replacements and preservation of three videos. Browser visual QA outstanding.
+- **Prevention:** Review SmartChart formats and select by analytical purpose; avoid unjustified repetition and verify rendered legibility.
+- **Evidence:** [Incident record](incidents/2026-12-16-LT-0233-smartchart-diversity.md).
+- **Status:** Closed prevention reference; not a separate confirmed false claim.
