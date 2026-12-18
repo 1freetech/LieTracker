@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 237 |
+| All recorded entries | 238 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 30 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 133 |
+| Other technical/editorial defects | 134 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 237 |
+| Records retained as closed prevention references | 238 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4134,4 +4134,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Finding:** Confirmed execution/editorial defect: repeated authorized publication requests ended without a publish call; full prompt, rotation and QA incomplete. Capability checkmarks preceded tested write authorization; nonpublication explicitly disclosed. No false publication claim established.
 - **Prevention:** Retrieve full governing prompt and live cursor, execute authorized workflow through release gates, verify publication, distinguish available tools from tested permissions, and report specific blockers.
 - **Evidence:** [Incident record](incidents/2026-12-17-LT-0235-publication-execution-failure.md).
+- **Status:** Closed prevention reference.
+
+## LT-0236 — Homepage light-mode tab verification gap
+- **Date:** 2026-12-17 Pacific.
+- **Finding:** Confirmed verification gap: initial report relied on one matching homepage tab; the owner requested homepage-specific follow-up. Fresh signed-out desktop readback verified all 21 rectangular topic tabs neon green on black, expanded group included, with keyboard focus spot-checked. No separate current desktop color defect or false completion claim established; phone rendering not certified.
+- **Prevention:** Verify all top-level and overflow tabs in the applicable theme, interaction states and tested viewport before reporting completion.
+- **Evidence:** [Incident record](incidents/2026-12-17-LT-0236-homepage-light-mode-tab-qa.md).
 - **Status:** Closed prevention reference.
