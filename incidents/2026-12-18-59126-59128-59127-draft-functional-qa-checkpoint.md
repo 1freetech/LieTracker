@@ -1,0 +1,3 @@
+# Draft functional QA checkpoint — December 18, 2026
+
+Drafts #59126 (Sports), #59128 (Culture), #59127 (Gaming). Not a false-claim classification. All six hosted WebP assets match locally decoded and inspected originals, each bearing one canonical watermark; exact Gutenberg readback matched. Signed-out preview of #59126 returned HTTP 404, which blocked prepublication desktop/mobile rendering and embedded-media playback/interaction checks. Full historical visual similarity screening remains outstanding. Scoped authorization requested. No publication or final archival claimed; no rotation cursor changed. Draft QA checkpoint in BitcoinVersus.tech repository: editorial/drafts/2026-12-18-59126-59128-59127-sports-culture-gaming-qa.json.
