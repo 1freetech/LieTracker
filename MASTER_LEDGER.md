@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 238 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 30 |
+| All recorded entries | 239 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 134 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 238 |
+| Records retained as closed prevention references | 239 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4142,3 +4142,10 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Verify all top-level and overflow tabs in the applicable theme, interaction states and tested viewport before reporting completion.
 - **Evidence:** [Incident record](incidents/2026-12-17-LT-0236-homepage-light-mode-tab-qa.md).
 - **Status:** Closed prevention reference.
+
+## LT-0237 — Homepage tab labels stayed black in light mode
+- **Date:** 2026-12-17 Pacific.
+- **Finding:** Confirmed mismatch, superseding LT-0236’s desktop conclusion: the 11 top tabs had green link elements but their actual text spans rendered black. The expanded group was already correct.
+- **Repair and prevention:** Made homepage light-mode label spans inherit the tab color. Verified all 21 actual text labels on the public desktop homepage, not just the links around them. Verify nested text separately going forward.
+- **Evidence:** [Incident record](incidents/2026-12-17-LT-0237-homepage-tab-label-color.md).
+- **Status:** Confirmed and repaired. Phone rendering not certified.
