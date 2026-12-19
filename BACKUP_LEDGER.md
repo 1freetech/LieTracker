@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 239 |
+| All recorded entries | 240 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 134 |
+| Other technical/editorial defects | 135 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 1 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 239 |
+| Records retained as closed prevention references | 240 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4149,3 +4149,10 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Repair and prevention:** Made homepage light-mode label spans inherit the tab color. Verified all 21 actual text labels on the public desktop homepage, not just the links around them. Verify nested text separately going forward.
 - **Evidence:** [Incident record](incidents/2026-12-17-LT-0237-homepage-tab-label-color.md).
 - **Status:** Confirmed and repaired. Phone rendering not certified.
+
+## LT-0238 — Rolling PEI relative-price line regression
+- **Date:** 2026-12-18 Pacific.
+- **Finding:** Confirmed chart regression: removing the fixed-cohort physical-price baseline also removed the green R-PEI progression line, leaving only a current endpoint marker. User explicitly identified the omission and designated it a lie. No separate false calculation or deceptive intent established.
+- **Prevention:** Preserve the relative-price line as an acceptance criterion; independently calculate each historical rolling estimate using its own complete 48-month interval and comparable verified technical inputs. Explicitly disclose missing observations and obtain agreement before substituting a lone marker; never invent or use fixed-cohort estimates as rolling points. Inspect the rendered plot against the requested series.
+- **Evidence:** [Incident record](incidents/2026-12-18-LT-0238-rpei-relative-line-regression.md).
+- **Status:** Closed prevention reference; no repair claimed.
