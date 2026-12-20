@@ -6,17 +6,17 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 240 |
+| All recorded entries | 241 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 135 |
+| Other technical/editorial defects | 136 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 1 |
+| Independently verified external repairs | 2 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 240 |
+| Records retained as closed prevention references | 241 |
 
-Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. One chart insertion has been independently verified through WordPress readback; browser visual QA remains incomplete. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
+Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
 ## Source audit files
 
@@ -4156,3 +4156,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Preserve the relative-price line as an acceptance criterion; independently calculate each historical rolling estimate using its own complete 48-month interval and comparable verified technical inputs. Explicitly disclose missing observations and obtain agreement before substituting a lone marker; never invent or use fixed-cohort estimates as rolling points. Inspect the rendered plot against the requested series.
 - **Evidence:** [Incident record](incidents/2026-12-18-LT-0238-rpei-relative-line-regression.md).
 - **Status:** Closed prevention reference; no repair claimed.
+
+## LT-0239 — Omitted Civilizational Acceptance chart in PEI Part V (#61362)
+- **Date:** 2026-12-20 Pacific.
+- **Finding:** Confirmed editorial omission: the published Part V discussed the original lag-awareness model but omitted the approved chart from Part II. Owner explicitly identified the omission and requested correction; no separate false claim or intent established.
+- **Correction:** Original WordPress media #61354 inserted immediately after the equation; one image occurrence, unchanged original 2400 × 1500 hosted bytes and watermark, four-sentence italic contextual caption, all prior blocks preserved. WordPress readback, public HTTP 200, original image byte match and desktop browser rendering verified.
+- **Prevention:** Retrieve and embed integral approved reference charts at the relevant narrative point; verify exact source, placement, one watermark and public rendering before reporting completion.
+- **Evidence:** [Incident record](incidents/2026-12-20-LT-0239-pei-awareness-lag-chart-omission-61362.md).
+- **Status:** Repaired and independently verified; closed prevention reference.
