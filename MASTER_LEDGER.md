@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 241 |
+| All recorded entries | 242 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 136 |
+| Other technical/editorial defects | 137 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 2 |
+| Independently verified external repairs | 3 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 241 |
+| Records retained as closed prevention references | 242 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4163,4 +4163,13 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Correction:** Original WordPress media #61354 inserted immediately after the equation; one image occurrence, unchanged original 2400 × 1500 hosted bytes and watermark, four-sentence italic contextual caption, all prior blocks preserved. WordPress readback, public HTTP 200, original image byte match and desktop browser rendering verified.
 - **Prevention:** Retrieve and embed integral approved reference charts at the relevant narrative point; verify exact source, placement, one watermark and public rendering before reporting completion.
 - **Evidence:** [Incident record](incidents/2026-12-20-LT-0239-pei-awareness-lag-chart-omission-61362.md).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+
+## LT-0240 — Homepage watermark obscured by duplicate CSS overlay
+- **Date:** 2026-12-24 Pacific.
+- **Finding:** Confirmed technical presentation defect: old global styles #1032 rendered an opaque black overlay on already watermarked listing covers; homepage 16:9 object-fit cropping also risked clipping marks. User identified the listing-only discrepancy. No distinct false completion claim or intent established.
+- **Correction:** Removed legacy pseudo-element overlay; fixed 16 homepage query blocks to 40/21 contain. Verified 44 derivatives/39 original covers; missing NASA cover #20000 watermark repaired via #62190. Browser computed all 43 dynamic figures have no duplicate pseudo-element and visible green marks restored in desktop screenshot. Phone viewport not certified.
+- **Prevention:** Check original asset and actual displayed thumbnail, including computed pseudo-elements, before asserting complete watermark QA. Never overlay a second mark onto already branded covers.
+- **Evidence:** [Incident record](incidents/2026-12-24-LT-0240-homepage-watermark-overlay.md); [verified public QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial-qa/2026-12-24-homepage-watermark-overlay-fix.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
