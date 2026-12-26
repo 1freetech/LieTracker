@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 243 |
+| All recorded entries | 244 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 138 |
+| Other technical/editorial defects | 139 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 4 |
+| Independently verified external repairs | 5 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 243 |
+| Records retained as closed prevention references | 244 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4180,4 +4180,12 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Correction:** Retained the rank-seven lollipop; replaced the other six with vertical columns, donut, bubble, waterfall, waffle and treemap, data verified and exact hosted original bytes matched; seven live desktop charts loaded. Canonical watermark verified. Prior revision, cover, embed blocks, subscriber OFF and exact three archive revision preserved; phone viewport not retested.
 - **Prevention:** Inventory individual format IDs and enforce distinct best-fit visual encodings before ranked publication; verify rendered pixels and distinguish unique media from unique chart formats.
 - **Evidence:** [Incident record](incidents/2026-12-25-LT-0241-mlb-prospect-chart-diversity-61125.md); [three-repository revision](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-25-draft-release-61125-mlb-college-prospects-chart-format-revision.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0242 — Coinbase post initially embedded externally disabled video
+- **Date:** 2026-12-26 Pacific.
+- **Finding:** Confirmed editorial QA defect in WordPress #62790: the native iframe for official tutorial YHPnUWLAXt8 rendered, but the signed-out public player explicitly stated the owner had disabled playback on other websites. No completion or playback claim established for the initial video.
+- **Correction:** Replaced it with official Coinbase system-update video EUda-Wst_CQ and revised caption/link. Public desktop player displayed exact title and Play control; distribution queued only after correction. Exact three archives verified, subscribers off.
+- **Prevention:** Where preview is available, verify embed eligibility even when source and markup are valid; explicitly check reader-visible player UI after publication and repair confirmed owner-disabled embeds before distribution. Manual playback remains suspended.
+- **Evidence:** [Incident](incidents/2026-12-26-LT-0242-coinbase-video-embed-disabled-62790.md); [exact archived report](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-26-coinbase-deposit-processing-bug-62790.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
