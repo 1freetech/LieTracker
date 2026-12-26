@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 242 |
+| All recorded entries | 243 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 137 |
+| Other technical/editorial defects | 138 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 3 |
+| Independently verified external repairs | 4 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 242 |
+| Records retained as closed prevention references | 243 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4172,4 +4172,12 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Correction:** Removed legacy pseudo-element overlay; fixed 16 homepage query blocks to 40/21 contain. Verified 44 derivatives/39 original covers; missing NASA cover #20000 watermark repaired via #62190. Browser computed all 43 dynamic figures have no duplicate pseudo-element and visible green marks restored in desktop screenshot. Phone viewport not certified.
 - **Prevention:** Check original asset and actual displayed thumbnail, including computed pseudo-elements, before asserting complete watermark QA. Never overlay a second mark onto already branded covers.
 - **Evidence:** [Incident record](incidents/2026-12-24-LT-0240-homepage-watermark-overlay.md); [verified public QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial-qa/2026-12-24-homepage-watermark-overlay-fix.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0241 — MLB college prospect board duplicated SmartChart formats
+- **Date:** 2026-12-25 Pacific.
+- **Finding:** Confirmed editorial QA defect in published WordPress #61125: seven distinct player charts all reused the vertical-lollipop format, despite ranked-entry format diversity requirement. The initial report identified seven player charts, not seven distinct format IDs; no separate confirmed false publication claim or deceptive intent established.
+- **Correction:** Retained the rank-seven lollipop; replaced the other six with vertical columns, donut, bubble, waterfall, waffle and treemap, data verified and exact hosted original bytes matched; seven live desktop charts loaded. Canonical watermark verified. Prior revision, cover, embed blocks, subscriber OFF and exact three archive revision preserved; phone viewport not retested.
+- **Prevention:** Inventory individual format IDs and enforce distinct best-fit visual encodings before ranked publication; verify rendered pixels and distinguish unique media from unique chart formats.
+- **Evidence:** [Incident record](incidents/2026-12-25-LT-0241-mlb-prospect-chart-diversity-61125.md); [three-repository revision](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-25-draft-release-61125-mlb-college-prospects-chart-format-revision.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
