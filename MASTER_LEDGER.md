@@ -4197,3 +4197,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention** Match each formula to an image before and after a rewrite. Check the actual public rendering, notation, captions and full-size links.
 - **Evidence** [Revision history and poster inventory](incidents/2026-12-27-LT-0243-pei-equation-posters-35953.md) · [Published article](https://bitcoinversus.tech/2026/11/26/power-efficiency-theory-equation-v-foundational-equations/)
 - **Status** Corrected and independently verified on desktop. Closed prevention reference.
+
+## LT-0244 — OSRust.024 misstated the assertion count
+- **Date:** 2026-12-27 Pacific.
+- **Finding:** Confirmed factual reporting error in WordPress #63238 and initial 3PM completion update: seven assertions were stated, but source contains eight assertions and seven stdout lines. All eight did execute successfully with Rust 1.101.0; the two counts were conflated, not invented execution.
+- **Correction:** The published sentence now states all eight assertions and the displayed seven-line output were verified. WordPress exact edit readback and independent signed-out HTML verified the corrected wording, absence of obsolete wording, and exact compiled code. Original and corrected exact source preserved in all three repositories; revised shared QA records eight checks. No repeat share; subscriber OFF.
+- **Prevention:** Independently count executed assertions and output lines, and compare saved prose and user-facing report against those counts prior to release.
+- **Evidence:** [Incident record](incidents/2026-12-27-LT-0244-osrust-024-assertion-count-63238.md) · [Corrected published lesson](https://bitcoinversus.tech/2026/12/27/osrust-024-result-and-then-chain-fallible-operations/) · [Corrected verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-27-forward-osrust-024-63238.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
