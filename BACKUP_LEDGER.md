@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 244 |
+| All recorded entries | 245 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 139 |
+| Other technical/editorial defects | 140 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 5 |
+| Independently verified external repairs | 6 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 244 |
+| Records retained as closed prevention references | 245 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4189,3 +4189,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Where preview is available, verify embed eligibility even when source and markup are valid; explicitly check reader-visible player UI after publication and repair confirmed owner-disabled embeds before distribution. Manual playback remains suspended.
 - **Evidence:** [Incident](incidents/2026-12-26-LT-0242-coinbase-video-embed-disabled-62790.md); [exact archived report](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-26-coinbase-deposit-processing-bug-62790.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0243 — Foundational Equations lost its equation posters
+- **Date** December 27, 2026 Pacific.
+- **Finding** Confirmed editorial presentation defect on WordPress #35953. Revision 38135 contained eleven equation images. Revision 38364 retained one, and revision 55348 used typed HTML figures in all eight sections. No separate false claim or intent established.
+- **Correction** Revision 63235 replaced the eight text figures with linked WebP posters for all sixteen expressions and restated two four-year settings in prose. The public desktop article displayed all eight images and each full-size link worked. The artwork passed a local phone-width review. The live mobile screenshot was rate-limited.
+- **Prevention** Match each formula to an image before and after a rewrite. Check the actual public rendering, notation, captions and full-size links.
+- **Evidence** [Revision history and poster inventory](incidents/2026-12-27-LT-0243-pei-equation-posters-35953.md) · [Published article](https://bitcoinversus.tech/2026/11/26/power-efficiency-theory-equation-v-foundational-equations/)
+- **Status** Corrected and independently verified on desktop. Closed prevention reference.
