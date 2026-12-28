@@ -4213,3 +4213,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Resolve current taxonomy IDs by verified name, reserve Tech Docs for education and instructional documentation, independently verify both chronological news and category placement after publication.
 - **Evidence:** [Incident record](incidents/2026-12-28-LT-0245-italy-news-techdocs-taxonomy-63423.md) · [Verified metadata-only revision](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-italy-63423-taxonomy-repair.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0246 — Stale reverse lesson registry listed already-published codes
+- **Date:** 2026-12-28 Pacific.
+- **Finding:** Confirmed preflight registry mismatch: OSFTC.032 already published #60593 (exact prior archive blob `7434a866375bcb712b877afbcfe826453efbb77a` all three), and OSFOEC.028 already published #60594 (blob `9a0098ee8a167efab2a886cdf1e747df95979412` all three). No duplicate publication, false completion claim, or cause established.
+- **Correction:** Verified and released next unique OSFTC.033 #63537; exact three-repository source blob `d0c07fbcac5c8abcd53990331e95ac43a006f6a2`. TechCert/OpenCert reverse registry readbacks now OSFOEC.029, firmware technician next .034, forward OSJavaScript.021 unchanged. No additional WordPress/rotation edits for this incident.
+- **Prevention:** Preflight exact course code/title across public posts, drafts, and all three canonical archives/curricula; reconcile both directional registries to actual last verified publication before selecting a lesson. Record confirmed already-published codes and advance to the next distinct eligible lesson in the same track, never republish/reset. Read back both registries only after independently verified public and archive completion.
+- **Evidence:** [Incident record](incidents/2026-12-28-LT-0246-stale-reverse-lesson-registry.md) · [Verified reconciliation QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-reverse-osftc-033-63537.json).
+- **Status:** Corrected and independently verified; closed prevention reference.
