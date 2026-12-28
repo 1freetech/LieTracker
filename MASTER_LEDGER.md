@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 245 |
+| All recorded entries | 246 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 31 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 140 |
+| Other technical/editorial defects | 141 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 6 |
+| Independently verified external repairs | 7 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 245 |
+| Records retained as closed prevention references | 246 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4204,4 +4204,12 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Correction:** The published sentence now states all eight assertions and the displayed seven-line output were verified. WordPress exact edit readback and independent signed-out HTML verified the corrected wording, absence of obsolete wording, and exact compiled code. Original and corrected exact source preserved in all three repositories; revised shared QA records eight checks. No repeat share; subscriber OFF.
 - **Prevention:** Independently count executed assertions and output lines, and compare saved prose and user-facing report against those counts prior to release.
 - **Evidence:** [Incident record](incidents/2026-12-27-LT-0244-osrust-024-assertion-count-63238.md) · [Corrected published lesson](https://bitcoinversus.tech/2026/12/27/osrust-024-result-and-then-chain-fallible-operations/) · [Corrected verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-27-forward-osrust-024-63238.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0245 — Current energy news incorrectly classified as Tech Docs
+- **Date:** 2026-12-28 Pacific.
+- **Finding:** Confirmed editorial taxonomy defect: WordPress #63423 carried energy #1212 and Tech Docs #2509703 categories and was excluded from date-ordered homepage The Latest. A watermark patrol identified the omission; no separate false claim or intent established.
+- **Correction:** Verified actual term labels; retained energy and replaced Tech Docs with technology #6. Article content, title, featured media and metadata unchanged. Actual signed-out homepage now displayed Italy as latest and first Energy & Power article; TechDocs began OSFEC.031. Exact metadata-only correction archived in all three repositories; no reshare, email, cursor or theme change.
+- **Prevention:** Resolve current taxonomy IDs by verified name, reserve Tech Docs for education and instructional documentation, independently verify both chronological news and category placement after publication.
+- **Evidence:** [Incident record](incidents/2026-12-28-LT-0245-italy-news-techdocs-taxonomy-63423.md) · [Verified metadata-only revision](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-italy-63423-taxonomy-repair.json).
 - **Status:** Repaired and independently verified; closed prevention reference.
