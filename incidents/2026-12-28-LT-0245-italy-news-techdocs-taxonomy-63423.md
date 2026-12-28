@@ -1,0 +1,10 @@
+# LT-0245 — Current news classified as Tech Docs
+
+- Date: 2026-12-28 Pacific
+- Post: #63423 Italy Awards 44 GW in 2028 Capacity Auction as Batteries Secure 12 GW of Rated Power
+- Finding: Confirmed editorial taxonomy defect. The current-news article was incorrectly filed under energy (1212) and Tech Docs (2509703), excluding it from the homepage's date-ordered The Latest news query. Independent watermark patrol identified the omission. No separate false claim or intent established.
+- Correction: Verified WordPress taxonomy labels and replaced category 2509703 with general technology (6), retaining energy (1212). No applicable dedicated battery/country/renewable category returned by focused category searches. Exact article content, title, featured media #63422, all existing metadata, publication status and subscriber-email-off state preserved.
+- Independent QA: actual signed-out desktop homepage displayed #63423 under The Latest and as first Energy & Power result; More Headlines were NexusPool, Tritax and SambaNova, in descending recent news order. TechDocs began with OSFEC.031. No homepage template or theme changes. No repeat social share and no rotation changes.
+- Evidence: [Exact metadata-only correction](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-italy-63423-taxonomy-repair.json), identical in all three repositories (blob 0472025a9e3e0835023de1548bab8b39cdaac88b); original story body blob 3092f624500f2d0e32eecfbb4f26a5e405fdd866 unchanged. [Public article](https://bitcoinversus.tech/2026/12/28/italy-terna-2028-capacity-market-auction-12-gw-batteries-december-2026/).
+- Prevention: Confirm actual category IDs from current taxonomy name lookup rather than inheriting old country-story assignments. Reserve Tech Docs for educational/instructional documents; verify article placement in The Latest and appropriate category section after every news publication. No silent reclassification to force homepage exposure.
+- Status: Repaired and independently verified; closed prevention reference.
