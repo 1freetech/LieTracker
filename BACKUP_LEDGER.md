@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 245 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 31 |
+| All recorded entries | 247 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 32 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 140 |
+| Other technical/editorial defects | 141 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 6 |
+| Independently verified external repairs | 7 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 245 |
+| Records retained as closed prevention references | 247 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4197,3 +4197,42 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention** Match each formula to an image before and after a rewrite. Check the actual public rendering, notation, captions and full-size links.
 - **Evidence** [Revision history and poster inventory](incidents/2026-12-27-LT-0243-pei-equation-posters-35953.md) · [Published article](https://bitcoinversus.tech/2026/11/26/power-efficiency-theory-equation-v-foundational-equations/)
 - **Status** Corrected and independently verified on desktop. Closed prevention reference.
+
+## LT-0244 — OSRust.024 misstated the assertion count
+- **Date:** 2026-12-27 Pacific.
+- **Finding:** Confirmed factual reporting error in WordPress #63238 and initial 3PM completion update: seven assertions were stated, but source contains eight assertions and seven stdout lines. All eight did execute successfully with Rust 1.101.0; the two counts were conflated, not invented execution.
+- **Correction:** The published sentence now states all eight assertions and the displayed seven-line output were verified. WordPress exact edit readback and independent signed-out HTML verified the corrected wording, absence of obsolete wording, and exact compiled code. Original and corrected exact source preserved in all three repositories; revised shared QA records eight checks. No repeat share; subscriber OFF.
+- **Prevention:** Independently count executed assertions and output lines, and compare saved prose and user-facing report against those counts prior to release.
+- **Evidence:** [Incident record](incidents/2026-12-27-LT-0244-osrust-024-assertion-count-63238.md) · [Corrected published lesson](https://bitcoinversus.tech/2026/12/27/osrust-024-result-and-then-chain-fallible-operations/) · [Corrected verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-27-forward-osrust-024-63238.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0245 — Current energy news incorrectly classified as Tech Docs
+- **Date:** 2026-12-28 Pacific.
+- **Finding:** Confirmed editorial taxonomy defect: WordPress #63423 carried energy #1212 and Tech Docs #2509703 categories and was excluded from date-ordered homepage The Latest. A watermark patrol identified the omission; no separate false claim or intent established.
+- **Correction:** Verified actual term labels; retained energy and replaced Tech Docs with technology #6. Article content, title, featured media and metadata unchanged. Actual signed-out homepage now displayed Italy as latest and first Energy & Power article; TechDocs began OSFEC.031. Exact metadata-only correction archived in all three repositories; no reshare, email, cursor or theme change.
+- **Prevention:** Resolve current taxonomy IDs by verified name, reserve Tech Docs for education and instructional documentation, independently verify both chronological news and category placement after publication.
+- **Evidence:** [Incident record](incidents/2026-12-28-LT-0245-italy-news-techdocs-taxonomy-63423.md) · [Verified metadata-only revision](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-italy-63423-taxonomy-repair.json).
+- **Status:** Repaired and independently verified; closed prevention reference.
+
+## LT-0246 — Stale reverse lesson registry listed already-published codes
+- **Date:** 2026-12-28 Pacific.
+- **Finding:** Confirmed preflight registry mismatch: OSFTC.032 already published #60593 (exact prior archive blob `7434a866375bcb712b877afbcfe826453efbb77a` all three), and OSFOEC.028 already published #60594 (blob `9a0098ee8a167efab2a886cdf1e747df95979412` all three). No duplicate publication, false completion claim, or cause established.
+- **Correction:** Verified and released next unique OSFTC.033 #63537; exact three-repository source blob `d0c07fbcac5c8abcd53990331e95ac43a006f6a2`. TechCert/OpenCert reverse registry readbacks now OSFOEC.029, firmware technician next .034, forward OSJavaScript.021 unchanged. No additional WordPress/rotation edits for this incident.
+- **Prevention:** Preflight exact course code/title across public posts, drafts, and all three canonical archives/curricula; reconcile both directional registries to actual last verified publication before selecting a lesson. Record confirmed already-published codes and advance to the next distinct eligible lesson in the same track, never republish/reset. Read back both registries only after independently verified public and archive completion.
+- **Evidence:** [Incident record](incidents/2026-12-28-LT-0246-stale-reverse-lesson-registry.md) · [Verified reconciliation QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-28-reverse-osftc-033-63537.json).
+- **Status:** Corrected and independently verified; closed prevention reference.
+
+## LT-0247 — Search-localized video title obscured original language in OSHTML.018
+- **Date:** 2026-12-29 Pacific.
+- **Finding:** Confirmed editorial media-selection defect in WordPress #63826. Search localized the title of YouTube GzG7vNUKEMY into English, while actual public desktop player displayed French title and codeconcept channel; original English-language eligibility had not been established. No manual playback or deceptive intent claimed. No completion alert or share had occurred.
+- **Correction:** Replaced with dcode English FormData video JNqFUyIrx2I, exact contextual link/caption; actual refreshed desktop player displayed correct title, publisher and Play control, plus Reddit iframe. WordPress exact readback verified former URL absent. Subscriber OFF; social queue once only after correction; three exact archives.
+- **Prevention:** Verify original provider language metadata or caption evidence independently before release; do not rely on automatically translated search titles. Preview source identity and reader-visible native embed when feasible, then retest final rendering; manual playback remains suspended.
+- **Evidence:** [Incident record](incidents/2026-12-29-LT-0247-oshtml-video-language-63826.md) · [Published lesson](https://bitcoinversus.tech/2026/12/29/oshtml-018-formdata-event-extend-filter-form-entries/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-29-forward-oshtml-018-63826.json).
+- **Status:** Corrected and independently verified; closed prevention reference.
+
+## LT-0248 — Three horizontal bar templates counted as new chart types
+- **Date:** 2026-12-29 Pacific.
+- **Finding:** Confirmed claim/completion mismatch. I reported “SmartChart now supports 125 chart types” after adding #123 Benchmark Gap, #124 Available Power and #125 Mining Electricity Cost. All three use horizontal bars. The first diverges around zero. The formulas and labels differ, but the additions did not establish three distinct chart types. The owner found them redundant and not useful.
+- **Evidence:** [Incident record](incidents/2026-12-29-LT-0248-smartchart-horizontal-bars.md) · [Renderer commit](https://github.com/1freetech/SmartChart/commit/10692d3a259b631a387c83e30bd6d7e179a40438) · [Published examples, post 64124](https://bitcoinversus.tech/2026/12/29/smartchart-energy-bitcoin-mining-charts/). Exporting 125 templates verified exportability only.
+- **Prevention:** Compare the visual encoding, layout and analytical question against the existing gallery before counting or publishing a new type. Count subject-specific formulas and presets separately. Show how a new design reveals a relationship the existing charts cannot show as clearly.
+- **Status:** Closed prevention reference. This entry records the reporting error only.

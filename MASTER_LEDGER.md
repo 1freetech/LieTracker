@@ -6,15 +6,15 @@ Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 246 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 31 |
+| All recorded entries | 247 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 32 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 141 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 7 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 246 |
+| Records retained as closed prevention references | 247 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4229,3 +4229,10 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Verify original provider language metadata or caption evidence independently before release; do not rely on automatically translated search titles. Preview source identity and reader-visible native embed when feasible, then retest final rendering; manual playback remains suspended.
 - **Evidence:** [Incident record](incidents/2026-12-29-LT-0247-oshtml-video-language-63826.md) · [Published lesson](https://bitcoinversus.tech/2026/12/29/oshtml-018-formdata-event-extend-filter-form-entries/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2026-12-29-forward-oshtml-018-63826.json).
 - **Status:** Corrected and independently verified; closed prevention reference.
+
+## LT-0248 — Three horizontal bar templates counted as new chart types
+- **Date:** 2026-12-29 Pacific.
+- **Finding:** Confirmed claim/completion mismatch. I reported “SmartChart now supports 125 chart types” after adding #123 Benchmark Gap, #124 Available Power and #125 Mining Electricity Cost. All three use horizontal bars. The first diverges around zero. The formulas and labels differ, but the additions did not establish three distinct chart types. The owner found them redundant and not useful.
+- **Evidence:** [Incident record](incidents/2026-12-29-LT-0248-smartchart-horizontal-bars.md) · [Renderer commit](https://github.com/1freetech/SmartChart/commit/10692d3a259b631a387c83e30bd6d7e179a40438) · [Published examples, post 64124](https://bitcoinversus.tech/2026/12/29/smartchart-energy-bitcoin-mining-charts/). Exporting 125 templates verified exportability only.
+- **Prevention:** Compare the visual encoding, layout and analytical question against the existing gallery before counting or publishing a new type. Count subject-specific formulas and presets separately. Show how a new design reveals a relationship the existing charts cannot show as clearly.
+- **Status:** Closed prevention reference. This entry records the reporting error only.
