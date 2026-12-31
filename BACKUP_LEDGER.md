@@ -12,7 +12,7 @@ Last consolidated: 2026-12-31. Canonical cumulative incident record; preserve ev
 | Closed historical leads (classification not independently established) | 71 |
 | Other technical/editorial defects | 142 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 7 |
+| Independently verified external repairs | 8 |
 | Active repair queue | 0 |
 | Records retained as closed prevention references | 249 |
 
@@ -4242,4 +4242,5 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Finding:** Confirmed homepage layout defect, not a separate false completion claim. Owner requested ZEC immediately beside BTC on December 30 and repeated that correction December 31 at 5:59 AM. Signed-out 5:20 AM desktop showed BTC, DOGE, LTC, BCH, XMR, ETC, ZEC, then network metrics. A later fresh view lacked the ticker; cause not established.
 - **Prevention:** Preserve BTC, ZEC and remaining widgets' original relative order across site edits. Verify actual signed-out desktop and mobile order and presence, not only saved markup; do not claim success from stale or inconsistent rendering.
 - **Evidence:** [Incident record](incidents/2026-12-31-LT-0249-zec-widget-order.md).
-- **Status:** Closed prevention reference; live repair evidence belongs in the site QA record.
+- **Correction:** Restored ZEC immediately after BTC, preserved other widgets, verified live desktop homepage and article ticker. Mobile untested. [Verified site QA commit](https://github.com/1freetech/Bitcoinversus.tech/commit/53ef4497be6a3fc1959d357a0d83900fd1f81007).
+- **Status:** Repaired and independently desktop-verified; closed prevention reference.
