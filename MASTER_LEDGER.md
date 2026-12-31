@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-09. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2026-12-31. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 247 |
-| Confirmed claim/completion mismatches (as classified in source audits) | 32 |
+| All recorded entries | 249 |
+| Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 141 |
+| Other technical/editorial defects | 142 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 7 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 247 |
+| Records retained as closed prevention references | 249 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4236,3 +4236,10 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Evidence:** [Incident record](incidents/2026-12-29-LT-0248-smartchart-horizontal-bars.md) · [Renderer commit](https://github.com/1freetech/SmartChart/commit/10692d3a259b631a387c83e30bd6d7e179a40438) · [Published examples, post 64124](https://bitcoinversus.tech/2026/12/29/smartchart-energy-bitcoin-mining-charts/). Exporting 125 templates verified exportability only.
 - **Prevention:** Compare the visual encoding, layout and analytical question against the existing gallery before counting or publishing a new type. Count subject-specific formulas and presets separately. Show how a new design reveals a relationship the existing charts cannot show as clearly.
 - **Status:** Closed prevention reference. This entry records the reporting error only.
+
+## LT-0249 — ZEC widget no longer adjacent to Bitcoin
+- **Date:** 2026-12-31 Pacific.
+- **Finding:** Confirmed homepage layout defect, not a separate false completion claim. Owner requested ZEC immediately beside BTC on December 30 and repeated that correction December 31 at 5:59 AM. Signed-out 5:20 AM desktop showed BTC, DOGE, LTC, BCH, XMR, ETC, ZEC, then network metrics. A later fresh view lacked the ticker; cause not established.
+- **Prevention:** Preserve BTC, ZEC and remaining widgets' original relative order across site edits. Verify actual signed-out desktop and mobile order and presence, not only saved markup; do not claim success from stale or inconsistent rendering.
+- **Evidence:** [Incident record](incidents/2026-12-31-LT-0249-zec-widget-order.md).
+- **Status:** Closed prevention reference; live repair evidence belongs in the site QA record.
