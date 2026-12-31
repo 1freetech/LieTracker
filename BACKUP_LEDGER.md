@@ -6,15 +6,15 @@ Last consolidated: 2026-12-31. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 249 |
+| All recorded entries | 250 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 142 |
+| Other technical/editorial defects | 143 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 8 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 249 |
+| Records retained as closed prevention references | 250 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4244,3 +4244,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Evidence:** [Incident record](incidents/2026-12-31-LT-0249-zec-widget-order.md).
 - **Correction:** Restored ZEC immediately after BTC, preserved other widgets, verified live desktop homepage and article ticker. Mobile untested. [Verified site QA commit](https://github.com/1freetech/Bitcoinversus.tech/commit/53ef4497be6a3fc1959d357a0d83900fd1f81007).
 - **Status:** Repaired and independently desktop-verified; closed prevention reference.
+
+## LT-0250 — Boost converter section rendered with unreadable contrast
+- **Date:** 2026-12-31 Pacific.
+- **Finding:** Confirmed visual/contrast defect in WordPress #64379. Owner's mobile dark-mode screenshot showed neon-green group background with near-invisible green heading, paragraph and caption. Prior verification established saved markup, not actual both-mode readability. No separate false-completion or deceptive-intent classification.
+- **Correction:** Changed only the affected group; removed conflicting preset background/foreground classes; normal text inherits the active reader mode. Inline color-coded labels have independent black backgrounds and distinguish blue voltage, yellow current, red resistance and green power. Schematic #64556 and all unrelated article content preserved. Exact WordPress readback and signed-out public HTML verified; actual 390px light-mode screenshot showed restored upper section. Dark-mode CSS and contrast calculations checked; interactive dark-mode pixels and all label pixels not independently verified.
+- **Prevention:** Avoid theme-preset background classes for plain article content. Verify actual nested text, captions, labels, diagram and foreground/background contrast on live mobile and desktop in both light and dark mode; do not confuse backend storage or CSS inspection with full pixel QA. See LT-0150 and LT-0237.
+- **Evidence:** [Incident record](incidents/2026-12-31-LT-0250-boost-converter-contrast-64379.md) · [Updated article](https://bitcoinversus.tech/2026/12/30/how-boost-converters-increase-voltage-manage-power/).
+- **Status:** Content correction published; partial visual verification only; closed prevention reference.
