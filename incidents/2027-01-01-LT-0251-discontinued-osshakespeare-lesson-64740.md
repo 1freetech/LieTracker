@@ -12,9 +12,9 @@ The 3 AM hourly lesson published OSShakespeare.013 (post 64740) at 03:07:47 Paci
 - [Lesson publication record](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2027-01-01-forward-osshakespeare-013-64740.json).
 
 ## Corrective action
-The hourly publishing task was updated and independently read back with an explicit OSShakespeare exclusion for both forward and reverse selections, preserving hourly cadence, other subjects, completed historical lessons and other cursors. The latest verified forward next lesson remains OSDotNet.014; reverse OSSEC.029 remains unchanged. Registry consistency review is in progress.
+The hourly publishing task was updated and independently read back with an explicit OSShakespeare exclusion for both forward and reverse selections, preserving hourly cadence, other subjects, completed historical lessons and other cursors. The latest verified forward next lesson remains OSDotNet.014; reverse OSSEC.029 remains unchanged. Both TechCert and OpenCert lesson-rotation.json now explicitly set rotation_excluded=true, discontinued status and next_lesson_number=null; both were read back exactly. Historical 46-entry rotation arrays, prior publication identifiers, forward OSDotNet.014 and reverse OSSEC.029 remain intact. The .013 publication record is marked ineligible. [TechCert correction](https://github.com/1freetech/techcert/commit/30210387b8695e3d6473ecb218e11f986b154c04) · [OpenCert correction](https://github.com/1freetech/opencert.tech/commit/8b9c9570a5048581e30ff736c6627d129125df76).
 
 ## Prevention
 Before selecting, drafting, testing, or publishing any lesson, test the series identifier and aliases against the current canonical eligibility exclusions and reconcile all active curriculum registries. A numbered cursor does not override a discontinued track. Skip ineligible series without consuming a future lesson slot or falsely counting an ineligible selection as fulfillment. Existing publication and teaching QA cannot substitute for this gate.
 
-Status: confirmed defect, corrective scheduling rule verified; registry consistency review pending.
+Status: confirmed editorial defect; future rotation correction independently verified. Closed prevention reference; existing published content preserved.
