@@ -1,20 +1,20 @@
 # LieTracker — Master Ledger
 
-Last consolidated: 2026-12-31. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
+Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve every stable incident ID and supporting evidence. Historical summaries are not full transcripts; no intent to deceive is inferred. Counts describe recorded entries only, not all conversations. Current governing policy: reference-only; historical status lines are preserved as evidence and superseded by the latest policy below.
 
 ## Cumulative totals
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 250 |
+| All recorded entries | 251 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 143 |
+| Other technical/editorial defects | 144 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 8 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 250 |
+| Records retained as closed prevention references | 251 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4252,3 +4252,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Avoid theme-preset background classes for plain article content. Verify actual nested text, captions, labels, diagram and foreground/background contrast on live mobile and desktop in both light and dark mode; do not confuse backend storage or CSS inspection with full pixel QA. See LT-0150 and LT-0237.
 - **Evidence:** [Incident record](incidents/2026-12-31-LT-0250-boost-converter-contrast-64379.md) · [Updated article](https://bitcoinversus.tech/2026/12/30/how-boost-converters-increase-voltage-manage-power/).
 - **Status:** Content correction published; partial visual verification only; closed prevention reference.
+
+## LT-0251 — Discontinued Shakespeare lesson published
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** Confirmed editorial eligibility defect. WordPress #64740 OSShakespeare.013 was published at 03:07:47 Pacific although Content Engineer v17.0 §52A already excluded Shakespeare programming lessons in all rotations. Actual code tests and live publication did not establish eligibility. No separate false claim or deceptive intent classification.
+- **Correction:** Explicit ongoing hourly exclusion saved and read back. TechCert and OpenCert rotation registries now mark the track discontinued and excluded, next number null; historic identifiers and publication preserved and .013 marked ineligible. Next forward OSDotNet.014 and reverse OSSEC.029 unchanged.
+- **Prevention:** Enforce eligibility checks before choosing, reserving, drafting or publishing; check canonical exceptions and both registries even if the cursor points to an ineligible subject.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0251-discontinued-osshakespeare-lesson-64740.md) · [Published lesson](https://bitcoinversus.tech/2027/01/01/osshakespeare-013-absolute-differences-conditional-assignment/).
+- **Status:** Corrective rotation exclusion independently verified; closed prevention reference.
