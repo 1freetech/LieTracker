@@ -1,0 +1,9 @@
+# LT-0252 — Translated YouTube search title concealed Portuguese original
+
+- Date: 2027-01-01 Pacific; WordPress #64748, published 03:42:15.
+- Classification: Confirmed editorial defect, not a separate false completion claim.
+- Evidence: Search returned an English translation of YouTube N6bPWRA_SMo. The first signed-out public article's accessible native player instead displayed "EXPORTANDO o JOGO NA GODOT 4 (Windows - PC) | Desenvolvendo Jogos" and the Portuguese channel name, contradicting the English-language selection criterion. Spoken audio was not independently played or heard; the live original title and channel established the source-selection defect.
+- Correction: Replaced only the YouTube URL and attribution in the same article with X1XCTpo8mec, channel Muddy Wolf, title "Export Your Game to Windows with Godot 4 - Tutorial." Reloaded the public article; native player displayed exact English title/channel and Play button; frame 676×380, separate Reddit frame 640×316. Manual playback suspended. Exact WordPress raw readback and all-three source blob f11a33d162fda422c0ab8d79bb798ca5de525356 independently verified. Social was queued once only after correction.
+- Prevention: Verify the actual original-language title and native channel metadata before initial publish; never infer source language from automatically translated search-result titles. Check live player identity/title/frame after publish, and describe untested spoken audio honestly.
+- Evidence links: [article](https://bitcoinversus.tech/2027/01/01/opinion-ai-coding-volume-playable-games-shipping-software/), [exact QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/published/2027-01-01-manual-opinion-ai-game-shipping-64748.json).
+- Status: Corrected; original-language player identity desktop verified; closed prevention reference.
