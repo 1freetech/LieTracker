@@ -6,15 +6,15 @@ Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 252 |
+| All recorded entries | 253 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 145 |
+| Other technical/editorial defects | 146 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 8 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 252 |
+| Records retained as closed prevention references | 253 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4268,3 +4268,10 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Verify original title, source and native language metadata before publication; do not infer source language from translated search-result text. Independently retest live player identity.
 - **Evidence:** [Incident record](incidents/2027-01-01-LT-0252-ai-game-opinion-video-language-64748.md) · [Published article](https://bitcoinversus.tech/2027/01/01/opinion-ai-coding-volume-playable-games-shipping-software/).
 - **Status:** Corrected and independently desktop-verified; closed prevention reference.
+
+## LT-0253 — Unrelated cover illustration surfaced during badge revision
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** Confirmed workflow context-alignment defect. A wafer-metrology cover illustration was surfaced inline during the owner's certification badge revisions. The owner identified the image as unrelated to that current revision and requested its retention as cover art and error logging. No separate false-completion claim or deceptive intent established.
+- **Prevention:** Keep reader-visible intermediate images scoped to the active artifact; separate lesson cover preparation from badge work, and identify any separate deliverable before displaying it. Do not mistake an asset archive for publication or completed QA.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0253-unrelated-cover-during-badge-revision.md).
+- **Status:** Closed prevention reference; documentation only.
