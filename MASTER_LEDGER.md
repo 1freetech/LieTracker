@@ -6,15 +6,15 @@ Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 253 |
+| All recorded entries | 254 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 146 |
+| Other technical/editorial defects | 147 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 8 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 253 |
+| Records retained as closed prevention references | 254 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4275,3 +4275,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Keep reader-visible intermediate images scoped to the active artifact; separate lesson cover preparation from badge work, and identify any separate deliverable before displaying it. Do not mistake an asset archive for publication or completed QA.
 - **Evidence:** [Incident record](incidents/2027-01-01-LT-0253-unrelated-cover-during-badge-revision.md).
 - **Status:** Closed prevention reference; documentation only.
+
+## LT-0254 — AI video game cover lacked gameplay and AI context
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** Confirmed editorial cover-selection defect on WordPress #22433. The owner requested a video game AI-relevant cover and error logging. Actual original media #22427 and its 300×158 thumbnail show a dark blank monitor and succulent; neither gameplay, a controller, nor AI is identifiable. No separate false-completion claim, intent, or unsupported cause established.
+- **Correction:** Replaced featured media only with #64938, original AI-generated fictional game scene showing a responsive NPC, branching AI decision paths and player controller (not a game screenshot). The actual hosted 1200×630 WebP matches prepared SHA-256 `b626b59c2191c329a154ee4a208c56214753b4087b6403af6f11b82a9073266a`, exactly one approved #34354 watermark; actual 300×158 thumbnail independently visually checked. Signed-out REST and canonical article HTML match featured ID, H1, image and OG; desktop article and matching search result showed decoded new cover. Mobile untested. Original media #22427 and source #64937 retained; article content, title, slug, category and tags unchanged.
+- **Prevention:** Review final cover pixels, not only filename/alt text, at 1200×630 and listing thumbnail size before publication; explicitly match headline, visual subject and lead, including distinguishing AI-related video game content from generic computer equipment. Ensure exactly one approved watermark and verify actual public article/card image and OG.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0254-ai-game-cover-context-22433.md) · [Published article](https://bitcoinversus.tech/2026/10/08/potential-benefits-ai-video-games/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/qa/2027-01-01-ai-gaming-cover-repair-22433.json).
+- **Status:** Corrected and independently desktop-verified; closed prevention reference.
