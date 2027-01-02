@@ -6,15 +6,15 @@ Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 254 |
+| All recorded entries | 255 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 147 |
+| Other technical/editorial defects | 148 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 8 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 254 |
+| Records retained as closed prevention references | 255 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4282,4 +4282,12 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Correction:** Replaced featured media only with #64938, original AI-generated fictional game scene showing a responsive NPC, branching AI decision paths and player controller (not a game screenshot). The actual hosted 1200×630 WebP matches prepared SHA-256 `b626b59c2191c329a154ee4a208c56214753b4087b6403af6f11b82a9073266a`, exactly one approved #34354 watermark; actual 300×158 thumbnail independently visually checked. Signed-out REST and canonical article HTML match featured ID, H1, image and OG; desktop article and matching search result showed decoded new cover. Mobile untested. Original media #22427 and source #64937 retained; article content, title, slug, category and tags unchanged.
 - **Prevention:** Review final cover pixels, not only filename/alt text, at 1200×630 and listing thumbnail size before publication; explicitly match headline, visual subject and lead, including distinguishing AI-related video game content from generic computer equipment. Ensure exactly one approved watermark and verify actual public article/card image and OG.
 - **Evidence:** [Incident record](incidents/2027-01-01-LT-0254-ai-game-cover-context-22433.md) · [Published article](https://bitcoinversus.tech/2026/10/08/potential-benefits-ai-video-games/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/qa/2027-01-01-ai-gaming-cover-repair-22433.json).
+- **Status:** Corrected and independently desktop-verified; closed prevention reference.
+
+## LT-0255 — Speculative AI coding scenario chart instead of empirical evidence
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** Confirmed editorial data-selection defect in WordPress #64748. The owner explicitly objected to charting the speculative 100-fold candidate-code assumption and 1–10% hypothetical passage rates when empirical study data were available. The original chart #64747 did label its assumptions as illustrative; this is not a finding of a fabricated measurement or separate false-completion claim.
+- **Correction:** Replaced precisely the speculative chart block with #64950, two independent study panels: Cui et al. randomized field experiments (4,867 developers, 26.08% more completed tasks, standard error 10.3%); Becker et al. METR randomized study (16 experienced developers, 246 tasks, 19% longer task completion time). Indexed each no-AI baseline to 100 and treatment estimates to 126.08 and 119, respectively, avoiding pooling incompatible outcomes. Retained the editorial hypothesis in explicitly qualified prose; all other post fields and source blocks unchanged. Hosted bytes verified, signed-out article and actual desktop rendering verified, mobile untested. Original media retained; exact updated source and QA archived in all three repositories.
+- **Prevention:** Select actual primary-source empirical data for charts in opinion and report-led coverage when available. Leave unsupported hypotheses in prose unless the owner explicitly requests separate scenario visualization; label assumptions, metrics, periods, cohorts and distinct outcomes. Check final pixels and captions. Added v17.0 FULL §68 exact all-three-repository blob `95039764647c0ca180933fb0afd844842cb76c7a`.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0255-empirical-ai-coding-chart-selection-64748.md) · [Updated article](https://bitcoinversus.tech/2027/01/01/opinion-ai-coding-volume-playable-games-shipping-software/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/qa/2027-01-01-ai-game-opinion-64748-empirical-chart-revision.json).
 - **Status:** Corrected and independently desktop-verified; closed prevention reference.
