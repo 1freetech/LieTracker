@@ -6,15 +6,15 @@ Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 256 |
+| All recorded entries | 257 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 149 |
+| Other technical/editorial defects | 150 |
 | Allegations disproven or not substantiated | 3 |
 | Independently verified external repairs | 9 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 256 |
+| Records retained as closed prevention references | 257 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4299,3 +4299,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Check actual plot pixels and nonzero line widths in addition to legend state. Test all four ranges, each series toggle, and light and dark themes.
 - **Evidence:** [Incident record](incidents/2027-01-01-LT-0256-interactive-rpei-lines.md) · [Homepage](https://bitcoinversus.tech/) shared pattern 64117. Exact WordPress readback and desktop visual verification in both themes. Both references spanned 870 CSS pixels in the tested desktop layout across 30D, 90D, 1Y and 4Y. Each toggled independently. Expanded mobile view was not independently tested.
 - **Status:** Corrected and closed as a technical defect.
+
+## LT-0257 — Massachusetts data-center rankings cover mismatch
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** #27035’s preexisting featured cover #27034 displayed an unrelated TV warning/breach frame and the attachment metadata explicitly required third-party reuse-rights review. The article is about Massachusetts data-center electrical capacity, not a security breach. Confirmed editorial mismatch; no new attributable regression or separate false-completion claim established.
+- **Correction:** Replaced feature only with #64963, unique original clearly labeled AI-generated New England data-center and power-yard concept (not documentary photo). Actual 1200×630 and 300×158 one approved #34354; original retained, rest of post unchanged.
+- **Prevention:** Verify actual cover pixels in full and displayed sizes against headline, lede, and body, with cleared provenance; use labeled original imagery where necessary, and preserve originals.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0257-massachusetts-data-center-cover-mismatch-27035.md) · [Public article](https://bitcoinversus.tech/2026/10/29/state-power-rankings-top-3-largest-data-center-projects-massachusetts-2026/) · Independent WP and signed-out REST/HTML HTTP200 exact H1/canonical/current OG and displayed image, exact hosted SHA.
+- **Status:** Corrected and closed as an editorial defect; mobile viewport untested.
