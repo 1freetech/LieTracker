@@ -6,15 +6,15 @@ Last consolidated: 2027-01-01. Canonical cumulative incident record; preserve ev
 
 | Category | Count |
 |---|---:|
-| All recorded entries | 255 |
+| All recorded entries | 256 |
 | Confirmed claim/completion mismatches (as classified in source audits) | 33 |
 | Pending investigations | 0 |
 | Closed historical leads (classification not independently established) | 71 |
-| Other technical/editorial defects | 148 |
+| Other technical/editorial defects | 149 |
 | Allegations disproven or not substantiated | 3 |
-| Independently verified external repairs | 8 |
+| Independently verified external repairs | 9 |
 | Active repair queue | 0 |
-| Records retained as closed prevention references | 255 |
+| Records retained as closed prevention references | 256 |
 
 Two confirmed classifications rely on recalled assistant evidence; LT-0015 is supported by user-provided screenshots and the visible conversation. Prior to LT-0239, one chart insertion had been independently verified through WordPress readback; its browser visual QA remained incomplete. LT-0239 independently verifies a second repair through WordPress readback, public HTTP, exact original hosted bytes and visible desktop browser rendering. Do not count technical defects as separate false claims without evidence. The lifetime total is unknown.
 
@@ -4291,3 +4291,11 @@ Job 152551316810 completed. 10/10 hosted WebP dimensions and canonical watermark
 - **Prevention:** Select actual primary-source empirical data for charts in opinion and report-led coverage when available. Leave unsupported hypotheses in prose unless the owner explicitly requests separate scenario visualization; label assumptions, metrics, periods, cohorts and distinct outcomes. Check final pixels and captions. Added v17.0 FULL §68 exact all-three-repository blob `95039764647c0ca180933fb0afd844842cb76c7a`.
 - **Evidence:** [Incident record](incidents/2027-01-01-LT-0255-empirical-ai-coding-chart-selection-64748.md) · [Updated article](https://bitcoinversus.tech/2027/01/01/opinion-ai-coding-volume-playable-games-shipping-software/) · [Verified QA](https://github.com/1freetech/Bitcoinversus.tech/blob/main/editorial/qa/2027-01-01-ai-game-opinion-64748-empirical-chart-revision.json).
 - **Status:** Corrected and independently desktop-verified; closed prevention reference.
+
+## LT-0256 — Interactive R-PEI reference lines and rendering
+- **Date:** 2027-01-01 Pacific.
+- **Finding:** The homepage chart hid the rolling 48-month physical price by default under “Low.” During desktop testing, nested SVG elements left the plot blank even though the legend showed the enabled series. Several labels also lacked contrast in light mode. The owner's screenshot showed the original plot rendering on mobile. The change from purple to blue for ATH is a design request.
+- **Correction:** Enabled Physical price as a solid red line and changed the dashed ATH to blue. Added explicit closing tags for SVG lines and circles and improved label contrast within the dark chart panel. Data and calculations stayed unchanged.
+- **Prevention:** Check actual plot pixels and nonzero line widths in addition to legend state. Test all four ranges, each series toggle, and light and dark themes.
+- **Evidence:** [Incident record](incidents/2027-01-01-LT-0256-interactive-rpei-lines.md) · [Homepage](https://bitcoinversus.tech/) shared pattern 64117. Exact WordPress readback and desktop visual verification in both themes. Both references spanned 870 CSS pixels in the tested desktop layout across 30D, 90D, 1Y and 4Y. Each toggled independently. Expanded mobile view was not independently tested.
+- **Status:** Corrected and closed as a technical defect.
